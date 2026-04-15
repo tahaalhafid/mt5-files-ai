@@ -1,0 +1,2796 @@
+{
+  "artifact_role": "AUTHORITATIVE_EDGE_FACTORY_TIMING_MAP",
+  "artifact_authority_class": "FACTORY_TIMING_ARCHITECTURE_ONLY",
+  "edge_timing_map_version": "E5_EDGE_TIMING_MAP_V1",
+  "phase_id": "E5",
+  "timing_state_classes": [
+    "PRE_TRIGGER",
+    "TRIGGER_READY",
+    "TRIGGER_VALIDATED",
+    "TRIGGER_INCOMPLETE_CONFIRMATION",
+    "TRIGGER_LATE",
+    "TRIGGER_EXHAUSTED",
+    "TRIGGER_FAILED",
+    "TRIGGER_RECLAIM_VALID",
+    "TRIGGER_POST_SWEEP_VALID",
+    "TRIGGER_BREAK_ACCEPT_VALID",
+    "TRIGGER_NOT_APPLICABLE"
+  ],
+  "trigger_archetypes": [
+    "SWEEP_THEN_RECLAIM",
+    "BREAK_THEN_ACCEPT",
+    "BREAK_THEN_RETEST_ACCEPT",
+    "PULLBACK_HOLD_THEN_EXPAND",
+    "FAILED_BREAK_RETURN",
+    "RANGE_EDGE_REJECTION",
+    "COMPRESSION_RELEASE",
+    "MICRO_EXPANSION_RELEASE",
+    "MOMENTUM_CONTINUATION_CONFIRM",
+    "POST_DISPLACEMENT_REENTRY"
+  ],
+  "confirmation_quality_primitives": [
+    "confirmation_quality",
+    "close_quality",
+    "wick_rejection_quality",
+    "expansion_quality",
+    "acceptance_quality",
+    "follow_through_quality",
+    "incomplete_confirmation",
+    "no_follow_through_deterioration"
+  ],
+  "family_timing_records": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_ALLOWED_PRIMARY",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs continuation confirmation through close quality, expansion quality, and follow-through quality; momentum narrative alone is insufficient.",
+      "lateness_risk_note": "Late risk rises once continuation impulse is extended without nearby reset or reentry structure. This regime is structurally late-sensitive for chase behavior.",
+      "exhaustion_risk_note": "Exhaustion risk rises when continuation depends on already stretched initiative with no structure reset.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_ALLOWED_PRIMARY",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs continuation confirmation through close quality, expansion quality, and follow-through quality; momentum narrative alone is insufficient.",
+      "lateness_risk_note": "Late risk rises once continuation impulse is extended without nearby reset or reentry structure. This regime is structurally late-sensitive for chase behavior.",
+      "exhaustion_risk_note": "Exhaustion risk rises when continuation depends on already stretched initiative with no structure reset.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs continuation confirmation through close quality, expansion quality, and follow-through quality; momentum narrative alone is insufficient. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises once continuation impulse is extended without nearby reset or reentry structure. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises when continuation depends on already stretched initiative with no structure reset.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs continuation confirmation through close quality, expansion quality, and follow-through quality; momentum narrative alone is insufficient.",
+      "lateness_risk_note": "Late risk rises once continuation impulse is extended without nearby reset or reentry structure. This regime is structurally late-sensitive for chase behavior.",
+      "exhaustion_risk_note": "Exhaustion risk rises when continuation depends on already stretched initiative with no structure reset.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs continuation confirmation through close quality, expansion quality, and follow-through quality; momentum narrative alone is insufficient. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises once continuation impulse is extended without nearby reset or reentry structure. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises when continuation depends on already stretched initiative with no structure reset. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "PULLBACK_HOLD_THEN_EXPAND",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs pullback hold quality, structure preservation, and renewed expansion; shallow pullback noise counts as incomplete confirmation. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises when the pullback has already resumed and expansion is well underway before reentry logic completes. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if trend leg is already mature and pullback response lacks fresh expansion energy.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "PULLBACK_HOLD_THEN_EXPAND",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs pullback hold quality, structure preservation, and renewed expansion; shallow pullback noise counts as incomplete confirmation. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises when the pullback has already resumed and expansion is well underway before reentry logic completes. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if trend leg is already mature and pullback response lacks fresh expansion energy.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "PULLBACK_HOLD_THEN_EXPAND",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs pullback hold quality, structure preservation, and renewed expansion; shallow pullback noise counts as incomplete confirmation. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises when the pullback has already resumed and expansion is well underway before reentry logic completes. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if trend leg is already mature and pullback response lacks fresh expansion energy.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "PULLBACK_HOLD_THEN_EXPAND",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs pullback hold quality, structure preservation, and renewed expansion; shallow pullback noise counts as incomplete confirmation. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises when the pullback has already resumed and expansion is well underway before reentry logic completes. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if trend leg is already mature and pullback response lacks fresh expansion energy.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "PULLBACK_HOLD_THEN_EXPAND",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs pullback hold quality, structure preservation, and renewed expansion; shallow pullback noise counts as incomplete confirmation. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises when the pullback has already resumed and expansion is well underway before reentry logic completes. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if trend leg is already mature and pullback response lacks fresh expansion energy.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "PULLBACK_HOLD_THEN_EXPAND",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs pullback hold quality, structure preservation, and renewed expansion; shallow pullback noise counts as incomplete confirmation. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises when the pullback has already resumed and expansion is well underway before reentry logic completes. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if trend leg is already mature and pullback response lacks fresh expansion energy. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs prior displacement plus orderly reentry/hold behavior; reentry without preserved initiative quality is incomplete. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises when the post-displacement pullback/reentry window has already passed. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if reentry follows an aging displacement that no longer has initiative quality.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs prior displacement plus orderly reentry/hold behavior; reentry without preserved initiative quality is incomplete. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises when the post-displacement pullback/reentry window has already passed. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if reentry follows an aging displacement that no longer has initiative quality.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs prior displacement plus orderly reentry/hold behavior; reentry without preserved initiative quality is incomplete. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises when the post-displacement pullback/reentry window has already passed. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if reentry follows an aging displacement that no longer has initiative quality.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs prior displacement plus orderly reentry/hold behavior; reentry without preserved initiative quality is incomplete. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises when the post-displacement pullback/reentry window has already passed. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if reentry follows an aging displacement that no longer has initiative quality.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs prior displacement plus orderly reentry/hold behavior; reentry without preserved initiative quality is incomplete. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises when the post-displacement pullback/reentry window has already passed. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if reentry follows an aging displacement that no longer has initiative quality.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs prior displacement plus orderly reentry/hold behavior; reentry without preserved initiative quality is incomplete. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises when the post-displacement pullback/reentry window has already passed. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if reentry follows an aging displacement that no longer has initiative quality. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "RANGE_EDGE_REJECTION",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs edge rejection quality and return toward range interior; edge touch alone is not enough without rejection/acceptance quality. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises after the edge rejection has already rotated deep into the range body. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises once rejection has already returned to mid-range and fresh edge asymmetry is gone.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "RANGE_EDGE_REJECTION",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs edge rejection quality and return toward range interior; edge touch alone is not enough without rejection/acceptance quality. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises after the edge rejection has already rotated deep into the range body. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises once rejection has already returned to mid-range and fresh edge asymmetry is gone.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_ALLOWED_PRIMARY",
+      "trigger_archetype": "RANGE_EDGE_REJECTION",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs edge rejection quality and return toward range interior; edge touch alone is not enough without rejection/acceptance quality.",
+      "lateness_risk_note": "Late risk rises after the edge rejection has already rotated deep into the range body.",
+      "exhaustion_risk_note": "Exhaustion risk rises once rejection has already returned to mid-range and fresh edge asymmetry is gone.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "trigger_archetype": "RANGE_EDGE_REJECTION",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs edge rejection quality and return toward range interior; edge touch alone is not enough without rejection/acceptance quality.",
+      "lateness_risk_note": "Late risk rises after the edge rejection has already rotated deep into the range body.",
+      "exhaustion_risk_note": "Exhaustion risk rises once rejection has already returned to mid-range and fresh edge asymmetry is gone. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "RANGE_EDGE_REJECTION",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs edge rejection quality and return toward range interior; edge touch alone is not enough without rejection/acceptance quality. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises after the edge rejection has already rotated deep into the range body. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises once rejection has already returned to mid-range and fresh edge asymmetry is gone.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture. This regime is structurally late-sensitive for chase behavior.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "RANGE_EDGE_REJECTION",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs edge rejection quality and return toward range interior; edge touch alone is not enough without rejection/acceptance quality. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises after the edge rejection has already rotated deep into the range body. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises once rejection has already returned to mid-range and fresh edge asymmetry is gone. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_POST_SWEEP_VALID",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs visible sweep displacement followed by reclaim/acceptance quality; wick rejection alone is insufficient without body reclaim or follow-through support. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises once reclaim has already traveled materially away from the sweep origin or once exhaustion becomes visible before follow-through. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high if reclaim occurs after an already mature reversal burst with poor acceptance continuation.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_POST_SWEEP_VALID",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs visible sweep displacement followed by reclaim/acceptance quality; wick rejection alone is insufficient without body reclaim or follow-through support. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises once reclaim has already traveled materially away from the sweep origin or once exhaustion becomes visible before follow-through. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high if reclaim occurs after an already mature reversal burst with poor acceptance continuation.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_POST_SWEEP_VALID",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs visible sweep displacement followed by reclaim/acceptance quality; wick rejection alone is insufficient without body reclaim or follow-through support.",
+      "lateness_risk_note": "Late risk rises once reclaim has already traveled materially away from the sweep origin or once exhaustion becomes visible before follow-through.",
+      "exhaustion_risk_note": "Exhaustion risk is high if reclaim occurs after an already mature reversal burst with poor acceptance continuation.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_POST_SWEEP_VALID",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs visible sweep displacement followed by reclaim/acceptance quality; wick rejection alone is insufficient without body reclaim or follow-through support. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises once reclaim has already traveled materially away from the sweep origin or once exhaustion becomes visible before follow-through. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high if reclaim occurs after an already mature reversal burst with poor acceptance continuation. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_POST_SWEEP_VALID",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs visible sweep displacement followed by reclaim/acceptance quality; wick rejection alone is insufficient without body reclaim or follow-through support. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises once reclaim has already traveled materially away from the sweep origin or once exhaustion becomes visible before follow-through. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high if reclaim occurs after an already mature reversal burst with poor acceptance continuation.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture. This regime is structurally late-sensitive for chase behavior.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_POST_SWEEP_VALID",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs visible sweep displacement followed by reclaim/acceptance quality; wick rejection alone is insufficient without body reclaim or follow-through support. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises once reclaim has already traveled materially away from the sweep origin or once exhaustion becomes visible before follow-through. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high if reclaim occurs after an already mature reversal burst with poor acceptance continuation. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_POST_SWEEP_VALID",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs visible sweep displacement followed by reclaim/acceptance quality; wick rejection alone is insufficient without body reclaim or follow-through support. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises once reclaim has already traveled materially away from the sweep origin or once exhaustion becomes visible before follow-through. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high if reclaim occurs after an already mature reversal burst with poor acceptance continuation.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_POST_SWEEP_VALID",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs visible sweep displacement followed by reclaim/acceptance quality; wick rejection alone is insufficient without body reclaim or follow-through support. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises once reclaim has already traveled materially away from the sweep origin or once exhaustion becomes visible before follow-through. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high if reclaim occurs after an already mature reversal burst with poor acceptance continuation.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_POST_SWEEP_VALID",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs visible sweep displacement followed by reclaim/acceptance quality; wick rejection alone is insufficient without body reclaim or follow-through support. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises once reclaim has already traveled materially away from the sweep origin or once exhaustion becomes visible before follow-through. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high if reclaim occurs after an already mature reversal burst with poor acceptance continuation.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_POST_SWEEP_VALID",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs visible sweep displacement followed by reclaim/acceptance quality; wick rejection alone is insufficient without body reclaim or follow-through support.",
+      "lateness_risk_note": "Late risk rises once reclaim has already traveled materially away from the sweep origin or once exhaustion becomes visible before follow-through.",
+      "exhaustion_risk_note": "Exhaustion risk is high if reclaim occurs after an already mature reversal burst with poor acceptance continuation. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_POST_SWEEP_VALID",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs visible sweep displacement followed by reclaim/acceptance quality; wick rejection alone is insufficient without body reclaim or follow-through support. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises once reclaim has already traveled materially away from the sweep origin or once exhaustion becomes visible before follow-through. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high if reclaim occurs after an already mature reversal burst with poor acceptance continuation.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture. This regime is structurally late-sensitive for chase behavior.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_ALLOWED_PRIMARY",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_POST_SWEEP_VALID",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs visible sweep displacement followed by reclaim/acceptance quality; wick rejection alone is insufficient without body reclaim or follow-through support.",
+      "lateness_risk_note": "Late risk rises once reclaim has already traveled materially away from the sweep origin or once exhaustion becomes visible before follow-through.",
+      "exhaustion_risk_note": "Exhaustion risk is high if reclaim occurs after an already mature reversal burst with poor acceptance continuation. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "FAILED_BREAK_RETURN",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs failed break behavior plus return acceptance back into structure; simple rejection without reclaim quality remains incomplete. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises when return-to-range has already mean-reverted materially and reversal edge is no longer fresh. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if failure has already fully reverted and no new imbalance remains.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "FAILED_BREAK_RETURN",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs failed break behavior plus return acceptance back into structure; simple rejection without reclaim quality remains incomplete. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises when return-to-range has already mean-reverted materially and reversal edge is no longer fresh. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if failure has already fully reverted and no new imbalance remains.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "FAILED_BREAK_RETURN",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs failed break behavior plus return acceptance back into structure; simple rejection without reclaim quality remains incomplete. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises when return-to-range has already mean-reverted materially and reversal edge is no longer fresh. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if failure has already fully reverted and no new imbalance remains.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "FAILED_BREAK_RETURN",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs failed break behavior plus return acceptance back into structure; simple rejection without reclaim quality remains incomplete. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises when return-to-range has already mean-reverted materially and reversal edge is no longer fresh. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if failure has already fully reverted and no new imbalance remains. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "FAILED_BREAK_RETURN",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs failed break behavior plus return acceptance back into structure; simple rejection without reclaim quality remains incomplete. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises when return-to-range has already mean-reverted materially and reversal edge is no longer fresh. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if failure has already fully reverted and no new imbalance remains.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture. This regime is structurally late-sensitive for chase behavior.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "trigger_archetype": "FAILED_BREAK_RETURN",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_RECLAIM_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs failed break behavior plus return acceptance back into structure; simple rejection without reclaim quality remains incomplete.",
+      "lateness_risk_note": "Late risk rises when return-to-range has already mean-reverted materially and reversal edge is no longer fresh.",
+      "exhaustion_risk_note": "Exhaustion risk rises if failure has already fully reverted and no new imbalance remains. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "COMPRESSION_RELEASE",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs compression quality plus decisive release; release without follow-through is timing-deterioration risk. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises quickly once release bars have already expanded and structure is no longer compressed. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises after release has already expanded without sustained continuation or after volatility spike distortion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "COMPRESSION_RELEASE",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs compression quality plus decisive release; release without follow-through is timing-deterioration risk. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises quickly once release bars have already expanded and structure is no longer compressed. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises after release has already expanded without sustained continuation or after volatility spike distortion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "COMPRESSION_RELEASE",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs compression quality plus decisive release; release without follow-through is timing-deterioration risk. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises quickly once release bars have already expanded and structure is no longer compressed. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises after release has already expanded without sustained continuation or after volatility spike distortion.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "COMPRESSION_RELEASE",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs compression quality plus decisive release; release without follow-through is timing-deterioration risk. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises quickly once release bars have already expanded and structure is no longer compressed. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises after release has already expanded without sustained continuation or after volatility spike distortion. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_ALLOWED_PRIMARY",
+      "trigger_archetype": "COMPRESSION_RELEASE",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs compression quality plus decisive release; release without follow-through is timing-deterioration risk.",
+      "lateness_risk_note": "Late risk rises quickly once release bars have already expanded and structure is no longer compressed.",
+      "exhaustion_risk_note": "Exhaustion risk rises after release has already expanded without sustained continuation or after volatility spike distortion.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "COMPRESSION_RELEASE",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs compression quality plus decisive release; release without follow-through is timing-deterioration risk. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises quickly once release bars have already expanded and structure is no longer compressed. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises after release has already expanded without sustained continuation or after volatility spike distortion.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "trigger_archetype": "COMPRESSION_RELEASE",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs compression quality plus decisive release; release without follow-through is timing-deterioration risk.",
+      "lateness_risk_note": "Late risk rises quickly once release bars have already expanded and structure is no longer compressed.",
+      "exhaustion_risk_note": "Exhaustion risk rises after release has already expanded without sustained continuation or after volatility spike distortion. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_BREAK_ACCEPT_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs break quality plus acceptance/close quality beyond the break; expansion without acceptance degrades timing quality quickly. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises after multi-bar expansion without fresh acceptance; breakout chase conditions degrade timing. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high when expansion bars are already extended or acceptance arrives only after obvious impulse completion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_BREAK_ACCEPT_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs break quality plus acceptance/close quality beyond the break; expansion without acceptance degrades timing quality quickly. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises after multi-bar expansion without fresh acceptance; breakout chase conditions degrade timing. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high when expansion bars are already extended or acceptance arrives only after obvious impulse completion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_BREAK_ACCEPT_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs break quality plus acceptance/close quality beyond the break; expansion without acceptance degrades timing quality quickly. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises after multi-bar expansion without fresh acceptance; breakout chase conditions degrade timing. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high when expansion bars are already extended or acceptance arrives only after obvious impulse completion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_BREAK_ACCEPT_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs break quality plus acceptance/close quality beyond the break; expansion without acceptance degrades timing quality quickly. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises after multi-bar expansion without fresh acceptance; breakout chase conditions degrade timing. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high when expansion bars are already extended or acceptance arrives only after obvious impulse completion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_BREAK_ACCEPT_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs break quality plus acceptance/close quality beyond the break; expansion without acceptance degrades timing quality quickly.",
+      "lateness_risk_note": "Late risk rises after multi-bar expansion without fresh acceptance; breakout chase conditions degrade timing. This regime is structurally late-sensitive for chase behavior.",
+      "exhaustion_risk_note": "Exhaustion risk is high when expansion bars are already extended or acceptance arrives only after obvious impulse completion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_BREAK_ACCEPT_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs break quality plus acceptance/close quality beyond the break; expansion without acceptance degrades timing quality quickly. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises after multi-bar expansion without fresh acceptance; breakout chase conditions degrade timing. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high when expansion bars are already extended or acceptance arrives only after obvious impulse completion. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_BREAK_ACCEPT_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs break quality plus acceptance/close quality beyond the break; expansion without acceptance degrades timing quality quickly. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises after multi-bar expansion without fresh acceptance; breakout chase conditions degrade timing. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high when expansion bars are already extended or acceptance arrives only after obvious impulse completion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_BREAK_ACCEPT_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs break quality plus acceptance/close quality beyond the break; expansion without acceptance degrades timing quality quickly. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises after multi-bar expansion without fresh acceptance; breakout chase conditions degrade timing. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high when expansion bars are already extended or acceptance arrives only after obvious impulse completion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_BREAK_ACCEPT_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs break quality plus acceptance/close quality beyond the break; expansion without acceptance degrades timing quality quickly. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises after multi-bar expansion without fresh acceptance; breakout chase conditions degrade timing. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high when expansion bars are already extended or acceptance arrives only after obvious impulse completion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_BREAK_ACCEPT_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs break quality plus acceptance/close quality beyond the break; expansion without acceptance degrades timing quality quickly. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises after multi-bar expansion without fresh acceptance; breakout chase conditions degrade timing. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high when expansion bars are already extended or acceptance arrives only after obvious impulse completion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_BREAK_ACCEPT_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs break quality plus acceptance/close quality beyond the break; expansion without acceptance degrades timing quality quickly.",
+      "lateness_risk_note": "Late risk rises after multi-bar expansion without fresh acceptance; breakout chase conditions degrade timing. This regime is structurally late-sensitive for chase behavior.",
+      "exhaustion_risk_note": "Exhaustion risk is high when expansion bars are already extended or acceptance arrives only after obvious impulse completion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_BREAK_ACCEPT_VALID",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs break quality plus acceptance/close quality beyond the break; expansion without acceptance degrades timing quality quickly. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises after multi-bar expansion without fresh acceptance; breakout chase conditions degrade timing. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk is high when expansion bars are already extended or acceptance arrives only after obvious impulse completion. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs prior displacement plus orderly reentry/hold behavior; reentry without preserved initiative quality is incomplete. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises when the post-displacement pullback/reentry window has already passed. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if reentry follows an aging displacement that no longer has initiative quality.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs prior displacement plus orderly reentry/hold behavior; reentry without preserved initiative quality is incomplete. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises when the post-displacement pullback/reentry window has already passed. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if reentry follows an aging displacement that no longer has initiative quality.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs prior displacement plus orderly reentry/hold behavior; reentry without preserved initiative quality is incomplete. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises when the post-displacement pullback/reentry window has already passed. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if reentry follows an aging displacement that no longer has initiative quality.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs prior displacement plus orderly reentry/hold behavior; reentry without preserved initiative quality is incomplete.",
+      "lateness_risk_note": "Late risk rises when the post-displacement pullback/reentry window has already passed. This regime is structurally late-sensitive for chase behavior.",
+      "exhaustion_risk_note": "Exhaustion risk rises if reentry follows an aging displacement that no longer has initiative quality.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs prior displacement plus orderly reentry/hold behavior; reentry without preserved initiative quality is incomplete. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises when the post-displacement pullback/reentry window has already passed. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises if reentry follows an aging displacement that no longer has initiative quality. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs continuation confirmation through close quality, expansion quality, and follow-through quality; momentum narrative alone is insufficient. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises once continuation impulse is extended without nearby reset or reentry structure. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises when continuation depends on already stretched initiative with no structure reset.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs continuation confirmation through close quality, expansion quality, and follow-through quality; momentum narrative alone is insufficient. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "Late risk rises once continuation impulse is extended without nearby reset or reentry structure. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises when continuation depends on already stretched initiative with no structure reset.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs continuation confirmation through close quality, expansion quality, and follow-through quality; momentum narrative alone is insufficient. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises once continuation impulse is extended without nearby reset or reentry structure. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises when continuation depends on already stretched initiative with no structure reset.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs continuation confirmation through close quality, expansion quality, and follow-through quality; momentum narrative alone is insufficient.",
+      "lateness_risk_note": "Late risk rises once continuation impulse is extended without nearby reset or reentry structure. This regime is structurally late-sensitive for chase behavior.",
+      "exhaustion_risk_note": "Exhaustion risk rises when continuation depends on already stretched initiative with no structure reset.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_LATE",
+        "TRIGGER_EXHAUSTED",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs continuation confirmation through close quality, expansion quality, and follow-through quality; momentum narrative alone is insufficient. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "Late risk rises once continuation impulse is extended without nearby reset or reentry structure. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises when continuation depends on already stretched initiative with no structure reset. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "MICRO_EXPANSION_RELEASE",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs small-structure release and immediate follow-through; this archetype is highly sensitive to weak expansion quality. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "This archetype is very late-sensitive; delay often turns it from release into noise. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises almost immediately if follow-through stalls; micro expansion is fragile.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "MICRO_EXPANSION_RELEASE",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs small-structure release and immediate follow-through; this archetype is highly sensitive to weak expansion quality. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "This archetype is very late-sensitive; delay often turns it from release into noise. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises almost immediately if follow-through stalls; micro expansion is fragile.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "MICRO_EXPANSION_RELEASE",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs small-structure release and immediate follow-through; this archetype is highly sensitive to weak expansion quality. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "This archetype is very late-sensitive; delay often turns it from release into noise. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises almost immediately if follow-through stalls; micro expansion is fragile.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "MICRO_EXPANSION_RELEASE",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs small-structure release and immediate follow-through; this archetype is highly sensitive to weak expansion quality. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "This archetype is very late-sensitive; delay often turns it from release into noise. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises almost immediately if follow-through stalls; micro expansion is fragile. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "trigger_archetype": "MICRO_EXPANSION_RELEASE",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs small-structure release and immediate follow-through; this archetype is highly sensitive to weak expansion quality. Current regime posture is CONDITIONAL, so incomplete confirmation should default to non-readiness.",
+      "lateness_risk_note": "This archetype is very late-sensitive; delay often turns it from release into noise. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises almost immediately if follow-through stalls; micro expansion is fragile.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "MICRO_EXPANSION_RELEASE",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs small-structure release and immediate follow-through; this archetype is highly sensitive to weak expansion quality. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "This archetype is very late-sensitive; delay often turns it from release into noise. This regime is structurally late-sensitive for chase behavior. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises almost immediately if follow-through stalls; micro expansion is fragile.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "trigger_archetype": "MICRO_EXPANSION_RELEASE",
+      "primary_timing_state_family": [
+        "PRE_TRIGGER",
+        "TRIGGER_READY",
+        "TRIGGER_VALIDATED"
+      ],
+      "secondary_timing_state_family": [
+        "TRIGGER_INCOMPLETE_CONFIRMATION",
+        "TRIGGER_LATE",
+        "TRIGGER_FAILED"
+      ],
+      "confirmation_profile_note": "Needs small-structure release and immediate follow-through; this archetype is highly sensitive to weak expansion quality. Current regime posture is WEAK_FIT, so even apparent confirmation should be treated cautiously.",
+      "lateness_risk_note": "This archetype is very late-sensitive; delay often turns it from release into noise. Current regime posture increases lateness sensitivity.",
+      "exhaustion_risk_note": "Exhaustion risk rises almost immediately if follow-through stalls; micro expansion is fragile. Transition/dirty conditions amplify exhaustion and false continuation risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "primary_timing_state_family": [
+        "TRIGGER_NOT_APPLICABLE"
+      ],
+      "secondary_timing_state_family": [],
+      "confirmation_profile_note": "Regime posture is SUPPRESSED; treat timing as structurally non-applicable even if a familiar pattern seems present.",
+      "lateness_risk_note": "Lateness is not relevant because the trigger is not applicable under current regime posture.",
+      "exhaustion_risk_note": "Exhaustion handling is not applicable because the trigger is suppressed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    }
+  ],
+  "timing_boundary_note": "Timing map defines why-now timing architecture only. It does not grant runtime execution permission or alter current entry behavior."
+}

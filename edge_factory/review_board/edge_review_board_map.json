@@ -1,0 +1,159 @@
+{
+  "artifact_role": "EDGE_REVIEW_BOARD_MAP",
+  "artifact_authority_class": "AUTHORITATIVE_EDGE_FACTORY_REVIEW_BOARD_MAP",
+  "edge_review_board_map_version": "E11_EDGE_REVIEW_BOARD_MAP_V1",
+  "phase_id": "E11",
+  "board_roles": [
+    {
+      "role_name": "BOARD_CHAIR",
+      "role_purpose": "Owns agenda discipline and boundary protection for strategic edge review.",
+      "prohibition_note": "No runtime control, no live approval authority."
+    },
+    {
+      "role_name": "STRATEGIC_EDGE_REVIEWER",
+      "role_purpose": "Reviews family quality, concentration, fragility, and strategic fit across the factory.",
+      "prohibition_note": "No direct mutation or runtime permission."
+    },
+    {
+      "role_name": "EVIDENCE_CURATOR",
+      "role_purpose": "Prepares scorecard, governance, enrichment, and architecture inputs for board review.",
+      "prohibition_note": "No independent promotion/suppression action."
+    },
+    {
+      "role_name": "GOVERNANCE_SECRETARIAT",
+      "role_purpose": "Records findings, outcomes, and lineage references for later governance use.",
+      "prohibition_note": "No live control surface."
+    }
+  ],
+  "board_review_inputs_defined": [
+    "current canon status",
+    "zone coverage",
+    "regime mapping",
+    "timing/trigger architecture",
+    "invalidation/risk geometry",
+    "exit architecture",
+    "scorecards/runtime accounting",
+    "governance postures",
+    "enrichment signals",
+    "market-native concentration or gaps",
+    "edge inventory/crowding/gap signals"
+  ],
+  "review_board_records": [
+    {
+      "review_record_id": "ERB_001",
+      "review_type": "PERIODIC_STRATEGIC_REVIEW",
+      "reviewed_scope": "Current core canon and bounded active family stack across all zones.",
+      "primary_inputs": [
+        "MQL5/Files/AI/edge_factory/canon/zone_canon_status.json",
+        "MQL5/Files/AI/edge_factory/regime/regime_edge_status.json",
+        "MQL5/Files/AI/edge_factory/scorecards/runtime_accounting_status.json",
+        "MQL5/Files/AI/edge_factory/governance/edge_governance_status.json"
+      ],
+      "key_findings": "Factory currently has its strongest structurally coherent backbone in TREND_CONTINUATION, RANGE_MEAN_RECLAIM, REVERSAL_EXHAUSTION, and COMPRESSION contexts. Expansion-side conditional families remain materially less settled.",
+      "strategic_concern_note": "Preserve focus on coherent families instead of spreading attention across fragile conditional labels.",
+      "concentration_or_gap_note": "Persistent gaps remain in TREND_PULLBACK, EXPANSION_CONTINUATION, and MICRO_RANGE_EXPANSION coverage. Concentration risk remains around a narrow set of stronger families.",
+      "overlap_note": "Range/reversal and continuation/expansion boundary overlap requires continued naming and scope discipline.",
+      "fragility_note": "Fragility remains visible in conditional expansion and micro-range families.",
+      "enrichment_value_note": "Enrichment remains useful when it sharpens strong families or resolves sparse zones; low-value loops should not dominate attention.",
+      "recommended_outcome": "STRATEGIC_FOCUS_RECOMMENDED",
+      "confidence_posture": "MODERATE",
+      "lineage_reference": "E3 zone canon + E4 regime map + E8 scorecards + E9 governance + E10 enrichment"
+    },
+    {
+      "review_record_id": "ERB_002",
+      "review_type": "DETERIORATION_ESCALATION_REVIEW",
+      "reviewed_scope": "Families with fragile or unproven posture under current accounting/governance visibility.",
+      "primary_inputs": [
+        "MQL5/Files/AI/edge_factory/scorecards/edge_scorecards.json",
+        "MQL5/Files/AI/edge_factory/governance/edge_governance_map.json",
+        "MQL5/Files/AI/edge_factory/risk/invalidation_risk_status.json"
+      ],
+      "key_findings": "EXPANSION_CONTINUATION, VOL_BREAKOUT, MICRO_RANGE_BREAK, and TREND_PULLBACK_CONTINUATION show fragile or unproven characteristics without enough evidence depth to justify broader confidence.",
+      "strategic_concern_note": "Repeated fragility without resolution can consume governance bandwidth and create false optionality.",
+      "concentration_or_gap_note": "Fragility is concentrated in narrower expansion and pullback contexts rather than evenly distributed across the canon.",
+      "overlap_note": "Some fragile families overlap with stronger neighboring zones, which increases the temptation to over-credit them.",
+      "fragility_note": "Fragility is already visible in scorecard and governance posture, even before live deterioration accounting is active.",
+      "enrichment_value_note": "Only enrichment that materially clarifies these families should re-enter higher-priority review.",
+      "recommended_outcome": "STRATEGIC_DEPRIORITIZE",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "lineage_reference": "E8 scorecards + E9 governance + E10 enrichment"
+    },
+    {
+      "review_record_id": "ERB_003",
+      "review_type": "COVERAGE_GAP_REVIEW",
+      "reviewed_scope": "Sparse or underseeded zones and weak market-native support concentration.",
+      "primary_inputs": [
+        "MQL5/Files/AI/edge_factory/canon/zone_canon_status.json",
+        "MQL5/Files/AI/edge_factory/market_native/market_native_manifest.json",
+        "MQL5/Files/AI/edge_factory/enrichment/edge_enrichment_status.json"
+      ],
+      "key_findings": "TREND_PULLBACK, EXPANSION_CONTINUATION, and MICRO_RANGE_EXPANSION remain sparse zones with limited structural depth relative to the rest of the canon.",
+      "strategic_concern_note": "Sparse zones can become neglected blind spots or attract low-quality label inflation if not handled deliberately.",
+      "concentration_or_gap_note": "Coverage gaps remain persistent rather than temporary in these zones.",
+      "overlap_note": "Sparse zones also borrow heavily from neighboring stronger zones, which reduces their distinctiveness.",
+      "fragility_note": "Sparse zones are vulnerable to weak evidence overinterpretation.",
+      "enrichment_value_note": "Future enrichment is highest value when it fills genuine structural gaps rather than multiplying weak aliases.",
+      "recommended_outcome": "STRATEGIC_RESEARCH_MORE",
+      "confidence_posture": "MODERATE",
+      "lineage_reference": "E2 market-native + E3 zone canon + E10 enrichment"
+    },
+    {
+      "review_record_id": "ERB_004",
+      "review_type": "OVERLAP_CROWDING_REVIEW",
+      "reviewed_scope": "Zones and families with meaningful overlap, naming crowding, or scope bleed.",
+      "primary_inputs": [
+        "MQL5/Files/AI/edge_factory/canon/zone_canon_map.json",
+        "MQL5/Files/AI/edge_factory/regime/regime_edge_status.json",
+        "MQL5/Files/AI/edge_factory/governance/edge_governance_status.json"
+      ],
+      "key_findings": "Reversal/reclaim overlap and continuation/pullback/expansion overlap remain structurally meaningful; without discipline they can inflate canon clutter and blur accountability.",
+      "strategic_concern_note": "Overlap is acceptable when it is explicit and bounded, but not when it multiplies labels faster than evidence.",
+      "concentration_or_gap_note": "Overlap is strongest where a smaller number of families are reused across multiple neighboring contexts.",
+      "overlap_note": "This review exists to keep the canon compact and non-duplicative.",
+      "fragility_note": "Overlapping weak families can look richer than they really are.",
+      "enrichment_value_note": "Reentry should favor rescoping or narrowing rather than creating new labels for the same behavior.",
+      "recommended_outcome": "STRATEGIC_TIGHTEN_SCOPE",
+      "confidence_posture": "MODERATE",
+      "lineage_reference": "E3 zone canon + E4 regime map + E9 governance"
+    },
+    {
+      "review_record_id": "ERB_005",
+      "review_type": "ENRICHMENT_VALUE_REVIEW",
+      "reviewed_scope": "Current enrichment loop outputs and repeated low-value reentry signals.",
+      "primary_inputs": [
+        "MQL5/Files/AI/edge_factory/enrichment/edge_enrichment_loop_map.json",
+        "MQL5/Files/AI/edge_factory/enrichment/edge_enrichment_status.json",
+        "MQL5/Files/AI/edge_factory/governance/edge_governance_status.json"
+      ],
+      "key_findings": "Enrichment loops are already valuable for rescoping stronger families, but repeated low-value reentry signals cluster around fragile expansion and micro-range families.",
+      "strategic_concern_note": "Low-value enrichment noise can crowd out genuinely strategic enrichment work.",
+      "concentration_or_gap_note": "Loop-noise is not evenly distributed; it clusters around already weak or pressure-heavy contexts.",
+      "overlap_note": "Repeated rescoping of near-duplicate contexts should not substitute for evidence.",
+      "fragility_note": "Fragile families are more likely to generate low-value enrichment churn.",
+      "enrichment_value_note": "Current evidence supports deprioritizing repetitive low-value loops while retaining targeted reentry for stronger families.",
+      "recommended_outcome": "STRATEGIC_DEPRIORITIZE",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "lineage_reference": "E10 enrichment + E9 governance + E8 scorecards"
+    },
+    {
+      "review_record_id": "ERB_006",
+      "review_type": "SUPPRESSION_ESCALATION_REVIEW",
+      "reviewed_scope": "Families with repeated suppression pressure or escalation need.",
+      "primary_inputs": [
+        "MQL5/Files/AI/edge_factory/governance/edge_governance_status.json",
+        "MQL5/Files/AI/edge_factory/scorecards/runtime_accounting_status.json",
+        "MQL5/Files/AI/edge_factory/enrichment/edge_enrichment_status.json"
+      ],
+      "key_findings": "EXPANSION_CONTINUATION already carries strong suppression pressure, while VOL_BREAKOUT and MICRO_RANGE_BREAK remain meaningful review cases with fragility, poor geometry interaction, and weak evidence depth.",
+      "strategic_concern_note": "Suppression pressure must remain governed and strategic; it cannot quietly become live disabling.",
+      "concentration_or_gap_note": "Suppression pressure concentrates in a small set of expansion-oriented and micro-range families.",
+      "overlap_note": "Some suppression-heavy families sit near stronger neighboring families, which raises substitution and misattribution risk.",
+      "fragility_note": "Repeated fragility is central to this escalation review.",
+      "enrichment_value_note": "Further enrichment should either materially clarify these families or redirect them toward archive/research-only pathways.",
+      "recommended_outcome": "STRATEGIC_ESCALATE_FOR_LATER_ACTION_PREPARATION",
+      "confidence_posture": "MODERATE",
+      "lineage_reference": "E9 governance + E10 enrichment + E8 scorecards"
+    }
+  ],
+  "review_board_boundary_note": "These records provide strategic oversight context only. They do not create live approvals, runtime control, or direct edge mutation."
+}

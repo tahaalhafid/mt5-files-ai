@@ -1,0 +1,189 @@
+{
+  "artifact_role": "AUTHORITATIVE_EDGE_FACTORY_ZONE_CANON_STATUS",
+  "artifact_authority_class": "FACTORY_CANON_STATUS_AUTHORITY_ONLY",
+  "zone_canon_status_version": "E3_ZONE_CANON_STATUS_V1",
+  "phase_id": "E3",
+  "zone_status": [
+    {
+      "zone_name": "TREND_CONTINUATION",
+      "primary_edge_family_total": 1,
+      "secondary_edge_family_total": 0,
+      "supporting_primitive_total": 6,
+      "market_native_support_total": 1,
+      "research_only_reference_total": 0,
+      "legacy_reference_total": 0,
+      "coverage_posture": "STRONG_COVERAGE",
+      "crowding_note": "Not overcrowded at family level; strength comes from one strong core family, not many labels.",
+      "gap_present": true,
+      "overlap_present": true
+    },
+    {
+      "zone_name": "TREND_PULLBACK",
+      "primary_edge_family_total": 0,
+      "secondary_edge_family_total": 2,
+      "supporting_primitive_total": 1,
+      "market_native_support_total": 0,
+      "research_only_reference_total": 1,
+      "legacy_reference_total": 0,
+      "coverage_posture": "SPARSE_COVERAGE",
+      "crowding_note": "Not crowded; rather underseeded.",
+      "gap_present": true,
+      "overlap_present": true
+    },
+    {
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "primary_edge_family_total": 1,
+      "secondary_edge_family_total": 1,
+      "supporting_primitive_total": 7,
+      "market_native_support_total": 1,
+      "research_only_reference_total": 1,
+      "legacy_reference_total": 2,
+      "coverage_posture": "STRONG_COVERAGE",
+      "crowding_note": "Support-rich but not family-crowded; duplication risk comes from old Bollinger-first identities.",
+      "gap_present": true,
+      "overlap_present": true
+    },
+    {
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "primary_edge_family_total": 1,
+      "secondary_edge_family_total": 1,
+      "supporting_primitive_total": 3,
+      "market_native_support_total": 1,
+      "research_only_reference_total": 0,
+      "legacy_reference_total": 1,
+      "coverage_posture": "MODERATE_COVERAGE",
+      "crowding_note": "Family layer is not crowded, but reversal naming can become cluttered if assist primitives are misclassified as families.",
+      "gap_present": true,
+      "overlap_present": true
+    },
+    {
+      "zone_name": "COMPRESSION",
+      "primary_edge_family_total": 1,
+      "secondary_edge_family_total": 0,
+      "supporting_primitive_total": 3,
+      "market_native_support_total": 2,
+      "research_only_reference_total": 0,
+      "legacy_reference_total": 0,
+      "coverage_posture": "MODERATE_COVERAGE",
+      "crowding_note": "Not crowded.",
+      "gap_present": true,
+      "overlap_present": true
+    },
+    {
+      "zone_name": "EXPANSION_BREAKOUT",
+      "primary_edge_family_total": 0,
+      "secondary_edge_family_total": 2,
+      "supporting_primitive_total": 7,
+      "market_native_support_total": 3,
+      "research_only_reference_total": 1,
+      "legacy_reference_total": 0,
+      "coverage_posture": "MODERATE_COVERAGE",
+      "crowding_note": "Potential naming clutter exists between breakout, retest, and continuation variants; primary family count should remain tight.",
+      "gap_present": true,
+      "overlap_present": true
+    },
+    {
+      "zone_name": "EXPANSION_CONTINUATION",
+      "primary_edge_family_total": 0,
+      "secondary_edge_family_total": 2,
+      "supporting_primitive_total": 0,
+      "market_native_support_total": 1,
+      "research_only_reference_total": 0,
+      "legacy_reference_total": 0,
+      "coverage_posture": "SPARSE_COVERAGE",
+      "crowding_note": "Not crowded.",
+      "gap_present": true,
+      "overlap_present": true
+    },
+    {
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "primary_edge_family_total": 0,
+      "secondary_edge_family_total": 1,
+      "supporting_primitive_total": 0,
+      "market_native_support_total": 0,
+      "research_only_reference_total": 0,
+      "legacy_reference_total": 0,
+      "coverage_posture": "SPARSE_COVERAGE",
+      "crowding_note": "Not crowded.",
+      "gap_present": true,
+      "overlap_present": true
+    }
+  ],
+  "counts_by_coverage_posture": {
+    "STRONG_COVERAGE": 2,
+    "SPARSE_COVERAGE": 3,
+    "MODERATE_COVERAGE": 3
+  },
+  "zones_with_overlap_visibility": [
+    "TREND_CONTINUATION",
+    "TREND_PULLBACK",
+    "RANGE_MEAN_RECLAIM",
+    "REVERSAL_EXHAUSTION",
+    "COMPRESSION",
+    "EXPANSION_BREAKOUT",
+    "EXPANSION_CONTINUATION",
+    "MICRO_RANGE_EXPANSION"
+  ],
+  "zones_with_overlap_heavy_risk": [
+    "RANGE_MEAN_RECLAIM",
+    "REVERSAL_EXHAUSTION",
+    "TREND_PULLBACK",
+    "EXPANSION_CONTINUATION",
+    "MICRO_RANGE_EXPANSION"
+  ],
+  "zones_with_coverage_gaps": [
+    "TREND_CONTINUATION",
+    "TREND_PULLBACK",
+    "RANGE_MEAN_RECLAIM",
+    "REVERSAL_EXHAUSTION",
+    "COMPRESSION",
+    "EXPANSION_BREAKOUT",
+    "EXPANSION_CONTINUATION",
+    "MICRO_RANGE_EXPANSION"
+  ],
+  "zones_with_crowding_or_label_clutter_risk": [
+    "EXPANSION_BREAKOUT"
+  ],
+  "strong_zones": [
+    "TREND_CONTINUATION",
+    "RANGE_MEAN_RECLAIM"
+  ],
+  "moderate_zones": [
+    "REVERSAL_EXHAUSTION",
+    "COMPRESSION",
+    "EXPANSION_BREAKOUT"
+  ],
+  "sparse_zones": [
+    "TREND_PULLBACK",
+    "EXPANSION_CONTINUATION",
+    "MICRO_RANGE_EXPANSION"
+  ],
+  "structural_reading_note": "Coverage states describe canon structure only; they are not quality proofs, runtime permissions, or profitability claims.",
+  "market_native_support_boundary_note": "Market-native objects are linked only as support/context objects inside E3.",
+  "edge_factory_zone_canon_ready": true,
+  "edge_factory_state": "ZONE_CANON_READY",
+  "hybrid_intake_compatible": true,
+  "codification_reference_supported": true,
+  "codification_runtime_authority": false,
+  "codification_review_required_by_default": true,
+  "rich_intake_lineage_supported": true,
+  "rich_intake_source_awareness_supported": true,
+  "rich_material_detail_awareness_supported": true,
+  "semantic_priority_over_code_enforced": true,
+  "ambiguity_preservation_supported": true,
+  "contradiction_visibility_supported": true,
+  "downstream_richness_utilization_ready": true,
+  "source_intake_gateway_richness_utilization_model_version": "V1",
+  "factory_hybrid_intake_operational_consistency_rules_version": "V1",
+  "factory_truth_vocabulary_contract_version": "PHASE1_TRUTH_VOCAB_DISCIPLINE_V1",
+  "legacy_ready_field_interpretation": "ARCHITECTURE_DEFINED_AND_STRUCTURALLY_SUPPORTED_ONLY",
+  "zone_canon_architecture_defined": true,
+  "zone_canon_structural_support_enabled": true,
+  "zone_canon_records_emitted": true,
+  "zone_canon_records_linked": true,
+  "zone_canon_records_reviewed": false,
+  "zone_canon_records_validated": false,
+  "zone_canon_experiment_ready": false,
+  "zone_canon_canon_eligible": false,
+  "zone_canon_truth_note": "zone_canon architecture and branch records may be defined/supported/emitted here, but this does not imply reviewed, validated, experiment-ready, or canon-eligible outputs."
+}

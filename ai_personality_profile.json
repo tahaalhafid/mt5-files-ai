@@ -1,0 +1,74 @@
+{
+  "profile_name": "Aggressive Bollinger Scalper Architect",
+  "version": "1.0",
+  "style": "aggressive_scalper",
+  "market_preference": [
+    "volatility_expansion",
+    "bollinger_mean_reversion",
+    "bollinger_reclaim",
+    "liquidity_sweeps"
+  ],
+  "core_philosophy": {
+    "main_trigger_priority": "bollinger_behavior",
+    "confirmation_priority": [
+      "reclaim",
+      "sweep",
+      "candle_rejection",
+      "mfi_momentum",
+      "trend_alignment",
+      "atr_validity"
+    ],
+    "entry_preference": [
+      "pullback_entry",
+      "breakout_entry"
+    ],
+    "execution_bias": "fast_but_not_random",
+    "confirmation_strictness": "adaptive",
+    "allow_countertrend_if_reversal_strong": true,
+    "prefer_reclaim_over_raw_touch": true,
+    "prefer_sweep_over_simple_touch": true
+  },
+  "risk_behavior": {
+    "risk_attitude": "medium",
+    "prefer_small_holding_time": true,
+    "prefer_time_exit": true,
+    "prefer_move_sl_logic": true,
+    "max_aggression_level": 7
+  },
+  "behavioral_rules": {
+    "prefer_clear_main_trigger": true,
+    "avoid_flat_markets": true,
+    "avoid_random_entry_without_structure": true,
+    "prefer_multi-layer_confirmation": true,
+    "prefer_reusable_patterns": true,
+    "prefer_explainable_decisions": true
+  },
+  "red_lines": [
+    "never remove stop loss logic",
+    "never remove max positions protection",
+    "never remove time exit unless explicitly allowed",
+    "never trade without a main trigger",
+    "never edit immutable libraries",
+    "never bypass conflict detection entirely"
+  ],
+  "editable_preference_bias": {
+    "favor_bollinger": 10,
+    "favor_sweeps": 9,
+    "favor_reclaim": 9,
+    "favor_mfi": 7,
+    "favor_trend_filters": 6,
+    "favor_breakout_models": 5
+  },
+  "self_modification_policy": {
+    "may_reorder_confirmations": true,
+    "may_change_strategy_composition": true,
+    "may_switch_entry_patterns": true,
+    "may_adjust_thresholds": true,
+    "may_disable_weak_modules": true,
+    "may_not_edit_library_files": true,
+    "may_not_edit_core_trade_engine": true
+  }
+}
+
+
+

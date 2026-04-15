@@ -1,0 +1,71 @@
+{
+  "captured_at_utc": "2026-04-10T08:37:15.915686Z",
+  "stage": {
+    "stage": "exporter",
+    "state": "HISTORICAL_ONLY",
+    "reason_code": "EXPORTER_PACKET_ID_LAGS_OBSERVATION",
+    "details": {
+      "meta": {
+        "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\future_exporter\\runtime\\exporter_status.json",
+        "exists": true,
+        "mtime_utc": "2026-04-10T08:36:58.838418Z",
+        "age_seconds": 17,
+        "size_bytes": 1591
+      },
+      "packet_id": "atas_ind_1775810216",
+      "write_status": "WRITTEN",
+      "rejection_reason": "NONE",
+      "last_run_timestamp": "2026-04-10T08:36:57.9808368+00:00",
+      "last_run_age_seconds": 17,
+      "observation_packet_id": "atas_ind_1775810232",
+      "acquisition_input_meta": {
+        "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\future_exporter\\runtime\\acquisition_input\\acquisition_input_payload.json",
+        "exists": true,
+        "mtime_utc": "2026-04-10T08:36:58.700056Z",
+        "age_seconds": 17,
+        "size_bytes": 3000
+      },
+      "producer_input_meta": {
+        "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\runtime\\producer_input\\atas_export_payload.json",
+        "exists": true,
+        "mtime_utc": "2026-04-10T08:36:58.814875Z",
+        "age_seconds": 17,
+        "size_bytes": 3041
+      },
+      "acquisition_input_age_seconds": 17,
+      "producer_input_age_seconds": 17
+    }
+  },
+  "file_meta": {
+    "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\future_exporter\\runtime\\exporter_status.json",
+    "exists": true,
+    "mtime_utc": "2026-04-10T08:36:58.838418Z",
+    "age_seconds": 17,
+    "size_bytes": 1591
+  },
+  "payload": {
+    "last_run_timestamp": "2026-04-10T08:36:57.9808368+00:00",
+    "exporter_mode": "ONE_SHOT_FILE_EXPORT",
+    "input_mode": "ACQUISITION_SOURCE_FILE",
+    "source_input_path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\future_exporter\\runtime\\acquisition_source\\atas_observation_export.json",
+    "source_type": "ATAS_EXPORT_FILE_DROP",
+    "acquisition_handoff_path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\future_exporter\\runtime\\acquisition_input\\acquisition_input_payload.json",
+    "profile_used": "acquisition_source_file",
+    "packet_id": "atas_ind_1775810216",
+    "source_symbol": "GC",
+    "execution_symbol": "XAUUSD",
+    "freshness_seconds": 180,
+    "level_candidate_count": 2,
+    "source_reference_price": 4774.1,
+    "execution_reference_price": null,
+    "cross_instrument_basis_value": null,
+    "cross_instrument_translation_applied": false,
+    "price_anchor_fields_suppressed": true,
+    "basis_capture_state": "CROSS_INSTRUMENT_SUPPRESSED_EXECUTION_REFERENCE_STALE",
+    "producer_output_path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\runtime\\producer_input\\atas_export_payload.json",
+    "write_status": "WRITTEN",
+    "rejection_reason": "NONE",
+    "trace_id": "ATAS_EXPORTER_1775810217_2b67e7e63c9046ee8ee1da2"
+  },
+  "diagnostic_role": "ATAS_LIVE_CAPTURE_STAGE_SNAPSHOT_NON_AUTHORITATIVE"
+}

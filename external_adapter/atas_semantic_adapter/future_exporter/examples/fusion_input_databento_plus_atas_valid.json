@@ -1,0 +1,83 @@
+{
+  "schema_version": "HYBRID_FUSION_INPUT_EXAMPLE_V1",
+  "expected_case": "DATABENTO_PRESENT_ATAS_PRESENT_ACCEPT",
+  "databento_source_packet": {
+    "schema_version": "DATABENTO_SOURCE_ENVELOPE_V1",
+    "source_packet_id": "db_fusion_pair_001",
+    "source_mode": "FILE_OR_PLACEHOLDER",
+    "source_symbol": "XAUUSD",
+    "execution_symbol": "XAUUSD",
+    "event_time": "2026-04-07T10:05:00Z",
+    "created_time": "2026-04-07T10:05:02Z",
+    "fresh_until": "2026-04-07T10:09:02Z",
+    "source_health": "HEALTHY",
+    "data_quality_state": "HIGH",
+    "packet_confidence": 0.79,
+    "trace_id": "DB_FUSION_PAIR_TRACE_001",
+    "market_state": {
+      "session_context": "LONDON_NY_OVERLAP",
+      "mid_price": 3232.8,
+      "spread_ticks": 6.0,
+      "trade_intensity_state": "ELEVATED",
+      "book_pressure_state": "BUY_PRESSURE",
+      "volatility_state": "MODERATE",
+      "liquidity_state": "STABLE"
+    },
+    "book_trade_state": {
+      "best_bid_price": 3232.77,
+      "best_ask_price": 3232.83,
+      "last_trade_price": 3232.8,
+      "last_trade_size": 2.2,
+      "rolling_volume_hint": 230.0
+    }
+  },
+  "atas_semantic_packet": {
+    "schema_version": "ATAS_SEMANTIC_SOURCE_ENVELOPE_V1",
+    "source_packet_id": "atas_fusion_pair_001",
+    "source_mode": "FILE_OR_PLACEHOLDER",
+    "source_symbol": "XAUUSD",
+    "execution_symbol": "XAUUSD",
+    "event_time": "2026-04-07T10:05:01Z",
+    "created_time": "2026-04-07T10:05:03Z",
+    "fresh_until": "2026-04-07T10:08:30Z",
+    "source_health": "HEALTHY",
+    "data_quality_state": "HIGH",
+    "packet_confidence": 0.77,
+    "trace_id": "ATAS_FUSION_PAIR_TRACE_001",
+    "auto_promote_to_primary": false,
+    "semantic_behavior_tags": [
+      "SWEEP_RECLAIM",
+      "SEMANTIC_PARITY"
+    ],
+    "microstructure_interpretation": {
+      "liquidity_sweep_state": "SWEEP_DOWN_RECENT",
+      "absorption_state": "STRONG_BUY",
+      "delta_bias_state": "POSITIVE",
+      "imbalance_state": "BUY_IMBALANCE",
+      "continuation_exhaustion_hint": "LOW"
+    },
+    "level_behavior_evidence": [
+      {
+        "level_price": 3231.9,
+        "level_side_candidate": "SUPPORT_CANDIDATE",
+        "level_class": "INTRADAY",
+        "level_origin": "ATAS_SEMANTIC_BRANCH",
+        "session_context": "LONDON_NY_OVERLAP",
+        "absorption_strength": 0.72,
+        "sweep_detected": true,
+        "reclaim_confirmed": true,
+        "imbalance_ratio": 1.25,
+        "delta_divergence_state": "BULLISH_DIVERGENCE",
+        "exhaustion_hint": "LOW",
+        "touch_count_local": 3,
+        "reaction_strength": 0.74,
+        "stability_score": 0.71,
+        "fresh_until": "2026-04-07T10:08:20Z",
+        "invalidation_distance_ticks": 14.0,
+        "candidate_role": "ACTIVE_MONITOR",
+        "market_behavior_tag": "SWEEP_RECLAIM_SUPPORT"
+      }
+    ]
+  }
+}
+

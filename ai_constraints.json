@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "immutable_files": [
+    "LIBRARIES/library_indicators.mqh",
+    "LIBRARIES/library_strategies.mqh",
+    "LIBRARIES/library_entry_patterns.mqh",
+    "LIBRARIES/library_risk_models.mqh",
+    "LIBRARIES/library_filters.mqh",
+    "EA/core_trade_engine.mqh"
+  ],
+  "editable_files": [
+    "AI/ai_build_zone.json",
+    "AI/ai_current_plan.json",
+    "AI/ai_patch_history/"
+  ],
+  "forbidden_actions": [
+    "delete stop loss logic",
+    "remove max open positions guard",
+    "remove magic number filtering",
+    "remove time exit without explicit override",
+    "trade without main trigger",
+    "rewrite immutable library definitions",
+    "disable all conflict handling"
+  ],
+  "planning_limits": {
+    "max_strategies_per_plan": 3,
+    "max_indicators_per_plan": 6,
+    "max_entry_patterns_per_plan": 2,
+    "max_risk_models_per_plan": 2
+  },
+  "change_limits": {
+    "max_major_changes_per_revision": 3,
+    "max_minor_changes_per_revision": 10,
+    "require_reason_for_each_change": true,
+    "require_expected_effect_for_each_change": true
+  },
+  "runtime_safety": {
+    "require_main_trigger": true,
+    "require_exit_logic": true,
+    "require_position_limits": true,
+    "require_conflict_engine": true
+  }
+}
+
+
+

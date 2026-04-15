@@ -1,0 +1,21 @@
+{
+  "schema_version": "ATAS_ADAPTER_CONFIG_V1",
+  "adapter_mode": "ONE_SHOT_SHADOW_ONLY",
+  "input_mode": "PRODUCER_INPUT_FILE",
+  "producer_input_path": "..\\runtime\\producer_input",
+  "default_producer_input_file": "atas_export_payload.json",
+  "mt5_output_path": "..\\..\\..\\atas_runtime_context.json",
+  "status_output_path": "..\\runtime\\adapter_status.json",
+  "max_packet_age_ms": 180000,
+  "min_packet_confidence": 0.35,
+  "allowed_source_modes": [
+    "LIVE"
+  ],
+  "allowed_quality_states": [
+    "HIGH",
+    "MEDIUM"
+  ],
+  "max_level_candidates": 3,
+  "overlay_weight_cap": 0.25,
+  "enforce_shadow_only": true
+}

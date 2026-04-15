@@ -1,0 +1,10 @@
+------------------------------------------------------------
+COUNCIL MODE / SYSTEM REPORT
+------------------------------------------------------------
+status: STALE_RESET_PENDING_REBUILD
+artifact_authority_class: NON_AUTHORITATIVE_REBUILDABLE_DERIVED_REPORT
+source_of_truth: runtime-derived from normalized journal/feedback sources
+normalization_phase: S4_JOURNALING_FEEDBACK_NORMALIZATION_PACK
+note: This derived report was reset because prior content could lag normalized journal/feedback semantics and appear more current than it was.
+rebuild_policy: Rebuild by runtime/report generator after S4 normalization baseline.
+trust_rule: Do not treat this file as current operational truth until rebuilt.

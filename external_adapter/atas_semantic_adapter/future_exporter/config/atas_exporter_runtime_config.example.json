@@ -1,0 +1,58 @@
+{
+  "schema_version": "ATAS_EXPORTER_RUNTIME_CONFIG_V1",
+  "exporter_mode": "ONE_SHOT_FILE_EXPORT",
+  "producer_input_target_path": "..\\..\\runtime\\producer_input\\",
+  "default_producer_filename": "atas_export_payload.json",
+  "status_output_path": "..\\runtime\\exporter_status.json",
+  "input_mode": "ACQUISITION_SOURCE_FILE",
+  "observation_input_path": "..\\examples\\observation_input_minimal_valid.json",
+  "acquisition_input_path": "..\\runtime\\acquisition_input\\acquisition_input_payload.json",
+  "acquisition_source_type": "ATAS_EXPORT_FILE_DROP",
+  "acquisition_source_input_path": "..\\runtime\\acquisition_source\\atas_observation_export.json",
+  "acquisition_handoff_path": "..\\runtime\\acquisition_input\\acquisition_input_payload.json",
+  "execution_reference_status_path": "..\\..\\..\\..\\atas_runtime_context_status.json",
+  "execution_reference_max_age_seconds": 300,
+  "reference_alignment_max_ms": 120000,
+  "cross_instrument_basis_abs_max": 10000.0,
+  "profile_fallback_behavior": "MANUAL_MODE_SWITCH_ONLY",
+  "source_platform": "ATAS",
+  "source_mode_default": "LIVE",
+  "symbol_defaults": {
+    "source_symbol": "XAUUSD",
+    "execution_symbol": "XAUUSD"
+  },
+  "freshness_window_seconds_default": 180,
+  "trigger_policy": {
+    "allowed_trigger_mode": "MANUAL_ONE_SHOT",
+    "allow_daemon": false,
+    "allow_watcher": false,
+    "allow_webhook": false
+  },
+  "write_policy": {
+    "write_mode": "ATOMIC_REPLACE",
+    "temp_suffix": ".tmp",
+    "single_file_staging": true
+  },
+  "profile_mode_default": "minimal",
+  "profile_defaults": {
+    "minimal": {
+      "data_quality_state": "MEDIUM",
+      "packet_confidence": 0.56,
+      "overlay_weight_hint": 0.18,
+      "market_state_class": "BALANCED",
+      "session_context": "LONDON"
+    },
+    "rich": {
+      "data_quality_state": "HIGH",
+      "packet_confidence": 0.78,
+      "overlay_weight_hint": 0.23,
+      "market_state_class": "BALANCED_TO_EXPANSION",
+      "session_context": "LONDON_NY_OVERLAP"
+    }
+  },
+  "contract_guarantees": {
+    "producer_evidence_only": true,
+    "no_direct_mt5_shadow_write": true,
+    "no_authority_semantics": true
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "artifact_role": "EDGE_FACTORY_MARKET_NATIVE_OBJECT_STORE",
+  "artifact_authority_class": "AUTHORITATIVE_EDGE_FACTORY_MARKET_NATIVE_OBJECT_STORE",
+  "object_store_version": "E2_MARKET_NATIVE_OBJECT_STORE_V1",
+  "phase_id": "E2",
+  "schema_version": "E2_MARKET_NATIVE_OBJECT_SCHEMA_V1",
+  "object_store_note": "Factory-layer market-native objects only. No runtime licensing. Placeholder seeds remain explicitly non-validated.",
+  "placeholder_seed_only": true,
+  "placeholder_validation_posture": "NOT_RUNTIME_ACTIVE_NOT_EMPIRICALLY_VALIDATED",
+  "market_native_object_total": 10,
+  "counts_by_object_role": {
+    "RAW_MARKET_EVENT": 2,
+    "STRUCTURAL_CONTEXT_OBJECT": 2,
+    "DISPLACEMENT_CONTEXT_OBJECT": 2,
+    "SESSION_CONTEXT_OBJECT": 1,
+    "VOLATILITY_CONTEXT_OBJECT": 2,
+    "TOXICITY_SUPPRESSION_OBJECT": 1
+  },
+  "counts_by_object_class": {
+    "LIQUIDITY_EVENT_CLASS": 2,
+    "STRUCTURE_QUALITY_CLASS": 2,
+    "DISPLACEMENT_RECLAIM_CLASS": 2,
+    "SESSION_VOLATILITY_CLASS": 3,
+    "TOXIC_CONTEXT_CLASS": 1
+  },
+  "market_native_objects": [
+    {
+      "market_native_object_id": "MNO_PLACEHOLDER_SWEEP_RECLAIM_RANGE_EDGE",
+      "object_class": "LIQUIDITY_EVENT_CLASS",
+      "object_subclass": "SWEEP_AND_RECLAIM",
+      "source_class": "MARKET_NATIVE_SOURCE",
+      "trust_tier": "TIER_1_HIGH_TRUST",
+      "object_role": "RAW_MARKET_EVENT",
+      "market_behavior_thesis": "A local liquidity raid at a visible range edge is followed by reclaim back through the raided boundary, suggesting a reversal-quality raw market event rather than continuation acceptance.",
+      "provisional_zone_fit": "RANGE_MEAN_RECLAIM",
+      "provisional_regime_fit": "RANGING_WITH_CLEAN_EDGES",
+      "structural_context_note": "Most relevant when range boundaries are readable and not already structurally degraded.",
+      "liquidity_context_note": "Requires visible edge liquidity sweep and post-sweep reclaim behavior.",
+      "displacement_context_note": "Follow-through displacement should favor reclaim, not continuation away from the edge.",
+      "volatility_context_note": "Best treated cautiously under unstable high-volatility shock conditions.",
+      "session_context_note": "May be more interpretable near meaningful session expansions or edge retests, but not session-dependent by rule.",
+      "toxic_context_note": "Degrades when opposite-side liquidity has already been fully consumed or when sweep quality is unclear.",
+      "directional_bias_hint": "REVERSAL_AFTER_LIQUIDITY_SWEEP",
+      "confidence_posture": "PLACEHOLDER_DESIGN_ONLY",
+      "ambiguity_flags": [
+        "NOT_EMPIRICALLY_VALIDATED",
+        "EDGE_QUALITY_DEPENDS_ON_RANGE_CLARITY"
+      ],
+      "object_limitations": "Factory placeholder only; does not define exact entry, invalidation, or runtime trigger rules.",
+      "lineage_reference": {
+        "phase": "E2",
+        "origin": "market_native_placeholder_seed",
+        "taxonomy_ref": "SWEEP_AND_RECLAIM",
+        "manifest_ref": "MQL5/Files/AI/edge_factory/market_native/market_native_manifest.json"
+      }
+    },
+    {
+      "market_native_object_id": "MNO_PLACEHOLDER_SWEEP_CONTINUATION_EXTERNAL_RANGE",
+      "object_class": "LIQUIDITY_EVENT_CLASS",
+      "object_subclass": "SWEEP_AND_CONTINUATION",
+      "source_class": "MARKET_NATIVE_SOURCE",
+      "trust_tier": "TIER_1_HIGH_TRUST",
+      "object_role": "RAW_MARKET_EVENT",
+      "market_behavior_thesis": "An external range raid resolves into continuation rather than reclaim, indicating the market is using the liquidity event as fuel for directional extension.",
+      "provisional_zone_fit": "EXPANSION_CONTINUATION",
+      "provisional_regime_fit": "TRENDING_EXPANSION",
+      "structural_context_note": "Most relevant when broader structure already favors continuation rather than balanced range repair.",
+      "liquidity_context_note": "The liquidity event is consumed and not meaningfully reclaimed.",
+      "displacement_context_note": "Continuation quality depends on acceptance after the raid rather than immediate rejection.",
+      "volatility_context_note": "Works as raw intelligence only when volatility expansion is directional rather than unstable/choppy.",
+      "session_context_note": "Often most interpretable during expansion sessions rather than dead-hours drift.",
+      "toxic_context_note": "Becomes toxic if the breakout runs directly into near opposing liquidity without acceptance space.",
+      "directional_bias_hint": "CONTINUATION_AFTER_LIQUIDITY_CLEARANCE",
+      "confidence_posture": "PLACEHOLDER_DESIGN_ONLY",
+      "ambiguity_flags": [
+        "NOT_EMPIRICALLY_VALIDATED",
+        "CONTINUATION_QUALITY_DEPENDS_ON_ACCEPTANCE"
+      ],
+      "object_limitations": "Placeholder only; not a runtime breakout trigger.",
+      "lineage_reference": {
+        "phase": "E2",
+        "origin": "market_native_placeholder_seed",
+        "taxonomy_ref": "SWEEP_AND_CONTINUATION",
+        "manifest_ref": "MQL5/Files/AI/edge_factory/market_native/market_native_manifest.json"
+      }
+    },
+    {
+      "market_native_object_id": "MNO_PLACEHOLDER_CLEAN_TREND_STRUCTURE",
+      "object_class": "STRUCTURE_QUALITY_CLASS",
+      "object_subclass": "CLEAN_TREND_STRUCTURE",
+      "source_class": "MARKET_NATIVE_SOURCE",
+      "trust_tier": "TIER_1_HIGH_TRUST",
+      "object_role": "STRUCTURAL_CONTEXT_OBJECT",
+      "market_behavior_thesis": "Directional structure remains orderly enough that continuation-quality market intelligence may be more trustworthy than reversal-quality guesses.",
+      "provisional_zone_fit": "TREND_CONTINUATION",
+      "provisional_regime_fit": "ORDERLY_TRENDING",
+      "structural_context_note": "Successive impulses and pullbacks remain coherent instead of fragmented.",
+      "liquidity_context_note": "Pullback liquidity may serve continuation framing more than reversal framing.",
+      "displacement_context_note": "Displacement tends to align with ongoing direction rather than repeatedly failing.",
+      "volatility_context_note": "Prefer stable or constructive volatility over unstable noisy spikes.",
+      "session_context_note": "Can persist across sessions but quality may strengthen during active directional windows.",
+      "toxic_context_note": "Countertrend fades become more toxic when active initiative remains strong.",
+      "directional_bias_hint": "FOLLOW_ACTIVE_STRUCTURE",
+      "confidence_posture": "PLACEHOLDER_DESIGN_ONLY",
+      "ambiguity_flags": [
+        "NOT_EMPIRICALLY_VALIDATED",
+        "STRUCTURE_QUALITY_THRESHOLD_UNSPECIFIED"
+      ],
+      "object_limitations": "Context object only; does not define an executable trend strategy.",
+      "lineage_reference": {
+        "phase": "E2",
+        "origin": "market_native_placeholder_seed",
+        "taxonomy_ref": "CLEAN_TREND_STRUCTURE",
+        "manifest_ref": "MQL5/Files/AI/edge_factory/market_native/market_native_manifest.json"
+      }
+    },
+    {
+      "market_native_object_id": "MNO_PLACEHOLDER_COMPRESSED_STRUCTURE",
+      "object_class": "STRUCTURE_QUALITY_CLASS",
+      "object_subclass": "COMPRESSED_STRUCTURE",
+      "source_class": "MARKET_NATIVE_SOURCE",
+      "trust_tier": "TIER_1_HIGH_TRUST",
+      "object_role": "STRUCTURAL_CONTEXT_OBJECT",
+      "market_behavior_thesis": "Price compression indicates latent expansion potential, but direction and validity remain unresolved until later acceptance/displacement evidence appears.",
+      "provisional_zone_fit": "COMPRESSION",
+      "provisional_regime_fit": "VOLATILITY_CONTRACTION",
+      "structural_context_note": "Range width contracts and internal movement becomes tighter or more coiled.",
+      "liquidity_context_note": "Liquidity may build at nearby compression boundaries.",
+      "displacement_context_note": "The object is incomplete without later displacement or failed-expansion information.",
+      "volatility_context_note": "Volatility is compressed rather than expanded.",
+      "session_context_note": "May be especially relevant ahead of major session transitions or overlaps.",
+      "toxic_context_note": "Directional prediction is toxic if treated as already resolved before expansion evidence appears.",
+      "directional_bias_hint": "NEUTRAL_UNTIL_EXPANSION",
+      "confidence_posture": "PLACEHOLDER_DESIGN_ONLY",
+      "ambiguity_flags": [
+        "NOT_EMPIRICALLY_VALIDATED",
+        "DIRECTION_UNRESOLVED_BY_DESIGN"
+      ],
+      "object_limitations": "Compression alone is not a license for breakout action.",
+      "lineage_reference": {
+        "phase": "E2",
+        "origin": "market_native_placeholder_seed",
+        "taxonomy_ref": "COMPRESSED_STRUCTURE",
+        "manifest_ref": "MQL5/Files/AI/edge_factory/market_native/market_native_manifest.json"
+      }
+    },
+    {
+      "market_native_object_id": "MNO_PLACEHOLDER_INITIATIVE_DISPLACEMENT",
+      "object_class": "DISPLACEMENT_RECLAIM_CLASS",
+      "object_subclass": "INITIATIVE_DISPLACEMENT",
+      "source_class": "MARKET_NATIVE_SOURCE",
+      "trust_tier": "TIER_1_HIGH_TRUST",
+      "object_role": "DISPLACEMENT_CONTEXT_OBJECT",
+      "market_behavior_thesis": "A meaningful initiative move indicates stronger directional intent than ordinary break behavior and can later support continuation or post-displacement analysis.",
+      "provisional_zone_fit": "EXPANSION_BREAKOUT",
+      "provisional_regime_fit": "DIRECTIONAL_EXPANSION",
+      "structural_context_note": "Often redefines nearby structure quality after the move.",
+      "liquidity_context_note": "May occur after liquidity clearance or may itself create new liquidity asymmetry.",
+      "displacement_context_note": "The object captures initiative quality, not final continuation permission.",
+      "volatility_context_note": "Requires volatility expansion but not necessarily unstable shock conditions.",
+      "session_context_note": "Often more relevant during active expansion sessions.",
+      "toxic_context_note": "Can become toxic if treated as accepted continuation before post-break acceptance is visible.",
+      "directional_bias_hint": "FOLLOW_INITIATIVE_UNTIL_INVALIDATED",
+      "confidence_posture": "PLACEHOLDER_DESIGN_ONLY",
+      "ambiguity_flags": [
+        "NOT_EMPIRICALLY_VALIDATED",
+        "ACCEPTANCE_STILL_REQUIRED"
+      ],
+      "object_limitations": "Raw displacement object only; no runtime entry logic is defined.",
+      "lineage_reference": {
+        "phase": "E2",
+        "origin": "market_native_placeholder_seed",
+        "taxonomy_ref": "INITIATIVE_DISPLACEMENT",
+        "manifest_ref": "MQL5/Files/AI/edge_factory/market_native/market_native_manifest.json"
+      }
+    },
+    {
+      "market_native_object_id": "MNO_PLACEHOLDER_RECLAIM_AFTER_BREAK",
+      "object_class": "DISPLACEMENT_RECLAIM_CLASS",
+      "object_subclass": "RECLAIM_AFTER_BREAK",
+      "source_class": "MARKET_NATIVE_SOURCE",
+      "trust_tier": "TIER_1_HIGH_TRUST",
+      "object_role": "DISPLACEMENT_CONTEXT_OBJECT",
+      "market_behavior_thesis": "A break that is later reclaimed suggests the market did not sustain acceptance beyond the break area and may favor reversion or failed-break interpretation.",
+      "provisional_zone_fit": "REVERSAL_EXHAUSTION",
+      "provisional_regime_fit": "TRANSITIONAL_AFTER_FAILED_BREAK",
+      "structural_context_note": "Most relevant when the break area becomes reclaimable rather than accepted.",
+      "liquidity_context_note": "Break participants may become trapped if reclaim holds.",
+      "displacement_context_note": "Reclaim quality matters more than the initial break itself.",
+      "volatility_context_note": "Works best when follow-through weakens after the break rather than expanding cleanly.",
+      "session_context_note": "Less trustworthy during news-like abnormal volatility.",
+      "toxic_context_note": "Becomes toxic if reclaim is attempted against still-accelerating initiative without structural slowdown.",
+      "directional_bias_hint": "FADE_FAILED_BREAK_IF_RECLAIM_HOLDS",
+      "confidence_posture": "PLACEHOLDER_DESIGN_ONLY",
+      "ambiguity_flags": [
+        "NOT_EMPIRICALLY_VALIDATED",
+        "RECLAIM_HOLD_REQUIREMENT_UNSPECIFIED"
+      ],
+      "object_limitations": "Placeholder only; does not specify hold duration or execution protocol.",
+      "lineage_reference": {
+        "phase": "E2",
+        "origin": "market_native_placeholder_seed",
+        "taxonomy_ref": "RECLAIM_AFTER_BREAK",
+        "manifest_ref": "MQL5/Files/AI/edge_factory/market_native/market_native_manifest.json"
+      }
+    },
+    {
+      "market_native_object_id": "MNO_PLACEHOLDER_LONDON_EXPANSION_BEHAVIOR",
+      "object_class": "SESSION_VOLATILITY_CLASS",
+      "object_subclass": "LONDON_EXPANSION_BEHAVIOR",
+      "source_class": "MARKET_NATIVE_SOURCE",
+      "trust_tier": "TIER_1_HIGH_TRUST",
+      "object_role": "SESSION_CONTEXT_OBJECT",
+      "market_behavior_thesis": "London session may provide structurally cleaner expansion conditions than passive hours, affecting how other market-native events should later be interpreted.",
+      "provisional_zone_fit": "EXPANSION_BREAKOUT",
+      "provisional_regime_fit": "SESSION_EXPANSION_WINDOW",
+      "structural_context_note": "Session behavior interacts with structure quality rather than replacing it.",
+      "liquidity_context_note": "May be relevant when pre-London liquidity pools or Asian range boundaries are nearby.",
+      "displacement_context_note": "Supports interpretation of initiative moves when expansion quality is genuine.",
+      "volatility_context_note": "Expansion tendency rises relative to contraction periods.",
+      "session_context_note": "This object is inherently session-defined.",
+      "toxic_context_note": "Toxic when treated as an edge by itself without structure/liquidity confirmation.",
+      "directional_bias_hint": "NEUTRAL_SESSION_EXPANSION_CONTEXT",
+      "confidence_posture": "PLACEHOLDER_DESIGN_ONLY",
+      "ambiguity_flags": [
+        "NOT_EMPIRICALLY_VALIDATED",
+        "SESSION_EFFECT_DEPENDS_ON_CONTEXT"
+      ],
+      "object_limitations": "Session context only; not a directional signal by itself.",
+      "lineage_reference": {
+        "phase": "E2",
+        "origin": "market_native_placeholder_seed",
+        "taxonomy_ref": "LONDON_EXPANSION_BEHAVIOR",
+        "manifest_ref": "MQL5/Files/AI/edge_factory/market_native/market_native_manifest.json"
+      }
+    },
+    {
+      "market_native_object_id": "MNO_PLACEHOLDER_VOLATILITY_CONTRACTION",
+      "object_class": "SESSION_VOLATILITY_CLASS",
+      "object_subclass": "VOLATILITY_CONTRACTION",
+      "source_class": "MARKET_NATIVE_SOURCE",
+      "trust_tier": "TIER_1_HIGH_TRUST",
+      "object_role": "VOLATILITY_CONTEXT_OBJECT",
+      "market_behavior_thesis": "Contracting volatility can create a precondition for later expansion or breakdown in edge quality, but it does not decide direction by itself.",
+      "provisional_zone_fit": "COMPRESSION",
+      "provisional_regime_fit": "VOLATILITY_CONTRACTION",
+      "structural_context_note": "Most meaningful when compression aligns with readable structure rather than chaos.",
+      "liquidity_context_note": "Contraction can store liquidity around nearby boundaries.",
+      "displacement_context_note": "Requires later displacement evidence to become directional.",
+      "volatility_context_note": "Volatility is suppressing rather than expanding.",
+      "session_context_note": "May intensify before active session transitions.",
+      "toxic_context_note": "Treating contraction as already-resolved breakout authority is toxic.",
+      "directional_bias_hint": "NEUTRAL_COMPRESSION_CONTEXT",
+      "confidence_posture": "PLACEHOLDER_DESIGN_ONLY",
+      "ambiguity_flags": [
+        "NOT_EMPIRICALLY_VALIDATED",
+        "DIRECTION_UNRESOLVED_BY_DESIGN"
+      ],
+      "object_limitations": "Volatility context only; not a breakout trigger.",
+      "lineage_reference": {
+        "phase": "E2",
+        "origin": "market_native_placeholder_seed",
+        "taxonomy_ref": "VOLATILITY_CONTRACTION",
+        "manifest_ref": "MQL5/Files/AI/edge_factory/market_native/market_native_manifest.json"
+      }
+    },
+    {
+      "market_native_object_id": "MNO_PLACEHOLDER_BREAKOUT_INTO_NEAR_OPPOSING_LIQUIDITY",
+      "object_class": "TOXIC_CONTEXT_CLASS",
+      "object_subclass": "BREAKOUT_INTO_NEAR_OPPOSING_LIQUIDITY",
+      "source_class": "MARKET_NATIVE_SOURCE",
+      "trust_tier": "TIER_1_HIGH_TRUST",
+      "object_role": "TOXICITY_SUPPRESSION_OBJECT",
+      "market_behavior_thesis": "A breakout that runs immediately into nearby opposing liquidity is structurally fragile and may deserve suppression or caution later in canon construction.",
+      "provisional_zone_fit": "EXPANSION_BREAKOUT",
+      "provisional_regime_fit": "TOXIC_EXPANSION_CONTEXT",
+      "structural_context_note": "Break quality may be overstated if the path ahead is immediately crowded.",
+      "liquidity_context_note": "Opposing liquidity overhead/underfoot becomes the key problem.",
+      "displacement_context_note": "Even good initial displacement may not survive if opposing liquidity is too close.",
+      "volatility_context_note": "High volatility can worsen slippage/overshoot without solving the structural obstacle.",
+      "session_context_note": "More dangerous during impulsive session moves where path awareness is ignored.",
+      "toxic_context_note": "This object exists to warn against premature breakout optimism.",
+      "directional_bias_hint": "SUPPRESS_CHASING_NEAR_OPPOSING_LIQUIDITY",
+      "confidence_posture": "PLACEHOLDER_DESIGN_ONLY",
+      "ambiguity_flags": [
+        "NOT_EMPIRICALLY_VALIDATED",
+        "DISTANCE_THRESHOLD_UNSPECIFIED"
+      ],
+      "object_limitations": "Suppression-style raw object only; does not issue runtime blocks.",
+      "lineage_reference": {
+        "phase": "E2",
+        "origin": "market_native_placeholder_seed",
+        "taxonomy_ref": "BREAKOUT_INTO_NEAR_OPPOSING_LIQUIDITY",
+        "manifest_ref": "MQL5/Files/AI/edge_factory/market_native/market_native_manifest.json"
+      }
+    },
+    {
+      "market_native_object_id": "MNO_PLACEHOLDER_NEWS_LIKE_ABNORMAL_VOLATILITY",
+      "object_class": "SESSION_VOLATILITY_CLASS",
+      "object_subclass": "NEWS_LIKE_ABNORMAL_VOLATILITY",
+      "source_class": "MARKET_NATIVE_SOURCE",
+      "trust_tier": "TIER_1_HIGH_TRUST",
+      "object_role": "VOLATILITY_CONTEXT_OBJECT",
+      "market_behavior_thesis": "Abnormal event-like volatility can distort otherwise clean market-native readings and should remain a first-class context object rather than be ignored.",
+      "provisional_zone_fit": "UNKNOWN",
+      "provisional_regime_fit": "ABNORMAL_VOLATILITY_SHOCK",
+      "structural_context_note": "Structure quality becomes less reliable under shock conditions.",
+      "liquidity_context_note": "Liquidity may gap, thin, or distort rapidly.",
+      "displacement_context_note": "Displacement quality can be misleading when event shock dominates.",
+      "volatility_context_note": "Volatility is abnormal and potentially unstable.",
+      "session_context_note": "May occur around scheduled or unscheduled event windows.",
+      "toxic_context_note": "Many otherwise plausible objects become degraded or unsafe under this context.",
+      "directional_bias_hint": "NO_CLEAR_DIRECTIONAL_PRIVILEGE",
+      "confidence_posture": "PLACEHOLDER_DESIGN_ONLY",
+      "ambiguity_flags": [
+        "NOT_EMPIRICALLY_VALIDATED",
+        "EVENT_SHOCK_CLASSIFICATION_BOUNDARIES_UNSPECIFIED"
+      ],
+      "object_limitations": "Context object only; not a direct no-trade rule by itself at E2.",
+      "lineage_reference": {
+        "phase": "E2",
+        "origin": "market_native_placeholder_seed",
+        "taxonomy_ref": "NEWS_LIKE_ABNORMAL_VOLATILITY",
+        "manifest_ref": "MQL5/Files/AI/edge_factory/market_native/market_native_manifest.json"
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "summary_version": "ATAS_PHASE3_FRESHNESS_LINEAGE_SUMMARY_V1",
+  "generated_at_utc": "2026-04-10T23:04:56.200878Z",
+  "freshness_summary": {
+    "source_freshness_states": {
+      "runtime_context": "EXPIRED",
+      "runtime_context_status": "EXPIRED",
+      "advisory_status": "EXPIRED",
+      "observation": "EXPIRED",
+      "acquisition_input": "EXPIRED",
+      "producer_input": "EXPIRED",
+      "exporter_status": "EXPIRED",
+      "adapter_status": "EXPIRED"
+    },
+    "family_freshness_states": {
+      "OrderFlowState": "EXPIRED",
+      "LiquidityState": "EXPIRED",
+      "LevelInteractionState": "EXPIRED",
+      "MicrostructureEnvironmentEvidence": "EXPIRED",
+      "QualityValidityState": "EXPIRED"
+    },
+    "freshness_state_counts": {
+      "EXPIRED": 13
+    },
+    "early_stage_alignment": {
+      "observation": "EXPIRED",
+      "acquisition_input": "EXPIRED",
+      "producer_input": "EXPIRED",
+      "alignment_state": "SOURCE_STALE_AT_ORIGIN"
+    }
+  },
+  "lineage_continuity_summary": {
+    "lineage_state": "DIVERGED",
+    "lineage_reason": "LINEAGE_PACKET_ID_MISMATCH",
+    "first_break_stage": "observation_to_acquisition",
+    "packet_chain": {
+      "observation_packet_ids": [
+        "atas_ind_1775828930"
+      ],
+      "acquisition_packet_ids": [
+        "atas_ind_1775810216"
+      ],
+      "acquisition_source_packet_ids": [],
+      "producer_packet_ids": [
+        "atas_ind_1775810216"
+      ],
+      "producer_source_packet_ids": [],
+      "runtime_packet_ids": [
+        "atas_ind_1775810181"
+      ],
+      "status_packet_ids": [
+        "atas_ind_1775810181"
+      ]
+    },
+    "transitions": {
+      "observation_to_acquisition": {
+        "state": "DIVERGED",
+        "reason": "DOWNSTREAM_PACKET_ID_MISMATCH"
+      },
+      "acquisition_to_producer": {
+        "state": "MATCH_DIRECT",
+        "reason": "PACKET_ID_MATCH_DIRECT"
+      },
+      "producer_to_runtime": {
+        "state": "DIVERGED",
+        "reason": "DOWNSTREAM_PACKET_ID_MISMATCH"
+      },
+      "runtime_to_status": {
+        "state": "MATCH_DIRECT",
+        "reason": "PACKET_ID_MATCH_DIRECT"
+      }
+    },
+    "timing_alignment": {
+      "observation_to_acquisition": {
+        "alignment_state": "REORDERED_OR_CLOCK_SKEW",
+        "reason": "DOWNSTREAM_EVENT_TIME_BEFORE_UPSTREAM",
+        "event_lag_seconds": -18714,
+        "fresh_margin_delta_seconds": -18714
+      },
+      "acquisition_to_producer": {
+        "alignment_state": "ALIGNED",
+        "reason": "EVENT_TIME_LAG_WITHIN_60S",
+        "event_lag_seconds": 0,
+        "fresh_margin_delta_seconds": 0
+      },
+      "producer_to_runtime": {
+        "alignment_state": "REORDERED_OR_CLOCK_SKEW",
+        "reason": "DOWNSTREAM_EVENT_TIME_BEFORE_UPSTREAM",
+        "event_lag_seconds": -35,
+        "fresh_margin_delta_seconds": -35
+      },
+      "runtime_to_status": {
+        "alignment_state": "UNKNOWN",
+        "reason": "EVENT_TIME_MISSING",
+        "event_lag_seconds": null,
+        "fresh_margin_delta_seconds": null
+      }
+    }
+  },
+  "closure_readiness_scores": {
+    "continuity_score": 0.5,
+    "freshness_score": 0.0,
+    "completeness_score": 0.94,
+    "lineage_continuity_score": 0.5,
+    "source_coverage_score": 0.9286,
+    "explainability_score": 1.0
+  }
+}

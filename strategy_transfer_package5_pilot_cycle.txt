@@ -1,0 +1,9 @@
+artifact_role=STRATEGY_TRANSFER_PACKAGE5_PILOT_OPERATING_CYCLE
+artifact_authority_class=PACKAGE_LEVEL_TRANSFER_PILOT_CYCLE
+package_id=PACKAGE5
+pilot_cycle_defined=true
+runtime_freeze_preserved_from_package1=true
+runtime_reactivation_performed=false
+live_pilot_execution_started=false
+reviewed_first_wave_subject_count=27
+pilot_cohort_counts={"PILOT_COHORT_CONSIDERATION_READY": 4, "PILOT_COHORT_HELD_FOR_MORE_EVIDENCE": 17, "PILOT_COHORT_PRIMITIVE_LAYER_ONLY": 3, "PILOT_COHORT_RESEARCH_ONLY": 3}

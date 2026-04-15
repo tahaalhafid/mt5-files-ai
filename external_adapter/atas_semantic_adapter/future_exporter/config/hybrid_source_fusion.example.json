@@ -1,0 +1,13 @@
+{
+  "schema_version": "HYBRID_SOURCE_FUSION_V1",
+  "hybrid_enabled": true,
+  "databento_primary": true,
+  "atas_semantic_secondary": true,
+  "fusion_enabled": false,
+  "shadow_only": true,
+  "semantic_adapter_mandatory": true,
+  "direct_mt5_write_allowed": false,
+  "databento_required_for_primary_market_state": true,
+  "atas_auto_promote_to_primary": false,
+  "notes": "HY-0 contract-lock example only. No Databento/ATAS/Fusion runtime logic is enabled by this file."
+}

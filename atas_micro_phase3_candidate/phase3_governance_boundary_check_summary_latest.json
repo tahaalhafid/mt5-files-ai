@@ -1,0 +1,72 @@
+{
+  "summary_version": "ATAS_PHASE3_GOVERNANCE_BOUNDARY_CHECK_SUMMARY_V1",
+  "generated_at_utc": "2026-04-10T23:04:56.200919Z",
+  "boundary_checks": {
+    "final_regime_leakage": false,
+    "canonical_level_ownership_leakage": false,
+    "tradability_verdict_leakage": false,
+    "decision_package_leakage": false,
+    "boundary_reason_codes": [
+      "BOUNDARY_OK_NON_AUTHORITATIVE"
+    ],
+    "forbidden_field_hits": []
+  },
+  "notes": [
+    "phase3 bundle is candidate/pre-governance/pre-export-composer",
+    "no final regime/canonical/tradability/decision package outputs allowed"
+  ],
+  "validator_result": "PARTIAL_PASS",
+  "validator_error_count": 0,
+  "validator_warning_count": 0,
+  "validated_at_utc": "2026-04-10T23:04:56.422938Z",
+  "phase31_quality_report": {
+    "family_population_score": 0.94,
+    "source_coverage_score": 0.9286,
+    "freshness_quality_score": 0.0,
+    "freshness_score": 0.0,
+    "completeness_score": 0.94,
+    "continuity_score": 0.5,
+    "lineage_continuity_score": 0.5,
+    "explainability_score": 1.0,
+    "continuity_band": "PARTIAL",
+    "family_completeness": {
+      "OrderFlowState": 1.0,
+      "LiquidityState": 1.0,
+      "LevelInteractionState": 1.0,
+      "MicrostructureEnvironmentEvidence": 1.0,
+      "QualityValidityState": 0.7
+    },
+    "family_freshness_counts": {
+      "EXPIRED": 5
+    },
+    "family_usability_states": {
+      "OrderFlowState": "EXPIRED",
+      "LiquidityState": "EXPIRED",
+      "LevelInteractionState": "EXPIRED",
+      "MicrostructureEnvironmentEvidence": "EXPIRED",
+      "QualityValidityState": "EXPIRED"
+    },
+    "source_state_counts": {
+      "EXPIRED": 8
+    },
+    "stale_vs_missing_breakdown": {
+      "missing_sources": 0,
+      "stale_sources": 0,
+      "expired_sources": 8,
+      "partial_sources": 0
+    },
+    "lineage_continuity": {
+      "lineage_state": "DIVERGED",
+      "lineage_reason": "LINEAGE_PACKET_ID_MISMATCH",
+      "first_break_stage": "observation_to_acquisition"
+    },
+    "closure_readiness_scores_from_bundle": {
+      "continuity_score": 0.5,
+      "freshness_score": 0.0,
+      "completeness_score": 0.94,
+      "lineage_continuity_score": 0.5,
+      "source_coverage_score": 0.9286,
+      "explainability_score": 1.0
+    }
+  }
+}

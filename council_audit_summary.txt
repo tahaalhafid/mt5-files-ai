@@ -1,0 +1,36 @@
+Council Audit Summary
+artifact_authority_class: NON_AUTHORITATIVE_REBUILDABLE_RECENT_WINDOW_AUDIT
+scope: RECENT_WINDOW_DERIVED
+status: WEAK
+weakest_link: close decision linkage
+
+[Feedback]
+total_records=0
+decision_snapshot_records=0
+trade_close_outcome_records=0
+
+[Close Outcomes]
+close_with_decision_id=0
+close_with_correlated_decision_id=0
+close_with_position_id=0
+close_with_resolved_direction=0
+close_with_strategy_attribution=0
+close_decision_link_rate=0.0000
+close_position_link_rate=0.0000
+close_direction_resolution_rate=0.0000
+close_strategy_attribution_rate=0.0000
+
+[Performance Journal]
+journal_decision_records=1
+journal_trade_open_records=0
+journal_trade_open_with_decision_id=0
+journal_trade_open_with_position_id=0
+journal_trade_open_with_dominant_strategy_id=0
+journal_trade_records=0
+journal_trade_records_with_decision_id=0
+journal_trade_records_with_position_id=0
+trade_open_decision_link_rate=0.0000
+trade_open_position_link_rate=0.0000
+trade_open_strategy_attribution_rate=0.0000
+trade_close_decision_link_rate=0.0000
+trade_close_position_link_rate=0.0000

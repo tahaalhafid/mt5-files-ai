@@ -1,0 +1,35 @@
+{
+  "schema_version": "ATAS_DIRECT_HOOKUP_READINESS_V1",
+  "direct_source_type_expected": "ATAS_SDK_PLUGIN_RUNTIME",
+  "direct_source_runtime_mode": "NOT_ENABLED",
+  "prerequisites": {
+    "atas_sdk_reference_present": false,
+    "atas_plugin_contract_available": false,
+    "direct_source_implementation_present": false,
+    "sdk_version_pinned": false,
+    "capability_probe_defined": false
+  },
+  "fallback_policy": {
+    "fallback_mode": "ACQUISITION_SOURCE_FILE",
+    "fallback_source_type": "ATAS_EXPORT_FILE_DROP",
+    "fallback_enabled": true
+  },
+  "first_observation_categories": [
+    "metadata_freshness_session_context",
+    "bounded_microstructure_states",
+    "bounded_level_behavior_evidence"
+  ],
+  "readiness_state": "BLOCKED_MISSING_PREREQUISITES",
+  "readiness_blockers": [
+    "ATAS_SDK_REFERENCE_MISSING",
+    "DIRECT_PLUGIN_CONTRACT_MISSING",
+    "DIRECT_SOURCE_IMPLEMENTATION_MISSING"
+  ],
+  "boundaries": {
+    "semantic_adapter_mandatory": true,
+    "direct_mt5_write_allowed": false,
+    "producer_evidence_only": true,
+    "shadow_only_required": true
+  },
+  "notes": "Example readiness file only. No direct SDK hookup is implemented by this file."
+}

@@ -1,0 +1,189 @@
+{
+  "artifact_role": "AUTHORITATIVE_EDGE_FACTORY_INVALIDATION_RISK_STATUS",
+  "artifact_authority_class": "FACTORY_INVALIDATION_RISK_VISIBILITY_ONLY",
+  "invalidation_risk_status_version": "E6_INVALIDATION_RISK_STATUS_V1",
+  "phase_id": "E6",
+  "counts_by_geometry_posture": {
+    "GEOMETRY_ACCEPTABLE": 8,
+    "GEOMETRY_NOT_APPLICABLE": 40,
+    "GEOMETRY_POOR": 50,
+    "GEOMETRY_TIGHT_BUT_FRAGILE": 17,
+    "GEOMETRY_FAVORABLE": 1,
+    "GEOMETRY_CROWDED": 1
+  },
+  "counts_by_invalidation_family": {
+    "CONTINUATION_STRUCTURE_FAILURE": 16,
+    "INVALIDATION_NOT_APPLICABLE": 40,
+    "PULLBACK_HOLD_FAILURE": 6,
+    "EDGE_REJECTION_RECLAIM_LOSS": 12,
+    "SWEEP_RECLAIM_THESIS_FAILURE": 12,
+    "RELEASE_ACCEPTANCE_FAILURE": 13,
+    "BREAKOUT_ACCEPTANCE_FAILURE": 6,
+    "POST_DISPLACEMENT_REENTRY_FAILURE": 5,
+    "MICRO_RELEASE_FAILURE": 7
+  },
+  "counts_by_regime_geometry": {
+    "COMPRESSION": {
+      "GEOMETRY_POOR": 11,
+      "GEOMETRY_TIGHT_BUT_FRAGILE": 1,
+      "GEOMETRY_ACCEPTABLE": 1
+    },
+    "EXPANSION": {
+      "GEOMETRY_ACCEPTABLE": 2,
+      "GEOMETRY_POOR": 3,
+      "GEOMETRY_NOT_APPLICABLE": 4,
+      "GEOMETRY_TIGHT_BUT_FRAGILE": 3,
+      "GEOMETRY_CROWDED": 1
+    },
+    "NO_TRADE": {
+      "GEOMETRY_NOT_APPLICABLE": 13
+    },
+    "RANGE_BALANCED": {
+      "GEOMETRY_NOT_APPLICABLE": 3,
+      "GEOMETRY_POOR": 6,
+      "GEOMETRY_FAVORABLE": 1,
+      "GEOMETRY_TIGHT_BUT_FRAGILE": 3
+    },
+    "RANGE_DIRTY": {
+      "GEOMETRY_NOT_APPLICABLE": 7,
+      "GEOMETRY_ACCEPTABLE": 1,
+      "GEOMETRY_TIGHT_BUT_FRAGILE": 2,
+      "GEOMETRY_POOR": 3
+    },
+    "TRANSITION": {
+      "GEOMETRY_POOR": 9,
+      "GEOMETRY_TIGHT_BUT_FRAGILE": 2,
+      "GEOMETRY_ACCEPTABLE": 2
+    },
+    "TREND_DOWN": {
+      "GEOMETRY_ACCEPTABLE": 1,
+      "GEOMETRY_TIGHT_BUT_FRAGILE": 3,
+      "GEOMETRY_POOR": 9
+    },
+    "TREND_UP": {
+      "GEOMETRY_ACCEPTABLE": 1,
+      "GEOMETRY_TIGHT_BUT_FRAGILE": 3,
+      "GEOMETRY_POOR": 9
+    },
+    "UNKNOWN": {
+      "GEOMETRY_NOT_APPLICABLE": 13
+    }
+  },
+  "families_with_vague_invalidation_logic": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "reason": "Breakout invalidation still leans on generic acceptance language and needs later target/structure sharpening."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "reason": "Post-displacement failure logic is structurally useful but still broad relative to precise reentry invalidation segmentation."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "reason": "Micro release invalidation remains highly sensitive to local noise and still needs later scorecard sharpening."
+    }
+  ],
+  "families_with_frequently_crowded_geometry": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "reason": "Breakout geometry is frequently crowded by obvious expansion and nearby opposing liquidity."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "reason": "Post-displacement continuation often inherits already-spent distance-to-target and crowding risk."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "reason": "Trend continuation can look structurally attractive while geometry degrades due to chase distance."
+    }
+  ],
+  "families_with_fragile_tight_stop_dependence": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "reason": "Reversal geometry often depends on precise reclaim-defense logic; false precision risk must remain visible."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "reason": "Pullback continuation can rely on tight local hold levels that fail quickly if the pullback is not truly defended."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "reason": "Micro expansion setups are especially sensitive to tight-stop fragility and local noise."
+    }
+  ],
+  "families_with_good_thesis_but_poor_geometry": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "reason": "The thesis may remain good while reward-to-risk degrades sharply after extension."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "reason": "Continuation may remain structurally plausible after displacement while geometry is already late and crowded."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "reason": "Breakout thesis can remain intact even when target distance is no longer attractive."
+    }
+  ],
+  "families_with_unresolved_invalidation_ambiguity": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "reason": "Acceptance failure versus simple noisy breakout distinction remains broad and needs later refinement."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "reason": "Reentry/continuation invalidation still needs clearer separation between temporary stall and real thesis failure."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "reason": "Micro release invalidation is still relatively ambiguous under noisy local structure."
+    }
+  ],
+  "late_sensitive_regime_postures_inherited_from_E5": [
+    "TREND_UP",
+    "TREND_DOWN",
+    "EXPANSION",
+    "TRANSITION",
+    "COMPRESSION"
+  ],
+  "risk_status_boundary_note": "Invalidation/risk mapping remains factory-level only. It does not grant runtime stop behavior, live licensing, or execution permission.",
+  "hybrid_intake_compatible": true,
+  "codification_reference_supported": true,
+  "codification_runtime_authority": false,
+  "codification_review_required_by_default": true,
+  "rich_intake_lineage_supported": true,
+  "rich_intake_source_awareness_supported": true,
+  "rich_material_detail_awareness_supported": true,
+  "semantic_priority_over_code_enforced": true,
+  "ambiguity_preservation_supported": true,
+  "contradiction_visibility_supported": true,
+  "downstream_richness_utilization_ready": true,
+  "source_intake_gateway_richness_utilization_model_version": "V1",
+  "factory_hybrid_intake_operational_consistency_rules_version": "V1",
+  "factory_truth_vocabulary_contract_version": "PHASE1_TRUTH_VOCAB_DISCIPLINE_V1",
+  "legacy_ready_field_interpretation": "ARCHITECTURE_DEFINED_AND_STRUCTURALLY_SUPPORTED_ONLY",
+  "invalidation_risk_architecture_defined": true,
+  "invalidation_risk_structural_support_enabled": true,
+  "invalidation_risk_records_emitted": true,
+  "invalidation_risk_records_linked": true,
+  "invalidation_risk_records_reviewed": false,
+  "invalidation_risk_records_validated": false,
+  "invalidation_risk_experiment_ready": false,
+  "invalidation_risk_canon_eligible": false,
+  "invalidation_risk_truth_note": "invalidation_risk architecture and branch records may be defined/supported/emitted here, but this does not imply reviewed, validated, experiment-ready, or canon-eligible outputs."
+}

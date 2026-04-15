@@ -1,0 +1,700 @@
+{
+  "schema_version": "ATAS_MICROSTRUCTURE_PHASE3_CANDIDATE_BUNDLE_V1",
+  "bundle_classification": "CANDIDATE_PRE_GOVERNANCE_PRE_COMPOSER_NON_AUTHORITATIVE",
+  "candidate_bundle_id": "PHASE3_atas_ind_1775810181_1775835669",
+  "generated_at_utc": "2026-04-10T15:41:09.733160Z",
+  "governance_flags": {
+    "non_authoritative": true,
+    "pre_governance": true,
+    "pre_export_composer": true,
+    "mt5_authority_unchanged": true
+  },
+  "source_snapshot_lineage": {
+    "runtime_context_packet_id": "atas_ind_1775810181",
+    "runtime_status_packet_id": "atas_ind_1775810181",
+    "observation_packet_id": "atas_ind_1775828930",
+    "acquisition_packet_id": null,
+    "producer_packet_id": "atas_ind_1775810216",
+    "advisory_packet_id": "ATASADV_1775825980_XAUUSD-1775825636-100070-26",
+    "trace_id": "ATAS_EVAL_1775828502_atas_ind_1775810181"
+  },
+  "families": {
+    "OrderFlowState": {
+      "family_name": "OrderFlowState",
+      "candidate_fields": {
+        "aggression_state": "AGGRESSION_BUY_PRESSURE",
+        "passivity_state": "PASSIVE_ASK_DEFENSE",
+        "absorption_state": "ASK_ABSORPTION_BUILDING",
+        "exhaustion_state": "LOW",
+        "imbalance_state": "BUY_IMBALANCE_PRESENT",
+        "initiative_response_state": "INITIATIVE_RESPONSE_SWEEP_ABSORPTION",
+        "reaction_quality_state": "REACTION_QUALITY_MODERATE",
+        "field_group_quality": "LOW",
+        "source_lineage_packet_id": "atas_ind_1775810181",
+        "source_lineage_trace_id": "ATAS_EVAL_1775828502_atas_ind_1775810181"
+      },
+      "metadata": {
+        "freshness": {
+          "freshness_state": "EXPIRED",
+          "freshness_reason": "FRESHNESS_EXPIRED",
+          "event_time_utc": "2026-04-10T08:36:21.070074Z",
+          "fresh_until_utc": "2026-04-10T08:39:21.320074Z",
+          "event_age_seconds": 25488,
+          "fresh_margin_seconds": -25308
+        },
+        "completeness_ratio": 1.0,
+        "completeness_bucket": "COMPLETE",
+        "candidate_usability_state": "EXPIRED",
+        "source_state_summary": {
+          "runtime_context": "EXPIRED",
+          "observation": "EXPIRED",
+          "advisory_status": "EXPIRED"
+        },
+        "provenance_by_field": {
+          "absorption_state": "runtime_context.absorption_state",
+          "imbalance_state": "runtime_context.imbalance_state",
+          "delta_bias_state": "runtime_context.delta_bias_state",
+          "sweep_state": "runtime_context.liquidity_sweep_state",
+          "exhaustion_state": "runtime_context.continuation_exhaustion_hint",
+          "reaction_quality_state": "observation.level_behavior_candidates/advisory_context"
+        },
+        "field_status": {
+          "direct_fields": 7,
+          "provisional_fields": 0,
+          "derived_later_fields": 0,
+          "direct_field_names": [
+            "aggression_state",
+            "passivity_state",
+            "absorption_state",
+            "exhaustion_state",
+            "imbalance_state",
+            "initiative_response_state",
+            "reaction_quality_state"
+          ],
+          "unsupported_field_names": []
+        }
+      },
+      "reason_codes": [
+        "BOUNDARY_OK_NON_AUTHORITATIVE",
+        "FIELD_DIRECT",
+        "FRESHNESS_EXPIRED",
+        "ORDERFLOW_INITIATIVE_RESPONSE_INFERRED",
+        "ORDERFLOW_MICROSTRUCTURE_SOURCE_RUNTIME_CONTEXT",
+        "ORDERFLOW_REACTION_QUALITY_FROM_LEVEL_BEHAVIOR",
+        "PRESENT_BUT_LOW_FRESHNESS",
+        "PRESENT_BUT_LOW_QUALITY",
+        "QUALITY_LOW",
+        "SOURCE_ADVISORY_STATUS_EXPIRED",
+        "SOURCE_OBSERVATION_EXPIRED",
+        "SOURCE_RUNTIME_CONTEXT_EXPIRED"
+      ],
+      "trace_summary": {
+        "mapper": "OrderFlowStateMapper",
+        "source_families_used": [
+          "runtime_context_snapshot",
+          "observation_event_stream",
+          "advisory_status_cached"
+        ],
+        "source_quality_label": "MEDIUM",
+        "family_usability_state": "EXPIRED",
+        "source_states": {
+          "runtime_context": "EXPIRED",
+          "observation": "EXPIRED",
+          "advisory_status": "EXPIRED"
+        },
+        "notes": [
+          "candidate only; no final regime/tradability meaning emitted",
+          "reaction quality inferred from level behavior candidates when present"
+        ]
+      }
+    },
+    "LiquidityState": {
+      "family_name": "LiquidityState",
+      "candidate_fields": {
+        "liquidity_pressure_state": "LIQUIDITY_PRESSURE_BUY_SIDE",
+        "pull_stack_behavior": "PULL_STACK_SUBSTITUTE_RECLAIM_AFTER_SWEEP",
+        "density_void_state": "DENSITY_VOID_BALANCED",
+        "book_asymmetry_state": "BOOK_ASYMMETRY_BID_HEAVY",
+        "local_microstructure_stability": "STABLE",
+        "field_group_quality": "LOW"
+      },
+      "metadata": {
+        "freshness": {
+          "freshness_state": "EXPIRED",
+          "freshness_reason": "FRESHNESS_EXPIRED",
+          "event_time_utc": "2026-04-10T08:36:21.070074Z",
+          "fresh_until_utc": "2026-04-10T08:39:21.320074Z",
+          "event_age_seconds": 25488,
+          "fresh_margin_seconds": -25308
+        },
+        "completeness_ratio": 1.0,
+        "completeness_bucket": "COMPLETE",
+        "candidate_usability_state": "EXPIRED",
+        "source_state_summary": {
+          "runtime_context": "EXPIRED",
+          "observation": "EXPIRED",
+          "advisory_status": "EXPIRED"
+        },
+        "provenance_by_field": {
+          "liquidity_pressure_state": "runtime_context/observation/acquisition_input",
+          "density_void_state": "level_behavior_candidates or level_candidate_count",
+          "book_asymmetry_state": "imbalance_state",
+          "local_microstructure_stability": "liquidity_stability_state",
+          "pull_stack_behavior": "level_behavior_candidates or advisory context substitute"
+        },
+        "field_status": {
+          "direct_fields": 5,
+          "provisional_fields": 0,
+          "derived_later_fields": 0,
+          "direct_field_names": [
+            "liquidity_pressure_state",
+            "pull_stack_behavior",
+            "density_void_state",
+            "book_asymmetry_state",
+            "local_microstructure_stability"
+          ],
+          "unsupported_field_names": []
+        }
+      },
+      "reason_codes": [
+        "BOUNDARY_OK_NON_AUTHORITATIVE",
+        "FRESHNESS_EXPIRED",
+        "LIQUIDITY_DENSITY_VOID_INFERRED",
+        "LIQUIDITY_DISTANCES_FROM_ADVISORY_CONTEXT",
+        "LIQUIDITY_FROM_STABILITY_AND_IMBALANCE",
+        "LIQUIDITY_PULL_STACK_SUBSTITUTE_APPLIED",
+        "PRESENT_BUT_LOW_FRESHNESS",
+        "PRESENT_BUT_LOW_QUALITY",
+        "QUALITY_LOW",
+        "SOURCE_ADVISORY_STATUS_EXPIRED",
+        "SOURCE_OBSERVATION_EXPIRED",
+        "SOURCE_RUNTIME_CONTEXT_EXPIRED"
+      ],
+      "trace_summary": {
+        "mapper": "LiquidityStateMapper",
+        "source_families_used": [
+          "runtime_context_snapshot",
+          "observation_event_stream",
+          "advisory_status_cached"
+        ],
+        "level_candidate_count_seen": 2,
+        "family_usability_state": "EXPIRED",
+        "source_states": {
+          "runtime_context": "EXPIRED",
+          "observation": "EXPIRED",
+          "advisory_status": "EXPIRED"
+        },
+        "notes": [
+          "pull/stack behavior uses bounded substitute logic where available",
+          "candidate only; non-authoritative"
+        ]
+      }
+    },
+    "LevelInteractionState": {
+      "family_name": "LevelInteractionState",
+      "candidate_fields": {
+        "candidate_area_interaction_state": "AREA_INTERACTION_CONFLICTED",
+        "defended_failed_area_behavior": "DEFENDED_RECLAIMED_AREA",
+        "rejection_acceptance_character": "REJECTION_ACCEPTANCE_MODERATE",
+        "absorption_near_area": "ABSORPTION_NEAR_RESISTANCE_SIDE",
+        "pressure_around_band": "PRESSURE_AROUND_BAND_ELEVATED_NEAR_LEVEL",
+        "local_interaction_state": "LOCAL_INTERACTION_DEGRADED",
+        "field_group_quality": "LOW"
+      },
+      "metadata": {
+        "freshness": {
+          "freshness_state": "EXPIRED",
+          "freshness_reason": "FRESHNESS_EXPIRED",
+          "event_time_utc": "2026-04-10T08:36:21.070074Z",
+          "fresh_until_utc": "2026-04-10T08:39:21.320074Z",
+          "event_age_seconds": 25488,
+          "fresh_margin_seconds": -25308
+        },
+        "completeness_ratio": 1.0,
+        "completeness_bucket": "COMPLETE",
+        "candidate_usability_state": "EXPIRED",
+        "source_state_summary": {
+          "advisory_status": "EXPIRED",
+          "runtime_context": "EXPIRED",
+          "observation": "EXPIRED"
+        },
+        "provenance_by_field": {
+          "candidate_area_interaction_state": "advisory_status.level_interaction_type or level_behavior_candidates",
+          "defended_failed_area_behavior": "level_behavior_candidates",
+          "rejection_acceptance_character": "level_behavior_candidates.reaction_strength",
+          "absorption_near_area": "runtime_context/observation absorption_state",
+          "pressure_around_band": "advisory nearest level distances",
+          "local_interaction_state": "advisory support/obstruct/degraded flags"
+        },
+        "field_status": {
+          "direct_fields": 6,
+          "provisional_fields": 0,
+          "derived_later_fields": 0,
+          "direct_field_names": [
+            "candidate_area_interaction_state",
+            "defended_failed_area_behavior",
+            "rejection_acceptance_character",
+            "absorption_near_area",
+            "pressure_around_band",
+            "local_interaction_state"
+          ],
+          "unsupported_field_names": []
+        }
+      },
+      "reason_codes": [
+        "BOUNDARY_OK_NON_AUTHORITATIVE",
+        "FRESHNESS_EXPIRED",
+        "LEVEL_INTERACTION_CANONICAL_OWNERSHIP_EXCLUDED",
+        "LEVEL_INTERACTION_FINAL_MEANING_EXCLUDED",
+        "LEVEL_INTERACTION_FROM_ADVISORY_CONTEXT",
+        "PRESENT_BUT_LOW_FRESHNESS",
+        "PRESENT_BUT_LOW_QUALITY",
+        "QUALITY_LOW",
+        "SOURCE_ADVISORY_STATUS_EXPIRED",
+        "SOURCE_OBSERVATION_EXPIRED",
+        "SOURCE_RUNTIME_CONTEXT_EXPIRED"
+      ],
+      "trace_summary": {
+        "mapper": "LevelInteractionStateMapper",
+        "source_families_used": [
+          "advisory_status_cached",
+          "runtime_context_snapshot",
+          "observation_event_stream"
+        ],
+        "confluence_csv": "CANONICAL_SUPPORT_NEAR,CANONICAL_RESISTANCE_NEAR,BREAKOUT_ROOM_TIGHT,REJECTION_RISK_ELEVATED,LEVEL_CONTEXT_SEMANTIC_ONLY",
+        "family_usability_state": "EXPIRED",
+        "source_states": {
+          "advisory_status": "EXPIRED",
+          "runtime_context": "EXPIRED",
+          "observation": "EXPIRED"
+        },
+        "notes": [
+          "candidate state excludes canonical ownership and final continuation validity"
+        ]
+      }
+    },
+    "MicrostructureEnvironmentEvidence": {
+      "family_name": "MicrostructureEnvironmentEvidence",
+      "candidate_fields": {
+        "compression_expansion_evidence": "EXPANSION_EVIDENCE_PRESENT",
+        "order_disorder_evidence": "ORDERLY_MICROSTRUCTURE_EVIDENCE",
+        "contradiction_evidence": "CONTRADICTION_EVIDENCE_NONE",
+        "microstructure_cleanliness_evidence": "MICROSTRUCTURE_CLEANLINESS_DEGRADED",
+        "local_instability_markers": [
+          "INSTABILITY_FRESHNESS_EXPIRED",
+          "INSTABILITY_PRICE_ANCHOR_SUPPRESSED",
+          "INSTABILITY_SHADOW_NOT_ATTACHED",
+          "INSTABILITY_TRANSLATION_GATE_FALSE"
+        ],
+        "field_group_quality": "LOW"
+      },
+      "metadata": {
+        "freshness": {
+          "freshness_state": "EXPIRED",
+          "freshness_reason": "FRESHNESS_EXPIRED",
+          "event_time_utc": "2026-04-10T08:36:21.070074Z",
+          "fresh_until_utc": "2026-04-10T08:39:21.320074Z",
+          "event_age_seconds": 25488,
+          "fresh_margin_seconds": -25308
+        },
+        "completeness_ratio": 1.0,
+        "completeness_bucket": "COMPLETE",
+        "candidate_usability_state": "EXPIRED",
+        "source_state_summary": {
+          "runtime_context": "EXPIRED",
+          "runtime_context_status": "EXPIRED",
+          "advisory_status": "EXPIRED"
+        },
+        "provenance_by_field": {
+          "compression_expansion_evidence": "runtime_context.market_state_class",
+          "order_disorder_evidence": "runtime_context.liquidity_stability_state + liquidity_sweep_state",
+          "contradiction_evidence": "advisory_status.contradiction_flag",
+          "microstructure_cleanliness_evidence": "runtime_context_status.freshness_state + quality_state",
+          "local_instability_markers": "status/advisory gates and suppression flags"
+        },
+        "field_status": {
+          "direct_fields": 5,
+          "provisional_fields": 0,
+          "derived_later_fields": 0,
+          "direct_field_names": [
+            "compression_expansion_evidence",
+            "order_disorder_evidence",
+            "contradiction_evidence",
+            "microstructure_cleanliness_evidence",
+            "local_instability_markers"
+          ],
+          "unsupported_field_names": []
+        }
+      },
+      "reason_codes": [
+        "BOUNDARY_OK_NON_AUTHORITATIVE",
+        "ENV_CLEANLINESS_FROM_QUALITY_AND_FRESHNESS",
+        "ENV_CONTRADICTION_FROM_ADVISORY_FLAG",
+        "ENV_EVIDENCE_FROM_MARKET_STATE_CLASS",
+        "ENV_FINAL_REGIME_EXCLUDED",
+        "FRESHNESS_EXPIRED",
+        "PRESENT_BUT_LOW_FRESHNESS",
+        "PRESENT_BUT_LOW_QUALITY",
+        "QUALITY_LOW",
+        "SOURCE_ADVISORY_STATUS_EXPIRED",
+        "SOURCE_RUNTIME_CONTEXT_EXPIRED",
+        "SOURCE_RUNTIME_CONTEXT_STATUS_EXPIRED"
+      ],
+      "trace_summary": {
+        "mapper": "MicrostructureEnvironmentEvidenceMapper",
+        "source_families_used": [
+          "runtime_context_snapshot",
+          "runtime_context_status_cached",
+          "advisory_status_cached"
+        ],
+        "family_usability_state": "EXPIRED",
+        "source_states": {
+          "runtime_context": "EXPIRED",
+          "runtime_context_status": "EXPIRED",
+          "advisory_status": "EXPIRED"
+        },
+        "notes": [
+          "environment evidence remains non-binding and non-authoritative",
+          "no final regime/tradability outputs emitted"
+        ]
+      }
+    },
+    "QualityValidityState": {
+      "family_name": "QualityValidityState",
+      "candidate_fields": {
+        "degradation_state": "DEGRADATION_FRESHNESS_EXPIRED",
+        "suppression_flags": {
+          "price_anchor_fields_suppressed": true,
+          "semantic_only_mode": true,
+          "attachment_blocked": true,
+          "translation_gate_false": true,
+          "source_partial_or_degraded": true
+        },
+        "suppression_reason_codes": [
+          "FRESHNESS_WINDOW_EXPIRED",
+          "atas_shadow_not_attached"
+        ],
+        "export_eligibility_candidate": false,
+        "confidence_ceiling_candidate": 0.35,
+        "field_group_quality": "LOW",
+        "invalid_or_missing_family_indicators": []
+      },
+      "metadata": {
+        "freshness": {
+          "freshness_state": "EXPIRED",
+          "freshness_reason": "FRESHNESS_EXPIRED",
+          "event_time_utc": "2026-04-10T08:36:21.070074Z",
+          "fresh_until_utc": "2026-04-10T08:39:21.320074Z",
+          "event_age_seconds": 25488,
+          "fresh_margin_seconds": -25308
+        },
+        "completeness_ratio": 0.7,
+        "completeness_bucket": "PARTIAL_HIGH",
+        "candidate_usability_state": "EXPIRED",
+        "source_state_summary": {
+          "runtime_context": "EXPIRED",
+          "runtime_context_status": "EXPIRED",
+          "advisory_status": "EXPIRED"
+        },
+        "provenance_by_field": {
+          "degradation_state": "runtime_context_status + advisory_status",
+          "suppression_flags": "runtime_context_status + advisory_status",
+          "suppression_reason_codes": "runtime_context_status.rejection_reason + advisory gate reasons + runtime basis state",
+          "export_eligibility_candidate": "freshness+quality+attachment bounded candidate logic",
+          "confidence_ceiling_candidate": "quality mapped with Phase1 extended confidence ceiling compatibility"
+        },
+        "field_status": {
+          "direct_fields": 6,
+          "provisional_fields": 1,
+          "derived_later_fields": 0,
+          "direct_field_names": [
+            "degradation_state",
+            "suppression_flags",
+            "suppression_reason_codes",
+            "export_eligibility_candidate",
+            "confidence_ceiling_candidate",
+            "invalid_or_missing_family_indicators"
+          ],
+          "unsupported_field_names": [],
+          "provisional_field_names": [
+            "export_eligibility_candidate"
+          ]
+        }
+      },
+      "reason_codes": [
+        "BOUNDARY_OK_NON_AUTHORITATIVE",
+        "FRESHNESS_EXPIRED",
+        "GATED_BY_ATTACHMENT",
+        "GATED_BY_FRESHNESS",
+        "GATED_BY_TRANSLATION_STATE",
+        "PRESENT_BUT_LOW_FRESHNESS",
+        "PRESENT_BUT_LOW_QUALITY",
+        "QUALITY_LOW",
+        "QUALITY_VALIDITY_EXPORT_ELIGIBILITY_CANDIDATE_ONLY",
+        "QUALITY_VALIDITY_FROM_STATUS_SURFACES",
+        "QUALITY_VALIDITY_NOT_EXPORT_GOVERNANCE_ENGINE",
+        "QUALITY_VALIDITY_SUPPRESSION_FLAGS_MERGED",
+        "SOURCE_ADVISORY_STATUS_EXPIRED",
+        "SOURCE_RUNTIME_CONTEXT_EXPIRED",
+        "SOURCE_RUNTIME_CONTEXT_STATUS_EXPIRED"
+      ],
+      "trace_summary": {
+        "mapper": "QualityValidityStateMapper",
+        "source_families_used": [
+          "runtime_context_status_cached",
+          "advisory_status_cached",
+          "runtime_context_snapshot"
+        ],
+        "family_usability_state": "EXPIRED",
+        "source_states": {
+          "runtime_context": "EXPIRED",
+          "runtime_context_status": "EXPIRED",
+          "advisory_status": "EXPIRED"
+        },
+        "boundary_violation": false,
+        "notes": [
+          "candidate quality logic only; not final export governance engine",
+          "does not change MT5 authority semantics"
+        ]
+      }
+    }
+  },
+  "candidate_quality_summary": {
+    "overall_status": "CANDIDATE_PARTIAL",
+    "average_completeness_ratio": 0.94,
+    "family_completeness": {
+      "OrderFlowState": 1.0,
+      "LiquidityState": 1.0,
+      "LevelInteractionState": 1.0,
+      "MicrostructureEnvironmentEvidence": 1.0,
+      "QualityValidityState": 0.7
+    },
+    "field_group_quality_counts": {
+      "GOOD": 0,
+      "MEDIUM": 0,
+      "LOW": 5
+    },
+    "suppression_markers": [
+      "FRESHNESS_WINDOW_EXPIRED",
+      "atas_shadow_not_attached"
+    ],
+    "freshness_summary": {
+      "source_freshness_states": {
+        "runtime_context": "EXPIRED",
+        "runtime_context_status": "EXPIRED",
+        "advisory_status": "EXPIRED",
+        "observation": "EXPIRED",
+        "acquisition_input": "EXPIRED",
+        "producer_input": "EXPIRED",
+        "exporter_status": "EXPIRED",
+        "adapter_status": "EXPIRED"
+      },
+      "family_freshness_states": {
+        "OrderFlowState": "EXPIRED",
+        "LiquidityState": "EXPIRED",
+        "LevelInteractionState": "EXPIRED",
+        "MicrostructureEnvironmentEvidence": "EXPIRED",
+        "QualityValidityState": "EXPIRED"
+      },
+      "freshness_state_counts": {
+        "EXPIRED": 13
+      }
+    },
+    "source_completeness_summary": {
+      "average_source_coverage_ratio": 1.0,
+      "source_state_counts": {
+        "EXPIRED": 8
+      },
+      "sources": {
+        "runtime_context": {
+          "source_name": "runtime_context",
+          "state": "EXPIRED",
+          "reason": "SOURCE_EXPIRED",
+          "coverage_ratio": 1.0,
+          "required_missing": [],
+          "freshness": {
+            "freshness_state": "EXPIRED",
+            "freshness_reason": "FRESHNESS_EXPIRED",
+            "event_time_utc": "2026-04-10T08:36:21.070074Z",
+            "fresh_until_utc": "2026-04-10T08:39:21.320074Z",
+            "event_age_seconds": 25488,
+            "fresh_margin_seconds": -25308
+          },
+          "usability_state": "DEGRADED",
+          "packet_id": "atas_ind_1775810181",
+          "trace_id": null
+        },
+        "runtime_context_status": {
+          "source_name": "runtime_context_status",
+          "state": "EXPIRED",
+          "reason": "SOURCE_EXPIRED",
+          "coverage_ratio": 1.0,
+          "required_missing": [],
+          "freshness": {
+            "freshness_state": "EXPIRED",
+            "freshness_reason": "FRESHNESS_EXPIRED_FILE_AGE",
+            "event_time_utc": null,
+            "fresh_until_utc": null,
+            "event_age_seconds": null,
+            "fresh_margin_seconds": null
+          },
+          "usability_state": "DEGRADED",
+          "packet_id": "atas_ind_1775810181",
+          "trace_id": "ATAS_EVAL_1775828502_atas_ind_1775810181"
+        },
+        "advisory_status": {
+          "source_name": "advisory_status",
+          "state": "EXPIRED",
+          "reason": "SOURCE_EXPIRED",
+          "coverage_ratio": 1.0,
+          "required_missing": [],
+          "freshness": {
+            "freshness_state": "EXPIRED",
+            "freshness_reason": "FRESHNESS_EXPIRED_FILE_AGE",
+            "event_time_utc": null,
+            "fresh_until_utc": null,
+            "event_age_seconds": null,
+            "fresh_margin_seconds": null
+          },
+          "usability_state": "DEGRADED",
+          "packet_id": null,
+          "trace_id": null
+        },
+        "observation": {
+          "source_name": "observation",
+          "state": "EXPIRED",
+          "reason": "SOURCE_EXPIRED",
+          "coverage_ratio": 1.0,
+          "required_missing": [],
+          "freshness": {
+            "freshness_state": "EXPIRED",
+            "freshness_reason": "FRESHNESS_EXPIRED",
+            "event_time_utc": "2026-04-10T13:48:50.614092Z",
+            "fresh_until_utc": "2026-04-10T13:51:50.864092Z",
+            "event_age_seconds": 6739,
+            "fresh_margin_seconds": -6558
+          },
+          "usability_state": "DEGRADED",
+          "packet_id": "atas_ind_1775828930",
+          "trace_id": "ATAS_IND_EXP_1775828930_242bc8f67e24454daeed4519"
+        },
+        "acquisition_input": {
+          "source_name": "acquisition_input",
+          "state": "EXPIRED",
+          "reason": "SOURCE_EXPIRED",
+          "coverage_ratio": 1.0,
+          "required_missing": [],
+          "freshness": {
+            "freshness_state": "EXPIRED",
+            "freshness_reason": "FRESHNESS_EXPIRED",
+            "event_time_utc": "2026-04-10T08:36:56.291461Z",
+            "fresh_until_utc": "2026-04-10T08:39:56.541461Z",
+            "event_age_seconds": 25453,
+            "fresh_margin_seconds": -25273
+          },
+          "usability_state": "DEGRADED",
+          "packet_id": null,
+          "trace_id": null
+        },
+        "producer_input": {
+          "source_name": "producer_input",
+          "state": "EXPIRED",
+          "reason": "SOURCE_EXPIRED",
+          "coverage_ratio": 1.0,
+          "required_missing": [],
+          "freshness": {
+            "freshness_state": "EXPIRED",
+            "freshness_reason": "FRESHNESS_EXPIRED",
+            "event_time_utc": "2026-04-10T08:36:56.291461Z",
+            "fresh_until_utc": "2026-04-10T08:39:56.541461Z",
+            "event_age_seconds": 25453,
+            "fresh_margin_seconds": -25273
+          },
+          "usability_state": "DEGRADED",
+          "packet_id": "atas_ind_1775810216",
+          "trace_id": null
+        },
+        "exporter_status": {
+          "source_name": "exporter_status",
+          "state": "EXPIRED",
+          "reason": "SOURCE_EXPIRED",
+          "coverage_ratio": 1.0,
+          "required_missing": [],
+          "freshness": {
+            "freshness_state": "EXPIRED",
+            "freshness_reason": "FRESHNESS_EXPIRED_EVENT_AGE",
+            "event_time_utc": "2026-04-10T08:36:57.980836Z",
+            "fresh_until_utc": null,
+            "event_age_seconds": 25451,
+            "fresh_margin_seconds": null
+          },
+          "usability_state": "DEGRADED",
+          "packet_id": "atas_ind_1775810216",
+          "trace_id": "ATAS_EXPORTER_1775810217_2b67e7e63c9046ee8ee1da2"
+        },
+        "adapter_status": {
+          "source_name": "adapter_status",
+          "state": "EXPIRED",
+          "reason": "SOURCE_EXPIRED",
+          "coverage_ratio": 1.0,
+          "required_missing": [],
+          "freshness": {
+            "freshness_state": "EXPIRED",
+            "freshness_reason": "FRESHNESS_EXPIRED_EVENT_AGE",
+            "event_time_utc": "2026-04-10T08:37:10.387231Z",
+            "fresh_until_utc": null,
+            "event_age_seconds": 25439,
+            "fresh_margin_seconds": null
+          },
+          "usability_state": "DEGRADED",
+          "packet_id": "atas_ind_1775810216",
+          "trace_id": "ATAS_ADAPTER_1775810230_ERROR"
+        }
+      }
+    },
+    "lineage_continuity_summary": {
+      "lineage_state": "PARTIAL_INCOMPLETE",
+      "lineage_reason": "LINEAGE_MISSING_STAGE_DATA",
+      "first_break_stage": "observation_to_acquisition",
+      "packet_chain": {
+        "observation_packet_id": "atas_ind_1775828930",
+        "acquisition_packet_id": null,
+        "producer_packet_id": "atas_ind_1775810216",
+        "runtime_packet_id": "atas_ind_1775810181",
+        "status_packet_id": "atas_ind_1775810181"
+      },
+      "transitions": {
+        "observation_to_acquisition": "MISSING",
+        "acquisition_to_producer": "MISSING",
+        "producer_to_runtime": "DIVERGED",
+        "runtime_to_status": "MATCH"
+      }
+    },
+    "unsupported_fields_by_family": {
+      "OrderFlowState": [],
+      "LiquidityState": [],
+      "LevelInteractionState": [],
+      "MicrostructureEnvironmentEvidence": [],
+      "QualityValidityState": []
+    },
+    "provisional_fields_by_family": {
+      "OrderFlowState": [],
+      "LiquidityState": [],
+      "LevelInteractionState": [],
+      "MicrostructureEnvironmentEvidence": [],
+      "QualityValidityState": [
+        "export_eligibility_candidate"
+      ]
+    }
+  },
+  "boundary_checks": {
+    "final_regime_leakage": false,
+    "canonical_level_ownership_leakage": false,
+    "tradability_verdict_leakage": false,
+    "decision_package_leakage": false,
+    "boundary_reason_codes": [
+      "BOUNDARY_OK_NON_AUTHORITATIVE"
+    ],
+    "forbidden_field_hits": []
+  }
+}

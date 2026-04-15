@@ -1,0 +1,148 @@
+{
+  "artifact_role": "AUTHORITATIVE_EDGE_FACTORY_TIMING_INDEX",
+  "artifact_authority_class": "FACTORY_TIMING_ARCHITECTURE_ONLY",
+  "edge_timing_manifest_version": "E5_EDGE_TIMING_MANIFEST_V1",
+  "phase_id": "E5",
+  "timing_root": "MQL5/Files/AI/edge_factory/timing/",
+  "timing_files": {
+    "edge_timing_manifest": "MQL5/Files/AI/edge_factory/timing/edge_timing_manifest.json",
+    "edge_timing_map": "MQL5/Files/AI/edge_factory/timing/edge_timing_map.json",
+    "edge_timing_status": "MQL5/Files/AI/edge_factory/timing/edge_timing_status.json"
+  },
+  "timing_policy_documents": {
+    "edge_timing_policy": "MQL5/Experts/AI/docs/edge_timing_policy.txt",
+    "edge_trigger_archetypes": "MQL5/Experts/AI/docs/edge_trigger_archetypes.txt",
+    "edge_timing_state_model": "MQL5/Experts/AI/docs/edge_timing_state_model.txt"
+  },
+  "timing_states_defined": [
+    "PRE_TRIGGER",
+    "TRIGGER_READY",
+    "TRIGGER_VALIDATED",
+    "TRIGGER_INCOMPLETE_CONFIRMATION",
+    "TRIGGER_LATE",
+    "TRIGGER_EXHAUSTED",
+    "TRIGGER_FAILED",
+    "TRIGGER_RECLAIM_VALID",
+    "TRIGGER_POST_SWEEP_VALID",
+    "TRIGGER_BREAK_ACCEPT_VALID",
+    "TRIGGER_NOT_APPLICABLE"
+  ],
+  "trigger_archetypes_defined": [
+    "SWEEP_THEN_RECLAIM",
+    "BREAK_THEN_ACCEPT",
+    "BREAK_THEN_RETEST_ACCEPT",
+    "PULLBACK_HOLD_THEN_EXPAND",
+    "FAILED_BREAK_RETURN",
+    "RANGE_EDGE_REJECTION",
+    "COMPRESSION_RELEASE",
+    "MICRO_EXPANSION_RELEASE",
+    "MOMENTUM_CONTINUATION_CONFIRM",
+    "POST_DISPLACEMENT_REENTRY"
+  ],
+  "confirmation_quality_primitives_defined": [
+    "confirmation_quality",
+    "close_quality",
+    "wick_rejection_quality",
+    "expansion_quality",
+    "acceptance_quality",
+    "follow_through_quality",
+    "incomplete_confirmation",
+    "no_follow_through_deterioration"
+  ],
+  "family_timing_record_total": 117,
+  "counts_by_trigger_archetype": {
+    "MOMENTUM_CONTINUATION_CONFIRM": 10,
+    "TRIGGER_NOT_APPLICABLE": 40,
+    "PULLBACK_HOLD_THEN_EXPAND": 6,
+    "POST_DISPLACEMENT_REENTRY": 11,
+    "RANGE_EDGE_REJECTION": 6,
+    "SWEEP_THEN_RECLAIM": 12,
+    "FAILED_BREAK_RETURN": 6,
+    "COMPRESSION_RELEASE": 7,
+    "BREAK_THEN_ACCEPT": 12,
+    "MICRO_EXPANSION_RELEASE": 7
+  },
+  "counts_by_regime_posture": {
+    "TREND_UP": {
+      "REGIME_ALLOWED_PRIMARY": 1,
+      "REGIME_CONDITIONAL": 7,
+      "REGIME_WEAK_FIT": 5
+    },
+    "TREND_DOWN": {
+      "REGIME_ALLOWED_PRIMARY": 1,
+      "REGIME_CONDITIONAL": 7,
+      "REGIME_WEAK_FIT": 5
+    },
+    "RANGE_BALANCED": {
+      "REGIME_SUPPRESSED": 3,
+      "REGIME_WEAK_FIT": 6,
+      "REGIME_ALLOWED_PRIMARY": 1,
+      "REGIME_ALLOWED_SECONDARY": 1,
+      "REGIME_CONDITIONAL": 2
+    },
+    "RANGE_DIRTY": {
+      "REGIME_SUPPRESSED": 7,
+      "REGIME_ALLOWED_SECONDARY": 2,
+      "REGIME_CONDITIONAL": 2,
+      "REGIME_WEAK_FIT": 2
+    },
+    "COMPRESSION": {
+      "REGIME_WEAK_FIT": 10,
+      "REGIME_CONDITIONAL": 2,
+      "REGIME_ALLOWED_PRIMARY": 1
+    },
+    "EXPANSION": {
+      "REGIME_ALLOWED_SECONDARY": 5,
+      "REGIME_WEAK_FIT": 3,
+      "REGIME_SUPPRESSED": 4,
+      "REGIME_CONDITIONAL": 1
+    },
+    "TRANSITION": {
+      "REGIME_CONDITIONAL": 2,
+      "REGIME_WEAK_FIT": 8,
+      "REGIME_ALLOWED_PRIMARY": 1,
+      "REGIME_ALLOWED_SECONDARY": 2
+    },
+    "NO_TRADE": {
+      "REGIME_SUPPRESSED": 13
+    },
+    "UNKNOWN": {
+      "REGIME_SUPPRESSED": 13
+    }
+  },
+  "families_with_vague_timing_archetype_total": 3,
+  "families_overly_dependent_on_generic_confirmation_total": 3,
+  "late_sensitive_zone_regime_total": 6,
+  "overtrigger_or_overfit_risk_archetype_total": 3,
+  "timing_models_with_insufficient_current_specificity_total": 3,
+  "edge_timing_policy_version": "E5_EDGE_TIMING_POLICY_V1",
+  "edge_trigger_archetypes_version": "E5_EDGE_TRIGGER_ARCHETYPES_V1",
+  "edge_timing_state_model_version": "E5_EDGE_TIMING_STATE_MODEL_V1",
+  "edge_factory_timing_ready": true,
+  "edge_factory_state": "EDGE_TIMING_READY",
+  "timing_boundary_note": "E5 timing architecture remains non-runtime, non-executing, and non-licensing until later invalidation/risk/exit/governance phases.",
+  "hybrid_intake_compatible": true,
+  "codification_reference_supported": true,
+  "codification_runtime_authority": false,
+  "codification_review_required_by_default": true,
+  "rich_intake_lineage_supported": true,
+  "rich_intake_source_awareness_supported": true,
+  "rich_material_detail_awareness_supported": true,
+  "semantic_priority_over_code_enforced": true,
+  "ambiguity_preservation_supported": true,
+  "contradiction_visibility_supported": true,
+  "downstream_richness_utilization_ready": true,
+  "source_intake_gateway_richness_utilization_model_version": "V1",
+  "factory_hybrid_intake_operational_consistency_rules_version": "V1",
+  "factory_truth_vocabulary_contract_version": "PHASE1_TRUTH_VOCAB_DISCIPLINE_V1",
+  "legacy_ready_field_interpretation": "ARCHITECTURE_DEFINED_AND_STRUCTURALLY_SUPPORTED_ONLY",
+  "timing_architecture_defined": true,
+  "timing_structural_support_enabled": true,
+  "timing_records_emitted": true,
+  "timing_records_linked": true,
+  "timing_records_reviewed": false,
+  "timing_records_validated": false,
+  "timing_experiment_ready": false,
+  "timing_canon_eligible": false,
+  "timing_truth_note": "timing architecture and branch records may be defined/supported/emitted here, but this does not imply reviewed, validated, experiment-ready, or canon-eligible outputs."
+}

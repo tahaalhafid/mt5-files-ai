@@ -1,0 +1,30 @@
+{
+  "artifact_role": "ATAS_DIRECT_WRITE_CORE_PACKET",
+  "artifact_authority_class": "EXTERNAL_NON_AUTHORITATIVE_MICROSTRUCTURE_ADVISORY",
+  "schema_version": "ATAS_DIRECT_WRITE_CORE_V1",
+  "envelope": {
+    "packet_id": "atas_dw_1776180944190",
+    "written_at": "2026-04-14T15:35:44.1904095\u002B00:00",
+    "fresh_until": "2026-04-14T15:38:44.1904095\u002B00:00",
+    "source_symbol": "GC",
+    "execution_symbol": "XAUUSD",
+    "source_mode": "LIVE",
+    "packet_validity": "SUPPRESSED"
+  },
+  "quality": {
+    "quality_state": "LOW",
+    "confidence_ceiling": 0.65,
+    "suppression_active": true,
+    "suppression_flags": "LOW_QUALITY",
+    "suppression_reason_codes": "QUALITY_LOW"
+  },
+  "signal_payload": {
+    "liquidity_sweep_state": "NO_SWEEP",
+    "absorption_state": "ASK_ABSORPTION_BUILDING",
+    "delta_bias_state": "POSITIVE",
+    "imbalance_state": "BUY_IMBALANCE_PRESENT",
+    "liquidity_stability_state": "STABLE",
+    "continuation_exhaustion_hint": "LOW"
+  },
+  "non_authoritative_note": "Bounded ATAS microstructure advisory only. MT5 remains final runtime/decision/risk/execution authority."
+}

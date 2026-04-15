@@ -1,0 +1,205 @@
+{
+  "captured_at_utc": "2026-04-10T06:03:58.112881Z",
+  "diagnostic_role": "ATAS_PERIODIC_PROPAGATION_VALIDATION_NON_AUTHORITATIVE",
+  "total_cycles": 4,
+  "first_failing_gate_observed": {
+    "stage": "intake",
+    "reason_code": "INTAKE_DID_NOT_REFLECT_NEWEST_ADAPTER_PACKET"
+  },
+  "root_cause_isolation": {
+    "classification": "MIXED_FAILURE",
+    "flags": [
+      "EXPORTER_CADENCE_OR_ORCHESTRATION_GAP",
+      "INTAKE_READING_OLD_CONTEXT",
+      "INTAKE_FRESHNESS_REJECTION_ACTIVE",
+      "TIMESTAMP_FIELD_MISMATCH",
+      "TIMEZONE_OR_CLOCK_SKEW"
+    ],
+    "counts": {
+      "total_cycles": 4,
+      "exporter_lag_cycles": 1,
+      "adapter_lag_cycles": 0,
+      "adapter_rejected_cycles": 0,
+      "intake_packet_lag_cycles": 4,
+      "intake_expired_cycles": 4,
+      "tz_alignment_local_like": 4,
+      "tz_alignment_utc_like": 0,
+      "freshness_margin_positive_while_expired": 4
+    }
+  },
+  "latest_cycle": {
+    "cycle_index": 4,
+    "captured_at_utc": "2026-04-10T06:03:58.112583Z",
+    "exporter_run": {
+      "started_at_utc": "2026-04-10T06:03:31.937272Z",
+      "finished_at_utc": "2026-04-10T06:03:43.438671Z",
+      "cwd": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\future_exporter\\src",
+      "command": [
+        "dotnet",
+        "run",
+        "--project",
+        "AtasRealExporter.csproj",
+        "--",
+        "--input-mode",
+        "ACQUISITION_SOURCE_FILE",
+        "--acquisition-source-type",
+        "ATAS_EXPORT_FILE_DROP",
+        "--acquisition-source-input",
+        "..\\runtime\\acquisition_source\\atas_observation_export.json",
+        "--acquisition-input",
+        "..\\runtime\\acquisition_input\\acquisition_input_payload.json",
+        "--config",
+        "..\\config\\atas_exporter_runtime_config.example.json"
+      ],
+      "exit_code": 0,
+      "stdout_tail": "EXPORTER_WRITE_SUCCESS\ninput_mode=ACQUISITION_SOURCE_FILE\nprofile=acquisition_source_file\nproducer_output=C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\runtime\\producer_input\\atas_export_payload.json\npacket_id=atas_ind_1775801016\n",
+      "stderr_tail": "",
+      "timed_out": false
+    },
+    "adapter_run": {
+      "started_at_utc": "2026-04-10T06:03:44.442216Z",
+      "finished_at_utc": "2026-04-10T06:03:55.107619Z",
+      "cwd": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\src",
+      "command": [
+        "dotnet",
+        "run",
+        "--project",
+        "AtasSemanticAdapter.csproj",
+        "--",
+        "--input-mode",
+        "PRODUCER_INPUT_FILE",
+        "--producer-file",
+        "atas_export_payload.json",
+        "--config",
+        "..\\config\\adapter_config.example.json",
+        "--symbol-map",
+        "..\\config\\symbol_map.example.json"
+      ],
+      "exit_code": 0,
+      "stdout_tail": "ACCEPTED_SHADOW_ONLY\n",
+      "stderr_tail": "",
+      "timed_out": false
+    },
+    "packet_progression": {
+      "observation_packet_before": "atas_ind_1775801005",
+      "observation_packet_after_exporter": "atas_ind_1775801016",
+      "observation_packet_after_cycle": "atas_ind_1775801033",
+      "exporter_packet_id": "atas_ind_1775801016",
+      "adapter_packet_id": "atas_ind_1775801016",
+      "context_packet_id": "atas_ind_1775801016",
+      "context_status_packet_id": "atas_ind_1775796083",
+      "changed_since_prev": {
+        "observation": true,
+        "exporter": true,
+        "adapter": true,
+        "context": true,
+        "status": false
+      }
+    },
+    "timestamp_progression": {
+      "observation_mtime_utc": "2026-04-10T06:03:25.236154Z",
+      "exporter_status_mtime_utc": "2026-04-10T06:03:43.249466Z",
+      "adapter_status_mtime_utc": "2026-04-10T06:03:54.888044Z",
+      "context_mtime_utc": "2026-04-10T06:03:54.835754Z",
+      "context_status_mtime_utc": "2026-04-10T05:33:40.788980Z",
+      "advisory_status_mtime_utc": "2026-04-10T05:34:29.775441Z"
+    },
+    "stage_outcome": {
+      "exporter_consumed_newest_observation": true,
+      "adapter_consumed_newest_exporter": true,
+      "adapter_acceptance_state": "ACCEPTED_SHADOW_ONLY",
+      "adapter_rejection_reason": "NONE",
+      "adapter_run_exit_code": 0,
+      "adapter_context_written": true,
+      "intake_saw_newest_adapter_output": false,
+      "mt5_freshness_state": "EXPIRED",
+      "mt5_acceptance_state": "SHADOW_NOT_ATTACHED",
+      "mt5_rejection_reason": "FRESHNESS_WINDOW_EXPIRED",
+      "mt5_expired": true,
+      "advisory_eligible": false,
+      "advisory_state": "ATAS_ADVISORY_INELIGIBLE",
+      "advisory_gate_reason_code": "atas_shadow_not_attached"
+    },
+    "freshness_breakdown": {
+      "event_time": "2026-04-10T06:03:36.1428517+00:00",
+      "fresh_until": "2026-04-10T06:06:36.3928517+00:00",
+      "status_evaluated_at": "2026.04.10 08:33:41",
+      "event_time_utc": "2026-04-10T06:03:36.142851Z",
+      "fresh_until_utc": "2026-04-10T06:06:36.392851Z",
+      "status_eval_utc": "2026-04-10T05:33:41Z",
+      "age_seconds_at_eval_utc": -1795,
+      "fresh_margin_seconds_at_eval_utc": 1975,
+      "expired_by_seconds_at_eval_utc": 0,
+      "packet_age_alignment_deltas": {
+        "emitted_packet_age_ms": 13938000,
+        "expected_age_ms_utc": -1795142,
+        "expected_age_ms_local_ignore_tz": 9005000,
+        "delta_to_utc_ms": 15733142,
+        "delta_to_local_ignore_tz_ms": 4933000,
+        "alignment": "ALIGNED_WITH_LOCALIZED_EVENT_TIME_IGNORING_TZ"
+      }
+    },
+    "first_failing_gate": {
+      "stage": "intake",
+      "reason_code": "INTAKE_DID_NOT_REFLECT_NEWEST_ADAPTER_PACKET"
+    },
+    "files": {
+      "observation": {
+        "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\future_exporter\\runtime\\acquisition_source\\atas_observation_export.json",
+        "exists": true,
+        "mtime_utc": "2026-04-10T06:03:53.010853Z",
+        "age_seconds": 5,
+        "size_bytes": 3116
+      },
+      "exporter_status": {
+        "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\future_exporter\\runtime\\exporter_status.json",
+        "exists": true,
+        "mtime_utc": "2026-04-10T06:03:43.249466Z",
+        "age_seconds": 1,
+        "size_bytes": 1591
+      },
+      "acquisition_input": {
+        "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\future_exporter\\runtime\\acquisition_input\\acquisition_input_payload.json",
+        "exists": true,
+        "mtime_utc": "2026-04-10T06:03:43.112393Z",
+        "age_seconds": 1,
+        "size_bytes": 3030
+      },
+      "producer_input": {
+        "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\runtime\\producer_input\\atas_export_payload.json",
+        "exists": true,
+        "mtime_utc": "2026-04-10T06:03:43.223841Z",
+        "age_seconds": 1,
+        "size_bytes": 3071
+      },
+      "adapter_status": {
+        "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\runtime\\adapter_status.json",
+        "exists": true,
+        "mtime_utc": "2026-04-10T06:03:54.888044Z",
+        "age_seconds": 3,
+        "size_bytes": 1137
+      },
+      "context": {
+        "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\atas_runtime_context.json",
+        "exists": true,
+        "mtime_utc": "2026-04-10T06:03:54.835754Z",
+        "age_seconds": 3,
+        "size_bytes": 1556
+      },
+      "context_status": {
+        "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\atas_runtime_context_status.json",
+        "exists": true,
+        "mtime_utc": "2026-04-10T05:33:40.788980Z",
+        "age_seconds": 1817,
+        "size_bytes": 1808
+      },
+      "advisory_status": {
+        "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\atas_governed_advisory_status.json",
+        "exists": true,
+        "mtime_utc": "2026-04-10T05:34:29.775441Z",
+        "age_seconds": 1768,
+        "size_bytes": 3313
+      }
+    }
+  }
+}

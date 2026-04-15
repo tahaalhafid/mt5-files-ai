@@ -1,0 +1,205 @@
+{
+  "artifact_role": "AUTHORITATIVE_EDGE_FACTORY_TIMING_STATUS",
+  "artifact_authority_class": "FACTORY_TIMING_VISIBILITY_ONLY",
+  "edge_timing_status_version": "E5_EDGE_TIMING_STATUS_V1",
+  "phase_id": "E5",
+  "counts_by_trigger_archetype": {
+    "MOMENTUM_CONTINUATION_CONFIRM": 10,
+    "TRIGGER_NOT_APPLICABLE": 40,
+    "PULLBACK_HOLD_THEN_EXPAND": 6,
+    "POST_DISPLACEMENT_REENTRY": 11,
+    "RANGE_EDGE_REJECTION": 6,
+    "SWEEP_THEN_RECLAIM": 12,
+    "FAILED_BREAK_RETURN": 6,
+    "COMPRESSION_RELEASE": 7,
+    "BREAK_THEN_ACCEPT": 12,
+    "MICRO_EXPANSION_RELEASE": 7
+  },
+  "counts_by_regime_posture": {
+    "TREND_UP": {
+      "REGIME_ALLOWED_PRIMARY": 1,
+      "REGIME_CONDITIONAL": 7,
+      "REGIME_WEAK_FIT": 5
+    },
+    "TREND_DOWN": {
+      "REGIME_ALLOWED_PRIMARY": 1,
+      "REGIME_CONDITIONAL": 7,
+      "REGIME_WEAK_FIT": 5
+    },
+    "RANGE_BALANCED": {
+      "REGIME_SUPPRESSED": 3,
+      "REGIME_WEAK_FIT": 6,
+      "REGIME_ALLOWED_PRIMARY": 1,
+      "REGIME_ALLOWED_SECONDARY": 1,
+      "REGIME_CONDITIONAL": 2
+    },
+    "RANGE_DIRTY": {
+      "REGIME_SUPPRESSED": 7,
+      "REGIME_ALLOWED_SECONDARY": 2,
+      "REGIME_CONDITIONAL": 2,
+      "REGIME_WEAK_FIT": 2
+    },
+    "COMPRESSION": {
+      "REGIME_WEAK_FIT": 10,
+      "REGIME_CONDITIONAL": 2,
+      "REGIME_ALLOWED_PRIMARY": 1
+    },
+    "EXPANSION": {
+      "REGIME_ALLOWED_SECONDARY": 5,
+      "REGIME_WEAK_FIT": 3,
+      "REGIME_SUPPRESSED": 4,
+      "REGIME_CONDITIONAL": 1
+    },
+    "TRANSITION": {
+      "REGIME_CONDITIONAL": 2,
+      "REGIME_WEAK_FIT": 8,
+      "REGIME_ALLOWED_PRIMARY": 1,
+      "REGIME_ALLOWED_SECONDARY": 2
+    },
+    "NO_TRADE": {
+      "REGIME_SUPPRESSED": 13
+    },
+    "UNKNOWN": {
+      "REGIME_SUPPRESSED": 13
+    }
+  },
+  "families_with_vague_timing_archetype": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "reason": "Breakout timing still leans on generic acceptance/expansion language and needs later invalidation/risk sharpening."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "reason": "Continuation timing remains structurally plausible but still broad relative to specific reentry/reset conditions."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "reason": "Micro expansion timing is directionally clear but still sparse and highly sensitive to follow-through quality."
+    }
+  ],
+  "families_overly_dependent_on_generic_confirmation": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "reason": "Relies heavily on generic continuation confirmation primitives such as close/expansion/follow-through quality."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "reason": "Depends on generic breakout confirmation unless later phases sharpen invalidation and follow-through geometry."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "reason": "Uses broad continuation confirmation language that later needs sharper edge-specific constraints."
+    }
+  ],
+  "late_sensitive_zone_regime_records": [
+    {
+      "zone_name": "TREND_CONTINUATION",
+      "regime_name": "TREND_UP",
+      "reason": "Continuation chase risk rises quickly after visible impulse extension."
+    },
+    {
+      "zone_name": "TREND_CONTINUATION",
+      "regime_name": "TREND_DOWN",
+      "reason": "Bearish continuation also becomes late quickly after clean expansion legs."
+    },
+    {
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "EXPANSION",
+      "reason": "Breakouts are especially late-sensitive once expansion bars have already extended."
+    },
+    {
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "EXPANSION",
+      "reason": "Continuation entries become late once initiative travel is already visible."
+    },
+    {
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "TRANSITION",
+      "reason": "Reversal timing can decay quickly if exhaustion signal appears after the move has already mean-reverted."
+    },
+    {
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "regime_name": "COMPRESSION",
+      "reason": "Micro release windows are brief and degrade quickly if expansion stalls."
+    }
+  ],
+  "overtrigger_or_overfit_risk_archetypes": [
+    {
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "risk_note": "Can become an overly generic continuation wrapper if not later tied to reset, acceptance, and invalidation geometry."
+    },
+    {
+      "trigger_archetype": "MICRO_EXPANSION_RELEASE",
+      "risk_note": "Can over-trigger on small noisy range breaks unless follow-through quality is tightly constrained later."
+    },
+    {
+      "trigger_archetype": "FAILED_BREAK_RETURN",
+      "risk_note": "Can overfit hindsight reversals if failure/return structure is not formalized carefully later."
+    }
+  ],
+  "timing_models_with_insufficient_current_specificity": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "reason": "Current timing language is useful but still broad relative to breakout acceptance detail."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "reason": "Needs later sharpening around post-displacement versus chase continuation separation."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "reason": "Needs later sharpening on when micro release is valid versus noise."
+    }
+  ],
+  "conflict_heavy_regimes": [
+    "TREND_UP",
+    "TREND_DOWN",
+    "TRANSITION",
+    "EXPANSION"
+  ],
+  "sparse_timing_coverage_regimes": [
+    "RANGE_DIRTY",
+    "COMPRESSION",
+    "NO_TRADE",
+    "UNKNOWN"
+  ],
+  "overpermission_risk_regimes": [
+    "TREND_UP",
+    "TREND_DOWN",
+    "EXPANSION"
+  ],
+  "timing_status_boundary_note": "Timing status is visibility only. It does not create runtime timing permissions, trigger execution, or live council changes.",
+  "hybrid_intake_compatible": true,
+  "codification_reference_supported": true,
+  "codification_runtime_authority": false,
+  "codification_review_required_by_default": true,
+  "rich_intake_lineage_supported": true,
+  "rich_intake_source_awareness_supported": true,
+  "rich_material_detail_awareness_supported": true,
+  "semantic_priority_over_code_enforced": true,
+  "ambiguity_preservation_supported": true,
+  "contradiction_visibility_supported": true,
+  "downstream_richness_utilization_ready": true,
+  "source_intake_gateway_richness_utilization_model_version": "V1",
+  "factory_hybrid_intake_operational_consistency_rules_version": "V1",
+  "factory_truth_vocabulary_contract_version": "PHASE1_TRUTH_VOCAB_DISCIPLINE_V1",
+  "legacy_ready_field_interpretation": "ARCHITECTURE_DEFINED_AND_STRUCTURALLY_SUPPORTED_ONLY",
+  "timing_architecture_defined": true,
+  "timing_structural_support_enabled": true,
+  "timing_records_emitted": true,
+  "timing_records_linked": true,
+  "timing_records_reviewed": false,
+  "timing_records_validated": false,
+  "timing_experiment_ready": false,
+  "timing_canon_eligible": false,
+  "timing_truth_note": "timing architecture and branch records may be defined/supported/emitted here, but this does not imply reviewed, validated, experiment-ready, or canon-eligible outputs."
+}

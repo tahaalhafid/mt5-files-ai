@@ -1,0 +1,32 @@
+{
+  "artifact_role": "STRATEGY_TRANSFER_PACKAGE5_STATUS",
+  "artifact_authority_class": "PACKAGE_LEVEL_TRANSFER_STATUS",
+  "package_id": "PACKAGE5",
+  "package5_state": "LEGACY_ARCHIVE_FINALIZATION_AND_PILOT_OPERATING_CYCLE_DEFINED",
+  "factory_first_admission_policy_locked": true,
+  "strategy_transfer_runtime_freeze_active": true,
+  "runtime_freeze_preserved_from_package1": true,
+  "actual_factory_ingestion_preserved_from_package3": true,
+  "primitive_extraction_preserved_from_package4": true,
+  "controlled_review_preserved_from_package4": true,
+  "legacy_archive_finalization_performed": true,
+  "pilot_cycle_defined": true,
+  "archive_reference_posture_counts": {
+    "LEGACY_ARCHIVE_CANON_CANDIDATE_REFERENCE": 21,
+    "LEGACY_ARCHIVE_PRIMITIVE_SOURCE": 20,
+    "LEGACY_ARCHIVE_RESEARCH_REFERENCE": 3,
+    "LEGACY_ARCHIVE_UNPROCESSED_PREPARED_REFERENCE": 45
+  },
+  "pilot_cohort_counts": {
+    "PILOT_COHORT_CONSIDERATION_READY": 4,
+    "PILOT_COHORT_HELD_FOR_MORE_EVIDENCE": 17,
+    "PILOT_COHORT_PRIMITIVE_LAYER_ONLY": 3,
+    "PILOT_COHORT_RESEARCH_ONLY": 3
+  },
+  "remaining_prepared_only_backlog_count": 45,
+  "remaining_prepared_only_backlog_semantically_processed_here": false,
+  "runtime_reactivation_performed": false,
+  "live_pilot_execution_started": false,
+  "lineage_preservation_mode": "NON_DESTRUCTIVE_END_TO_END_TRANSFER_TRACEABILITY",
+  "status_note": "Package 5 finalized legacy archive/reference posture and bounded pilot-cycle truth without restoring runtime privilege or processing the remaining prepared-only backlog through Packages 3–4 semantics."
+}

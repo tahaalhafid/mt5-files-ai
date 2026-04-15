@@ -1,0 +1,104 @@
+{
+  "artifact_role": "EXPORT_RELEASE_GATE_STATUS",
+  "artifact_authority_class": "NON_AUTHORITATIVE_RELEASE_GATE_STATUS",
+  "status_version": "POST_AUDIT_PACKAGE_B_EXPORT_RELEASE_GATE_STATUS_V1",
+  "release_gate_package": "B",
+  "release_gate_contract_path": "MQL5/Experts/AI/docs/export_release_gate_contract.txt",
+  "release_gate_mode": "BLOCK_UNTIL_ALL_REQUIRED_CHECKS_PASS",
+  "overall_gate_result": "BLOCKED",
+  "external_delivery_allowed": false,
+  "delivery_sanitization_required": true,
+  "runtime_freeze_still_active": true,
+  "runtime_reactivation_performed": false,
+  "live_pilot_execution_started": false,
+  "required_checks": [
+    {
+      "check_id": "SECRETS_HYGIENE_CHECK",
+      "check_role": "NO_RAW_LIVE_SECRET_IN_TRANSPORTABLE_PACKAGE",
+      "required_for_export": true,
+      "current_result": "PASS_CONTAINED_NO_LIVE_SECRET",
+      "blocking": false,
+      "evidence_note": "Package A removed hardcoded and packaged raw live secret exposure.",
+      "representative_files": [
+        "MQL5/Experts/AI/config_loader.mqh",
+        "MQL5/Files/AI/ai_runtime_secrets.json",
+        "MQL5/Files/AI/security_secret_hygiene_status.json"
+      ]
+    },
+    {
+      "check_id": "CONTROL_SURFACE_EXCLUSION_CHECK",
+      "check_role": "EXCLUDE_OR_SANITIZE_AUTHORITATIVE_AND_CONTROL_SURFACES",
+      "required_for_export": true,
+      "current_result": "FAIL_BLOCKING_CONTROL_SURFACES_PRESENT",
+      "blocking": true,
+      "evidence_note": "Raw runtime/control surfaces remain present in the transportable project package.",
+      "representative_files": [
+        "MQL5/Files/AI/ai_current_plan.json",
+        "MQL5/Files/AI/ai_execution_contract.json",
+        "MQL5/Files/AI/runtime_governance_status.json",
+        "MQL5/Files/AI/runtime_governance_status.txt"
+      ]
+    },
+    {
+      "check_id": "RAW_DIAGNOSTICS_EXCLUSION_CHECK",
+      "check_role": "EXCLUDE_OR_SANITIZE_RAW_DIAGNOSTIC_SURFACES",
+      "required_for_export": true,
+      "current_result": "FAIL_BLOCKING_RAW_DIAGNOSTICS_PRESENT",
+      "blocking": true,
+      "evidence_note": "Raw diagnostics remain present and have not been converted into a verified export-safe subset.",
+      "representative_files": [
+        "MQL5/Files/AI/diagnostic_runtime_summary.json",
+        "MQL5/Files/AI/diagnostic_runtime_summary.txt"
+      ]
+    },
+    {
+      "check_id": "RAW_MEMORY_EXCLUSION_CHECK",
+      "check_role": "EXCLUDE_OR_SANITIZE_RAW_MEMORY_AND_HISTORY_SURFACES",
+      "required_for_export": true,
+      "current_result": "FAIL_BLOCKING_RAW_MEMORY_PRESENT",
+      "blocking": true,
+      "evidence_note": "Raw memory/history surfaces remain present in operational form.",
+      "representative_files": [
+        "MQL5/Files/AI/ai_strategy_memory.json",
+        "MQL5/Files/AI/council_memory.txt",
+        "MQL5/Files/AI/ai_performance_journal.jsonl"
+      ]
+    },
+    {
+      "check_id": "ROLLBACK_SURFACE_EXCLUSION_CHECK",
+      "check_role": "EXCLUDE_OR_SANITIZE_ROLLBACK_SURFACES",
+      "required_for_export": true,
+      "current_result": "FAIL_BLOCKING_ROLLBACK_SURFACES_PRESENT",
+      "blocking": true,
+      "evidence_note": "Rollback-capable raw operational state remains present in package surfaces.",
+      "representative_files": [
+        "MQL5/Files/AI/ai_rollback_state.json"
+      ]
+    },
+    {
+      "check_id": "NON_DELIVERABLE_OPERATIONAL_SURFACE_CHECK",
+      "check_role": "EXCLUDE_NON_DELIVERABLE_OPERATIONAL_AND_REVIEW_SURFACES",
+      "required_for_export": true,
+      "current_result": "FAIL_BLOCKING_NON_DELIVERABLE_OPERATIONAL_SURFACES_PRESENT",
+      "blocking": true,
+      "evidence_note": "Operational review, governance, transfer, and factory state surfaces remain in raw internal form.",
+      "representative_files": [
+        "MQL5/Files/AI/strategy_transfer_package5_status.json",
+        "MQL5/Files/AI/edge_factory/edge_factory_manifest.json",
+        "MQL5/Files/AI/edge_factory/decomposition/decomposition_status.json"
+      ]
+    }
+  ],
+  "blocked_delivery_conditions": [
+    "ANY_RAW_LIVE_SECRET_PRESENT",
+    "ANY_CONTROL_SURFACE_PRESENT_UNSANITIZED",
+    "ANY_RAW_DIAGNOSTIC_SURFACE_PRESENT_UNSANITIZED",
+    "ANY_RAW_MEMORY_SURFACE_PRESENT_UNSANITIZED",
+    "ANY_ROLLBACK_SURFACE_PRESENT_UNSANITIZED",
+    "ANY_NON_DELIVERABLE_OPERATIONAL_SURFACE_PRESENT_UNSANITIZED"
+  ],
+  "default_gate_result_reason": "Export remains blocked by default because the transportable internal package still contains non-deliverable operational, control, diagnostic, memory, and rollback surfaces even after secret containment.",
+  "export_safe_subset_defined": false,
+  "sanitized_export_subset_verified": false,
+  "investor_ready_claim_allowed": false
+}

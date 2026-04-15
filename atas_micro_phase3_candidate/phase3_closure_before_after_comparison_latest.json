@@ -1,0 +1,47 @@
+{
+  "schema_version": "ATAS_PHASE3_CLOSURE_BEFORE_AFTER_COMPARISON_V1",
+  "generated_at_utc": "2026-04-10T23:04:56.739366Z",
+  "baseline_index_path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\atas_micro_phase3_candidate\\phase3_closure_before_baseline_index_20260410_160600.json",
+  "before_scores": {
+    "continuity_score": 0.0,
+    "freshness_score": 0.0,
+    "completeness_score": 0.0,
+    "lineage_continuity_score": 0.0,
+    "source_coverage_score": 1.0,
+    "explainability_score": 1.0
+  },
+  "after_scores": {
+    "continuity_score": 0.5,
+    "freshness_score": 0.0,
+    "completeness_score": 0.94,
+    "lineage_continuity_score": 0.5,
+    "source_coverage_score": 0.9286,
+    "explainability_score": 1.0
+  },
+  "score_deltas": {
+    "continuity_score": 0.5,
+    "freshness_score": 0.0,
+    "completeness_score": 0.94,
+    "lineage_continuity_score": 0.5,
+    "source_coverage_score": -0.0714,
+    "explainability_score": 0.0
+  },
+  "before_lineage": {
+    "lineage_state": "PARTIAL_INCOMPLETE",
+    "first_break_stage": "observation_to_acquisition",
+    "lineage_reason": "LINEAGE_MISSING_STAGE_DATA"
+  },
+  "after_lineage": {
+    "lineage_state": "DIVERGED",
+    "first_break_stage": "observation_to_acquisition",
+    "lineage_reason": "LINEAGE_PACKET_ID_MISMATCH"
+  },
+  "current_validator_result": "PARTIAL_PASS",
+  "current_open_blocker_count": 3,
+  "current_open_blocker_ids": [
+    "B001_OBSERVATION_TO_ACQUISITION_CONTINUITY",
+    "B002_EARLY_STAGE_TIMING_ALIGNMENT",
+    "B005_LINEAGE_CONTINUITY_NOT_STABLE"
+  ],
+  "closure_gate_assessment": "PARTIALLY_CLOSED"
+}

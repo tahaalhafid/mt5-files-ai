@@ -1,0 +1,13 @@
+artifact_role=STRATEGY_TRANSFER_PACKAGE4_PRIMITIVE_EXTRACTION
+package_id=PACKAGE4
+primitive_extraction_contract_path=MQL5/Experts/AI/docs/strategy_transfer_primitive_extraction_contract.txt
+shell_collapse_contract_path=MQL5/Experts/AI/docs/strategy_transfer_shell_collapse_contract.txt
+source_batch_id=P3_BATCH_001_RUNTIME_CRITICAL_WAVE
+source_ingested_legacy_element_count=27
+primitive_extraction_performed=true
+primitive_record_count=17
+primitive_counts_by_type={"INVALIDATION_PRIMITIVE": 1, "CONTEXT_PRIMITIVE": 3, "TRIGGER_PRIMITIVE": 9, "FILTER_PRIMITIVE": 2, "SUPPORT_PRIMITIVE": 2}
+shell_outcome_counts={"SHELL_COLLAPSED_TO_RESEARCH_ONLY_SHELL": 3, "SHELL_RETAINED_AS_DEEPER_CANDIDATE_SHELL_ONLY": 4, "SHELL_RETAINED_AS_CONDITIONAL_SHELL_ONLY": 17, "SHELL_COLLAPSED_TO_PRIMITIVE_LED_STRUCTURE": 3}
+runtime_reactivation_performed=false
+archive_finalization_performed=false
+remaining_prepared_only_elements_processed_here=false

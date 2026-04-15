@@ -1,0 +1,200 @@
+{
+  "artifact_role": "STRATEGY_TRANSFER_PACKAGE4_PRIMITIVE_EXTRACTION",
+  "artifact_authority_class": "PACKAGE_LEVEL_TRANSFER_EXTRACTION_STATUS",
+  "package_id": "PACKAGE4",
+  "primitive_extraction_contract_path": "MQL5/Experts/AI/docs/strategy_transfer_primitive_extraction_contract.txt",
+  "shell_collapse_contract_path": "MQL5/Experts/AI/docs/strategy_transfer_shell_collapse_contract.txt",
+  "source_batch_id": "P3_BATCH_001_RUNTIME_CRITICAL_WAVE",
+  "source_ingested_legacy_element_count": 27,
+  "primitive_extraction_performed": true,
+  "primitive_extraction_scope": "PACKAGE3_INGESTED_FIRST_WAVE_ONLY",
+  "primitive_record_count": 17,
+  "primitive_counts_by_type": {
+    "INVALIDATION_PRIMITIVE": 1,
+    "CONTEXT_PRIMITIVE": 3,
+    "TRIGGER_PRIMITIVE": 9,
+    "FILTER_PRIMITIVE": 2,
+    "SUPPORT_PRIMITIVE": 2
+  },
+  "shell_outcome_counts": {
+    "SHELL_COLLAPSED_TO_RESEARCH_ONLY_SHELL": 3,
+    "SHELL_RETAINED_AS_DEEPER_CANDIDATE_SHELL_ONLY": 4,
+    "SHELL_RETAINED_AS_CONDITIONAL_SHELL_ONLY": 17,
+    "SHELL_COLLAPSED_TO_PRIMITIVE_LED_STRUCTURE": 3
+  },
+  "runtime_reactivation_performed": false,
+  "archive_finalization_performed": false,
+  "remaining_prepared_only_elements_processed_here": false,
+  "records": [
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_LIQUIDITY_RECLAIM_FAILURE_INVALIDATION",
+      "source_inventory_id": "STI_0002",
+      "source_material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "primitive_title": "liquidity_reclaim_failure_invalidation",
+      "primitive_type": "INVALIDATION_PRIMITIVE",
+      "primitive_summary": "Invalidation primitive derived from LIQUIDITY_REVERSAL shell: failure of reclaim after liquidity sweep invalidates reversal thesis.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    },
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_RANGE_MEAN_RECLAIM_CONTEXT",
+      "source_inventory_id": "STI_0003",
+      "source_material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "primitive_title": "range_mean_reclaim_context",
+      "primitive_type": "CONTEXT_PRIMITIVE",
+      "primitive_summary": "Context primitive derived from MEAN_RECLAIM shell: bounded range-edge reclaim context with rotation-to-mean bias.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    },
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_COMPRESSION_RELEASE_TRIGGER",
+      "source_inventory_id": "STI_0005",
+      "source_material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "primitive_title": "compression_release_trigger",
+      "primitive_type": "TRIGGER_PRIMITIVE",
+      "primitive_summary": "Trigger primitive derived from COMPRESSION_BREAKOUT shell: compression release with expansion follow-through requirement.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    },
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_TREND_PULLBACK_CONTEXT",
+      "source_inventory_id": "STI_0006",
+      "source_material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "primitive_title": "trend_pullback_context",
+      "primitive_type": "CONTEXT_PRIMITIVE",
+      "primitive_summary": "Context primitive derived from TREND_PULLBACK_CONTINUATION shell: pullback-in-trend context requiring continuation structure preservation.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    },
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_VOLATILITY_EXPANSION_FILTER",
+      "source_inventory_id": "STI_0007",
+      "source_material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "primitive_title": "volatility_expansion_filter",
+      "primitive_type": "FILTER_PRIMITIVE",
+      "primitive_summary": "Filter primitive derived from VOL_BREAKOUT shell: breakout context should be accompanied by volatility expansion rather than dead-hours drift.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    },
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_EXPANSION_CONTINUATION_REENTRY_TRIGGER",
+      "source_inventory_id": "STI_0008",
+      "source_material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "primitive_title": "expansion_continuation_reentry_trigger",
+      "primitive_type": "TRIGGER_PRIMITIVE",
+      "primitive_summary": "Trigger primitive derived from EXPANSION_CONTINUATION shell: post-displacement continuation reentry after structural acceptance.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    },
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_MICRO_RANGE_RELEASE_TRIGGER",
+      "source_inventory_id": "STI_0009",
+      "source_material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "primitive_title": "micro_range_release_trigger",
+      "primitive_type": "TRIGGER_PRIMITIVE",
+      "primitive_summary": "Trigger primitive derived from MICRO_RANGE_BREAK shell: micro-range release trigger with small-structure expansion requirement.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    },
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_MOMENTUM_REVERSAL_ASSIST_SUPPORT",
+      "source_inventory_id": "STI_0010",
+      "source_material_id": "MAT_RUNTIME_FAMILY_MOMENTUM_REVERSAL_ASSIST",
+      "primitive_title": "momentum_reversal_assist_support",
+      "primitive_type": "SUPPORT_PRIMITIVE",
+      "primitive_summary": "Support primitive derived from MOMENTUM_REVERSAL_ASSIST shell: reversal-assist support signal rather than standalone family shell.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    },
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_BOLLINGER_RECLAIM_CONTEXT",
+      "source_inventory_id": "STI_0011",
+      "source_material_id": "MAT_RUNTIME_STRATEGY_BOLLINGER_RECLAIM",
+      "primitive_title": "bollinger_reclaim_context",
+      "primitive_type": "CONTEXT_PRIMITIVE",
+      "primitive_summary": "Context primitive derived from bollinger_reclaim shell: reclaim near band-extreme context may be useful as bounded mean-reclaim support, not standalone shell authority.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    },
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_MEAN_REVERSION_BOUNCE_TRIGGER",
+      "source_inventory_id": "STI_0016",
+      "source_material_id": "MAT_RUNTIME_STRATEGY_MEAN_REVERSION_BOUNCE",
+      "primitive_title": "mean_reversion_bounce_trigger",
+      "primitive_type": "TRIGGER_PRIMITIVE",
+      "primitive_summary": "Trigger primitive derived from mean_reversion_bounce shell: bounce trigger around mean-reclaim context without full shell authority.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    },
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_MFI_REVERSAL_ASSIST_SUPPORT",
+      "source_inventory_id": "STI_0017",
+      "source_material_id": "MAT_RUNTIME_STRATEGY_MFI_REVERSAL_ASSIST",
+      "primitive_title": "mfi_reversal_assist_support",
+      "primitive_type": "SUPPORT_PRIMITIVE",
+      "primitive_summary": "Support primitive derived from mfi_reversal_assist shell: reversal-assist indicator support signal, not sufficient as standalone shell.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    },
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_MICRO_STRUCTURE_REENTRY_TRIGGER",
+      "source_inventory_id": "STI_0019",
+      "source_material_id": "MAT_RUNTIME_STRATEGY_MICRO_STRUCTURE_REENTRY_V1",
+      "primitive_title": "micro_structure_reentry_trigger",
+      "primitive_type": "TRIGGER_PRIMITIVE",
+      "primitive_summary": "Trigger primitive derived from micro_structure_reentry_v1 shell: micro-structure reentry after local reset and acceptance.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    },
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_RANGE_EDGE_FADE_FILTER",
+      "source_inventory_id": "STI_0022",
+      "source_material_id": "MAT_RUNTIME_STRATEGY_RANGE_EDGE_FADE",
+      "primitive_title": "range_edge_fade_filter",
+      "primitive_type": "FILTER_PRIMITIVE",
+      "primitive_summary": "Filter primitive derived from range_edge_fade shell: fade is acceptable only near bounded range edge and should remain a constrained contextual filter.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    },
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_SWEEP_REVERSAL_TRIGGER",
+      "source_inventory_id": "STI_0023",
+      "source_material_id": "MAT_RUNTIME_STRATEGY_SWEEP_REVERSAL",
+      "primitive_title": "sweep_reversal_trigger",
+      "primitive_type": "TRIGGER_PRIMITIVE",
+      "primitive_summary": "Trigger primitive derived from sweep_reversal shell: liquidity sweep followed by reversal/reclaim trigger.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    },
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_TREND_MOMENTUM_CONFIRM_TRIGGER",
+      "source_inventory_id": "STI_0024",
+      "source_material_id": "MAT_RUNTIME_STRATEGY_TREND_MOMENTUM",
+      "primitive_title": "trend_momentum_confirm_trigger",
+      "primitive_type": "TRIGGER_PRIMITIVE",
+      "primitive_summary": "Trigger primitive derived from trend_momentum shell: continuation confirmation trigger aligned with active initiative and momentum persistence.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    },
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_VOLATILITY_SQUEEZE_RELEASE_TRIGGER",
+      "source_inventory_id": "STI_0027",
+      "source_material_id": "MAT_RUNTIME_STRATEGY_VOLATILITY_SQUEEZE_RELEASE",
+      "primitive_title": "volatility_squeeze_release_trigger",
+      "primitive_type": "TRIGGER_PRIMITIVE",
+      "primitive_summary": "Trigger primitive derived from volatility_squeeze_release shell: squeeze release trigger only when expansion follows compression state.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    },
+    {
+      "primitive_material_id": "MAT_P4_PRIMITIVE_LOWER_HIGH_REJECTION_TRIGGER",
+      "source_inventory_id": "STI_0015",
+      "source_material_id": "MAT_RUNTIME_STRATEGY_LOWER_HIGH_REJECTION_V1",
+      "primitive_title": "lower_high_rejection_trigger",
+      "primitive_type": "TRIGGER_PRIMITIVE",
+      "primitive_summary": "Trigger primitive derived from lower_high_rejection_v1 shell: lower-high rejection trigger useful as bounded reversal or continuation filter trigger, not a full shell.",
+      "lineage_preserved": true,
+      "runtime_reactivation_allowed": false
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "DXFEED_SPIKE_READINESS_V1",
+  "dxfeed_runtime_present": false,
+  "auth_ready": false,
+  "symbol_map_ready": false,
+  "event_subscription_ready": false,
+  "direct_branch_allowed": false,
+  "sidecar_required": true,
+  "semantic_adapter_mandatory": true,
+  "fallback_file_drop_retained": true,
+  "notes": "Example-only readiness template for DX-0 compatibility spike. No production dxFeed integration is enabled by this file."
+}

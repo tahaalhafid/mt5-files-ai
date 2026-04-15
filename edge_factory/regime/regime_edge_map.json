@@ -1,0 +1,2244 @@
+{
+  "artifact_role": "AUTHORITATIVE_EDGE_FACTORY_REGIME_EDGE_MAP",
+  "artifact_authority_class": "FACTORY_REGIME_MAPPING_AUTHORITY_ONLY",
+  "regime_edge_map_version": "E4_REGIME_EDGE_MAP_V1",
+  "phase_id": "E4",
+  "canonical_regimes": [
+    "TREND_UP",
+    "TREND_DOWN",
+    "RANGE_BALANCED",
+    "RANGE_DIRTY",
+    "COMPRESSION",
+    "EXPANSION",
+    "TRANSITION",
+    "NO_TRADE",
+    "UNKNOWN"
+  ],
+  "regime_posture_classes": [
+    "REGIME_ALLOWED_PRIMARY",
+    "REGIME_ALLOWED_SECONDARY",
+    "REGIME_CONDITIONAL",
+    "REGIME_WEAK_FIT",
+    "REGIME_SUPPRESSED",
+    "REGIME_RESEARCH_ONLY"
+  ],
+  "zone_to_regime_map": {
+    "TREND_CONTINUATION": {
+      "zone_name": "TREND_CONTINUATION",
+      "regime_postures": [
+        {
+          "zone_name": "TREND_CONTINUATION",
+          "regime_name": "TREND_UP",
+          "regime_posture": "REGIME_ALLOWED_PRIMARY",
+          "mapping_rationale": "Readable bullish initiative structure structurally supports continuation behavior.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "TREND_CONTINUATION",
+          "regime_name": "TREND_DOWN",
+          "regime_posture": "REGIME_ALLOWED_PRIMARY",
+          "mapping_rationale": "Readable bearish initiative structure structurally supports continuation behavior.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "TREND_CONTINUATION",
+          "regime_name": "RANGE_BALANCED",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "Balanced range conditions work against continuation assumptions.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "TREND_CONTINUATION",
+          "regime_name": "RANGE_DIRTY",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "Dirty range conditions degrade clean continuation structure.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "TREND_CONTINUATION",
+          "regime_name": "COMPRESSION",
+          "regime_posture": "REGIME_WEAK_FIT",
+          "mapping_rationale": "Compression may precede continuation but does not confirm it by itself.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "TREND_CONTINUATION",
+          "regime_name": "EXPANSION",
+          "regime_posture": "REGIME_ALLOWED_SECONDARY",
+          "mapping_rationale": "Expansion can support continuation when displacement remains accepted.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "TREND_CONTINUATION",
+          "regime_name": "TRANSITION",
+          "regime_posture": "REGIME_CONDITIONAL",
+          "mapping_rationale": "Transition may still allow continuation but structural handoff is less certain.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "TREND_CONTINUATION",
+          "regime_name": "NO_TRADE",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "No-trade context suppresses continuation licensing.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "TREND_CONTINUATION",
+          "regime_name": "UNKNOWN",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "Unknown regime suppresses continuation licensing.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        }
+      ]
+    },
+    "TREND_PULLBACK": {
+      "zone_name": "TREND_PULLBACK",
+      "regime_postures": [
+        {
+          "zone_name": "TREND_PULLBACK",
+          "regime_name": "TREND_UP",
+          "regime_posture": "REGIME_ALLOWED_SECONDARY",
+          "mapping_rationale": "Pullback behavior is structurally compatible with continuation inside uptrend conditions.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "TREND_PULLBACK",
+          "regime_name": "TREND_DOWN",
+          "regime_posture": "REGIME_ALLOWED_SECONDARY",
+          "mapping_rationale": "Pullback behavior is structurally compatible with continuation inside downtrend conditions.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "TREND_PULLBACK",
+          "regime_name": "RANGE_BALANCED",
+          "regime_posture": "REGIME_WEAK_FIT",
+          "mapping_rationale": "Balanced range may contain pullback-like behavior but fit is weak and non-primary.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "TREND_PULLBACK",
+          "regime_name": "RANGE_DIRTY",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "Dirty range suppresses clean pullback structure.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "TREND_PULLBACK",
+          "regime_name": "COMPRESSION",
+          "regime_posture": "REGIME_CONDITIONAL",
+          "mapping_rationale": "Compression may precede a pullback continuation attempt but is not strong fit by itself.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "TREND_PULLBACK",
+          "regime_name": "EXPANSION",
+          "regime_posture": "REGIME_WEAK_FIT",
+          "mapping_rationale": "Expansion can leave shallow pullback opportunities, but fit is weaker than trend structure.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "TREND_PULLBACK",
+          "regime_name": "TRANSITION",
+          "regime_posture": "REGIME_CONDITIONAL",
+          "mapping_rationale": "Transition may host pullback attempts, but confirmation quality is conditional.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "TREND_PULLBACK",
+          "regime_name": "NO_TRADE",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "No-trade context suppresses pullback licensing.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "TREND_PULLBACK",
+          "regime_name": "UNKNOWN",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "Unknown regime suppresses pullback licensing.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        }
+      ]
+    },
+    "RANGE_MEAN_RECLAIM": {
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_postures": [
+        {
+          "zone_name": "RANGE_MEAN_RECLAIM",
+          "regime_name": "TREND_UP",
+          "regime_posture": "REGIME_WEAK_FIT",
+          "mapping_rationale": "Range mean reclaim is structurally fragile inside strong trend regimes.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "RANGE_MEAN_RECLAIM",
+          "regime_name": "TREND_DOWN",
+          "regime_posture": "REGIME_WEAK_FIT",
+          "mapping_rationale": "Range mean reclaim is structurally fragile inside strong trend regimes.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "RANGE_MEAN_RECLAIM",
+          "regime_name": "RANGE_BALANCED",
+          "regime_posture": "REGIME_ALLOWED_PRIMARY",
+          "mapping_rationale": "Balanced range structure is the clearest home for mean reclaim behavior.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "RANGE_MEAN_RECLAIM",
+          "regime_name": "RANGE_DIRTY",
+          "regime_posture": "REGIME_ALLOWED_SECONDARY",
+          "mapping_rationale": "Dirty range may still permit reclaim behavior, but reliability degrades.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "RANGE_MEAN_RECLAIM",
+          "regime_name": "COMPRESSION",
+          "regime_posture": "REGIME_CONDITIONAL",
+          "mapping_rationale": "Compression can host reclaim structure, but fit remains conditional.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "RANGE_MEAN_RECLAIM",
+          "regime_name": "EXPANSION",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "Expansion typically suppresses mean reclaim assumptions.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "RANGE_MEAN_RECLAIM",
+          "regime_name": "TRANSITION",
+          "regime_posture": "REGIME_CONDITIONAL",
+          "mapping_rationale": "Transition may temporarily support reclaim attempts, but structural acceptance is conditional.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "RANGE_MEAN_RECLAIM",
+          "regime_name": "NO_TRADE",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "No-trade context suppresses mean reclaim licensing.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "RANGE_MEAN_RECLAIM",
+          "regime_name": "UNKNOWN",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "Unknown regime suppresses mean reclaim licensing.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        }
+      ]
+    },
+    "REVERSAL_EXHAUSTION": {
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_postures": [
+        {
+          "zone_name": "REVERSAL_EXHAUSTION",
+          "regime_name": "TREND_UP",
+          "regime_posture": "REGIME_CONDITIONAL",
+          "mapping_rationale": "Reversal attempts against active uptrend remain conditional until exhaustion signs are clearer.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "REVERSAL_EXHAUSTION",
+          "regime_name": "TREND_DOWN",
+          "regime_posture": "REGIME_CONDITIONAL",
+          "mapping_rationale": "Reversal attempts against active downtrend remain conditional until exhaustion signs are clearer.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "REVERSAL_EXHAUSTION",
+          "regime_name": "RANGE_BALANCED",
+          "regime_posture": "REGIME_CONDITIONAL",
+          "mapping_rationale": "Balanced range can host reversal/exhaustion behavior, but fit is not primary.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "REVERSAL_EXHAUSTION",
+          "regime_name": "RANGE_DIRTY",
+          "regime_posture": "REGIME_ALLOWED_SECONDARY",
+          "mapping_rationale": "Dirty range often creates exhaustion-style reversal attempts with mixed quality.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "REVERSAL_EXHAUSTION",
+          "regime_name": "COMPRESSION",
+          "regime_posture": "REGIME_WEAK_FIT",
+          "mapping_rationale": "Compression may hint at exhaustion, but structure is still weak.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "REVERSAL_EXHAUSTION",
+          "regime_name": "EXPANSION",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "Active expansion usually suppresses fading/exhaustion behavior unless later transition appears.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "REVERSAL_EXHAUSTION",
+          "regime_name": "TRANSITION",
+          "regime_posture": "REGIME_ALLOWED_PRIMARY",
+          "mapping_rationale": "Transition structure is the clearest home for reversal exhaustion behavior.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "REVERSAL_EXHAUSTION",
+          "regime_name": "NO_TRADE",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "No-trade context suppresses reversal exhaustion licensing.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "REVERSAL_EXHAUSTION",
+          "regime_name": "UNKNOWN",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "Unknown regime suppresses reversal exhaustion licensing.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        }
+      ]
+    },
+    "COMPRESSION": {
+      "zone_name": "COMPRESSION",
+      "regime_postures": [
+        {
+          "zone_name": "COMPRESSION",
+          "regime_name": "TREND_UP",
+          "regime_posture": "REGIME_WEAK_FIT",
+          "mapping_rationale": "Compression inside trend exists, but compression itself is not the dominant regime.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "COMPRESSION",
+          "regime_name": "TREND_DOWN",
+          "regime_posture": "REGIME_WEAK_FIT",
+          "mapping_rationale": "Compression inside trend exists, but compression itself is not the dominant regime.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "COMPRESSION",
+          "regime_name": "RANGE_BALANCED",
+          "regime_posture": "REGIME_CONDITIONAL",
+          "mapping_rationale": "Balanced range may host compression sequences that deserve conditional attention.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "COMPRESSION",
+          "regime_name": "RANGE_DIRTY",
+          "regime_posture": "REGIME_WEAK_FIT",
+          "mapping_rationale": "Dirty range degrades compression quality.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "COMPRESSION",
+          "regime_name": "COMPRESSION",
+          "regime_posture": "REGIME_ALLOWED_PRIMARY",
+          "mapping_rationale": "Compression regime is the clearest structural home for compression edges.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "COMPRESSION",
+          "regime_name": "EXPANSION",
+          "regime_posture": "REGIME_CONDITIONAL",
+          "mapping_rationale": "Expansion can emerge from compression, but once expansion dominates the fit becomes conditional.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "COMPRESSION",
+          "regime_name": "TRANSITION",
+          "regime_posture": "REGIME_ALLOWED_SECONDARY",
+          "mapping_rationale": "Transition often hosts compression before directional resolution.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "COMPRESSION",
+          "regime_name": "NO_TRADE",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "No-trade context suppresses compression edge licensing.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "COMPRESSION",
+          "regime_name": "UNKNOWN",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "Unknown regime suppresses compression edge licensing.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        }
+      ]
+    },
+    "EXPANSION_BREAKOUT": {
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_postures": [
+        {
+          "zone_name": "EXPANSION_BREAKOUT",
+          "regime_name": "TREND_UP",
+          "regime_posture": "REGIME_ALLOWED_SECONDARY",
+          "mapping_rationale": "Trend regime can support breakout behavior when structure and expansion align.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "EXPANSION_BREAKOUT",
+          "regime_name": "TREND_DOWN",
+          "regime_posture": "REGIME_ALLOWED_SECONDARY",
+          "mapping_rationale": "Trend regime can support breakout behavior when structure and expansion align.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "EXPANSION_BREAKOUT",
+          "regime_name": "RANGE_BALANCED",
+          "regime_posture": "REGIME_WEAK_FIT",
+          "mapping_rationale": "Balanced range alone is not enough; breakout fit is weak until expansion confirms.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "EXPANSION_BREAKOUT",
+          "regime_name": "RANGE_DIRTY",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "Dirty range suppresses breakout quality.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "EXPANSION_BREAKOUT",
+          "regime_name": "COMPRESSION",
+          "regime_posture": "REGIME_CONDITIONAL",
+          "mapping_rationale": "Compression often precedes breakout, so fit is conditional rather than primary.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "EXPANSION_BREAKOUT",
+          "regime_name": "EXPANSION",
+          "regime_posture": "REGIME_ALLOWED_PRIMARY",
+          "mapping_rationale": "Expansion is the clearest structural home for breakout behavior.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "EXPANSION_BREAKOUT",
+          "regime_name": "TRANSITION",
+          "regime_posture": "REGIME_CONDITIONAL",
+          "mapping_rationale": "Transition can support breakout attempts, but continuation quality is conditional.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "EXPANSION_BREAKOUT",
+          "regime_name": "NO_TRADE",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "No-trade context suppresses breakout licensing.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "EXPANSION_BREAKOUT",
+          "regime_name": "UNKNOWN",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "Unknown regime suppresses breakout licensing.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        }
+      ]
+    },
+    "EXPANSION_CONTINUATION": {
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_postures": [
+        {
+          "zone_name": "EXPANSION_CONTINUATION",
+          "regime_name": "TREND_UP",
+          "regime_posture": "REGIME_ALLOWED_SECONDARY",
+          "mapping_rationale": "Trend regime can support expansion continuation when initiative remains intact.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "EXPANSION_CONTINUATION",
+          "regime_name": "TREND_DOWN",
+          "regime_posture": "REGIME_ALLOWED_SECONDARY",
+          "mapping_rationale": "Trend regime can support expansion continuation when initiative remains intact.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "EXPANSION_CONTINUATION",
+          "regime_name": "RANGE_BALANCED",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "Balanced range suppresses expansion continuation assumptions.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "EXPANSION_CONTINUATION",
+          "regime_name": "RANGE_DIRTY",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "Dirty range suppresses expansion continuation assumptions.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "EXPANSION_CONTINUATION",
+          "regime_name": "COMPRESSION",
+          "regime_posture": "REGIME_WEAK_FIT",
+          "mapping_rationale": "Compression may precede expansion continuation but is not strong fit itself.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "EXPANSION_CONTINUATION",
+          "regime_name": "EXPANSION",
+          "regime_posture": "REGIME_ALLOWED_PRIMARY",
+          "mapping_rationale": "Expansion regime is the clearest structural home for expansion continuation.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "EXPANSION_CONTINUATION",
+          "regime_name": "TRANSITION",
+          "regime_posture": "REGIME_CONDITIONAL",
+          "mapping_rationale": "Transition may still allow expansion continuation, but structural commitment is conditional.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "EXPANSION_CONTINUATION",
+          "regime_name": "NO_TRADE",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "No-trade context suppresses expansion continuation licensing.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "EXPANSION_CONTINUATION",
+          "regime_name": "UNKNOWN",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "Unknown regime suppresses expansion continuation licensing.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        }
+      ]
+    },
+    "MICRO_RANGE_EXPANSION": {
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "regime_postures": [
+        {
+          "zone_name": "MICRO_RANGE_EXPANSION",
+          "regime_name": "TREND_UP",
+          "regime_posture": "REGIME_WEAK_FIT",
+          "mapping_rationale": "Micro-range expansion is not a strong trend-regime driver by itself.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "MICRO_RANGE_EXPANSION",
+          "regime_name": "TREND_DOWN",
+          "regime_posture": "REGIME_WEAK_FIT",
+          "mapping_rationale": "Micro-range expansion is not a strong trend-regime driver by itself.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "MICRO_RANGE_EXPANSION",
+          "regime_name": "RANGE_BALANCED",
+          "regime_posture": "REGIME_CONDITIONAL",
+          "mapping_rationale": "Balanced range can host micro-range expansion attempts, but fit is conditional.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "MICRO_RANGE_EXPANSION",
+          "regime_name": "RANGE_DIRTY",
+          "regime_posture": "REGIME_WEAK_FIT",
+          "mapping_rationale": "Dirty range weakens micro-range expansion quality.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "MICRO_RANGE_EXPANSION",
+          "regime_name": "COMPRESSION",
+          "regime_posture": "REGIME_ALLOWED_SECONDARY",
+          "mapping_rationale": "Compression regime can support micro-range expansion behavior as a lower-level release structure.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "MICRO_RANGE_EXPANSION",
+          "regime_name": "EXPANSION",
+          "regime_posture": "REGIME_CONDITIONAL",
+          "mapping_rationale": "Expansion can absorb micro-range releases, but fit stays conditional.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "MICRO_RANGE_EXPANSION",
+          "regime_name": "TRANSITION",
+          "regime_posture": "REGIME_WEAK_FIT",
+          "mapping_rationale": "Transition may contain micro-range releases, but structural fit remains weak.",
+          "confidence_posture": "MODERATE",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "MICRO_RANGE_EXPANSION",
+          "regime_name": "NO_TRADE",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "No-trade context suppresses micro-range expansion licensing.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        },
+        {
+          "zone_name": "MICRO_RANGE_EXPANSION",
+          "regime_name": "UNKNOWN",
+          "regime_posture": "REGIME_SUPPRESSED",
+          "mapping_rationale": "Unknown regime suppresses micro-range expansion licensing.",
+          "confidence_posture": "HIGH",
+          "lineage_reference": "derived_from_E3_zone_canon_membership_and_E4_structural_regime_mapping_policy"
+        }
+      ]
+    }
+  },
+  "regime_views": {
+    "TREND_UP": {
+      "regime_name": "TREND_UP",
+      "allowed_primary_zones": [
+        "TREND_CONTINUATION"
+      ],
+      "allowed_secondary_zones": [
+        "TREND_PULLBACK",
+        "EXPANSION_BREAKOUT",
+        "EXPANSION_CONTINUATION"
+      ],
+      "conditional_zones": [
+        "REVERSAL_EXHAUSTION"
+      ],
+      "weak_fit_zones": [
+        "RANGE_MEAN_RECLAIM",
+        "COMPRESSION",
+        "MICRO_RANGE_EXPANSION"
+      ],
+      "suppressed_zones": [],
+      "research_only_zones": [],
+      "regime_structural_note": "Uptrend regime should remain continuation-biased; pullback and breakout behavior may still exist, but range/reversal labels stay constrained."
+    },
+    "TREND_DOWN": {
+      "regime_name": "TREND_DOWN",
+      "allowed_primary_zones": [
+        "TREND_CONTINUATION"
+      ],
+      "allowed_secondary_zones": [
+        "TREND_PULLBACK",
+        "EXPANSION_BREAKOUT",
+        "EXPANSION_CONTINUATION"
+      ],
+      "conditional_zones": [
+        "REVERSAL_EXHAUSTION"
+      ],
+      "weak_fit_zones": [
+        "RANGE_MEAN_RECLAIM",
+        "COMPRESSION",
+        "MICRO_RANGE_EXPANSION"
+      ],
+      "suppressed_zones": [],
+      "research_only_zones": [],
+      "regime_structural_note": "Downtrend regime should remain continuation-biased; pullback and breakout behavior may still exist, but range/reversal labels stay constrained."
+    },
+    "RANGE_BALANCED": {
+      "regime_name": "RANGE_BALANCED",
+      "allowed_primary_zones": [
+        "RANGE_MEAN_RECLAIM"
+      ],
+      "allowed_secondary_zones": [],
+      "conditional_zones": [
+        "REVERSAL_EXHAUSTION",
+        "COMPRESSION",
+        "MICRO_RANGE_EXPANSION"
+      ],
+      "weak_fit_zones": [
+        "TREND_PULLBACK",
+        "EXPANSION_BREAKOUT"
+      ],
+      "suppressed_zones": [
+        "TREND_CONTINUATION",
+        "EXPANSION_CONTINUATION"
+      ],
+      "research_only_zones": [],
+      "regime_structural_note": "Balanced range regime supports reclaim/range behavior first; breakout or trend logic remains weaker or conditional."
+    },
+    "RANGE_DIRTY": {
+      "regime_name": "RANGE_DIRTY",
+      "allowed_primary_zones": [],
+      "allowed_secondary_zones": [
+        "RANGE_MEAN_RECLAIM",
+        "REVERSAL_EXHAUSTION"
+      ],
+      "conditional_zones": [],
+      "weak_fit_zones": [
+        "COMPRESSION",
+        "MICRO_RANGE_EXPANSION"
+      ],
+      "suppressed_zones": [
+        "TREND_CONTINUATION",
+        "TREND_PULLBACK",
+        "EXPANSION_BREAKOUT",
+        "EXPANSION_CONTINUATION"
+      ],
+      "research_only_zones": [],
+      "regime_structural_note": "Dirty range regime is conflict-prone and should avoid overpermission; reversal or reclaim edges may survive only with caution."
+    },
+    "COMPRESSION": {
+      "regime_name": "COMPRESSION",
+      "allowed_primary_zones": [
+        "COMPRESSION"
+      ],
+      "allowed_secondary_zones": [
+        "MICRO_RANGE_EXPANSION"
+      ],
+      "conditional_zones": [
+        "TREND_PULLBACK",
+        "RANGE_MEAN_RECLAIM",
+        "EXPANSION_BREAKOUT"
+      ],
+      "weak_fit_zones": [
+        "TREND_CONTINUATION",
+        "REVERSAL_EXHAUSTION",
+        "EXPANSION_CONTINUATION"
+      ],
+      "suppressed_zones": [],
+      "research_only_zones": [],
+      "regime_structural_note": "Compression regime favors compression-aware and micro-release structures; most other zones remain weak or conditional."
+    },
+    "EXPANSION": {
+      "regime_name": "EXPANSION",
+      "allowed_primary_zones": [
+        "EXPANSION_BREAKOUT",
+        "EXPANSION_CONTINUATION"
+      ],
+      "allowed_secondary_zones": [
+        "TREND_CONTINUATION"
+      ],
+      "conditional_zones": [
+        "COMPRESSION",
+        "MICRO_RANGE_EXPANSION"
+      ],
+      "weak_fit_zones": [
+        "TREND_PULLBACK"
+      ],
+      "suppressed_zones": [
+        "RANGE_MEAN_RECLAIM",
+        "REVERSAL_EXHAUSTION"
+      ],
+      "research_only_zones": [],
+      "regime_structural_note": "Expansion regime favors breakout/continuation behavior; mean-reclaim and exhaustion logic stay structurally constrained."
+    },
+    "TRANSITION": {
+      "regime_name": "TRANSITION",
+      "allowed_primary_zones": [
+        "REVERSAL_EXHAUSTION"
+      ],
+      "allowed_secondary_zones": [
+        "COMPRESSION"
+      ],
+      "conditional_zones": [
+        "TREND_CONTINUATION",
+        "TREND_PULLBACK",
+        "RANGE_MEAN_RECLAIM",
+        "EXPANSION_BREAKOUT",
+        "EXPANSION_CONTINUATION"
+      ],
+      "weak_fit_zones": [
+        "MICRO_RANGE_EXPANSION"
+      ],
+      "suppressed_zones": [],
+      "research_only_zones": [],
+      "regime_structural_note": "Transition regime is mixed and conflict-prone; reversal/exhaustion and pre-break structures may coexist with caution."
+    },
+    "NO_TRADE": {
+      "regime_name": "NO_TRADE",
+      "allowed_primary_zones": [],
+      "allowed_secondary_zones": [],
+      "conditional_zones": [],
+      "weak_fit_zones": [],
+      "suppressed_zones": [
+        "TREND_CONTINUATION",
+        "TREND_PULLBACK",
+        "RANGE_MEAN_RECLAIM",
+        "REVERSAL_EXHAUSTION",
+        "COMPRESSION",
+        "EXPANSION_BREAKOUT",
+        "EXPANSION_CONTINUATION",
+        "MICRO_RANGE_EXPANSION"
+      ],
+      "research_only_zones": [],
+      "regime_structural_note": "No-trade regime is suppressive by design and should not accumulate family permission."
+    },
+    "UNKNOWN": {
+      "regime_name": "UNKNOWN",
+      "allowed_primary_zones": [],
+      "allowed_secondary_zones": [],
+      "conditional_zones": [],
+      "weak_fit_zones": [],
+      "suppressed_zones": [
+        "TREND_CONTINUATION",
+        "TREND_PULLBACK",
+        "RANGE_MEAN_RECLAIM",
+        "REVERSAL_EXHAUSTION",
+        "COMPRESSION",
+        "EXPANSION_BREAKOUT",
+        "EXPANSION_CONTINUATION",
+        "MICRO_RANGE_EXPANSION"
+      ],
+      "research_only_zones": [],
+      "regime_structural_note": "Unknown regime is suppressive by design until regime quality improves."
+    }
+  },
+  "family_regime_records": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_ALLOWED_PRIMARY",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_CONTINUATION structural regime-fit rules as the zone's primary family seed. Readable bullish initiative structure structurally supports continuation behavior.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_ALLOWED_PRIMARY",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_CONTINUATION structural regime-fit rules as the zone's primary family seed. Readable bearish initiative structure structurally supports continuation behavior.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_CONTINUATION structural regime-fit rules as the zone's primary family seed. Balanced range conditions work against continuation assumptions.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_CONTINUATION structural regime-fit rules as the zone's primary family seed. Dirty range conditions degrade clean continuation structure.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_CONTINUATION structural regime-fit rules as the zone's primary family seed. Compression may precede continuation but does not confirm it by itself.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_CONTINUATION structural regime-fit rules as the zone's primary family seed. Expansion can support continuation when displacement remains accepted.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_CONTINUATION structural regime-fit rules as the zone's primary family seed. Transition may still allow continuation but structural handoff is less certain.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_CONTINUATION structural regime-fit rules as the zone's primary family seed. No-trade context suppresses continuation licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_CONTINUATION structural regime-fit rules as the zone's primary family seed. Unknown regime suppresses continuation licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "TREND_PULLBACK_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Pullback behavior is structurally compatible with continuation inside uptrend conditions.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "TREND_PULLBACK_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Pullback behavior is structurally compatible with continuation inside downtrend conditions.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "TREND_PULLBACK_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Balanced range may contain pullback-like behavior but fit is weak and non-primary.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "TREND_PULLBACK_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Dirty range suppresses clean pullback structure.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "TREND_PULLBACK_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Compression may precede a pullback continuation attempt but is not strong fit by itself.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "TREND_PULLBACK_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Expansion can leave shallow pullback opportunities, but fit is weaker than trend structure.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "TREND_PULLBACK_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Transition may host pullback attempts, but confirmation quality is conditional.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "TREND_PULLBACK_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. No-trade context suppresses pullback licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "TREND_PULLBACK_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Unknown regime suppresses pullback licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Pullback behavior is structurally compatible with continuation inside uptrend conditions.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Pullback behavior is structurally compatible with continuation inside downtrend conditions.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Balanced range may contain pullback-like behavior but fit is weak and non-primary.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Dirty range suppresses clean pullback structure.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Compression may precede a pullback continuation attempt but is not strong fit by itself.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Expansion can leave shallow pullback opportunities, but fit is weaker than trend structure.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Transition may host pullback attempts, but confirmation quality is conditional.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. No-trade context suppresses pullback licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "TREND_CONTINUATION inherits TREND_PULLBACK structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Unknown regime suppresses pullback licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "MEAN_RECLAIM inherits RANGE_MEAN_RECLAIM structural regime-fit rules as the zone's primary family seed. Range mean reclaim is structurally fragile inside strong trend regimes.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "MEAN_RECLAIM inherits RANGE_MEAN_RECLAIM structural regime-fit rules as the zone's primary family seed. Range mean reclaim is structurally fragile inside strong trend regimes.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_ALLOWED_PRIMARY",
+      "mapping_rationale": "MEAN_RECLAIM inherits RANGE_MEAN_RECLAIM structural regime-fit rules as the zone's primary family seed. Balanced range structure is the clearest home for mean reclaim behavior.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "mapping_rationale": "MEAN_RECLAIM inherits RANGE_MEAN_RECLAIM structural regime-fit rules as the zone's primary family seed. Dirty range may still permit reclaim behavior, but reliability degrades.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "MEAN_RECLAIM inherits RANGE_MEAN_RECLAIM structural regime-fit rules as the zone's primary family seed. Compression can host reclaim structure, but fit remains conditional.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "MEAN_RECLAIM inherits RANGE_MEAN_RECLAIM structural regime-fit rules as the zone's primary family seed. Expansion typically suppresses mean reclaim assumptions.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "MEAN_RECLAIM inherits RANGE_MEAN_RECLAIM structural regime-fit rules as the zone's primary family seed. Transition may temporarily support reclaim attempts, but structural acceptance is conditional.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "MEAN_RECLAIM inherits RANGE_MEAN_RECLAIM structural regime-fit rules as the zone's primary family seed. No-trade context suppresses mean reclaim licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "MEAN_RECLAIM inherits RANGE_MEAN_RECLAIM structural regime-fit rules as the zone's primary family seed. Unknown regime suppresses mean reclaim licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits RANGE_MEAN_RECLAIM structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Range mean reclaim is structurally fragile inside strong trend regimes.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits RANGE_MEAN_RECLAIM structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Range mean reclaim is structurally fragile inside strong trend regimes.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits RANGE_MEAN_RECLAIM structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Balanced range structure is the clearest home for mean reclaim behavior.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits RANGE_MEAN_RECLAIM structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Dirty range may still permit reclaim behavior, but reliability degrades.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits RANGE_MEAN_RECLAIM structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Compression can host reclaim structure, but fit remains conditional.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits RANGE_MEAN_RECLAIM structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Expansion typically suppresses mean reclaim assumptions.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits RANGE_MEAN_RECLAIM structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Transition may temporarily support reclaim attempts, but structural acceptance is conditional.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits RANGE_MEAN_RECLAIM structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. No-trade context suppresses mean reclaim licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits RANGE_MEAN_RECLAIM structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Unknown regime suppresses mean reclaim licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits REVERSAL_EXHAUSTION structural regime-fit rules as the zone's primary family seed. Reversal attempts against active uptrend remain conditional until exhaustion signs are clearer.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits REVERSAL_EXHAUSTION structural regime-fit rules as the zone's primary family seed. Reversal attempts against active downtrend remain conditional until exhaustion signs are clearer.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits REVERSAL_EXHAUSTION structural regime-fit rules as the zone's primary family seed. Balanced range can host reversal/exhaustion behavior, but fit is not primary.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits REVERSAL_EXHAUSTION structural regime-fit rules as the zone's primary family seed. Dirty range often creates exhaustion-style reversal attempts with mixed quality.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits REVERSAL_EXHAUSTION structural regime-fit rules as the zone's primary family seed. Compression may hint at exhaustion, but structure is still weak.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits REVERSAL_EXHAUSTION structural regime-fit rules as the zone's primary family seed. Active expansion usually suppresses fading/exhaustion behavior unless later transition appears.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_ALLOWED_PRIMARY",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits REVERSAL_EXHAUSTION structural regime-fit rules as the zone's primary family seed. Transition structure is the clearest home for reversal exhaustion behavior.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits REVERSAL_EXHAUSTION structural regime-fit rules as the zone's primary family seed. No-trade context suppresses reversal exhaustion licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "LIQUIDITY_REVERSAL inherits REVERSAL_EXHAUSTION structural regime-fit rules as the zone's primary family seed. Unknown regime suppresses reversal exhaustion licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "MEAN_RECLAIM inherits REVERSAL_EXHAUSTION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Reversal attempts against active uptrend remain conditional until exhaustion signs are clearer.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "MEAN_RECLAIM inherits REVERSAL_EXHAUSTION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Reversal attempts against active downtrend remain conditional until exhaustion signs are clearer.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "MEAN_RECLAIM inherits REVERSAL_EXHAUSTION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Balanced range can host reversal/exhaustion behavior, but fit is not primary.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "MEAN_RECLAIM inherits REVERSAL_EXHAUSTION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Dirty range often creates exhaustion-style reversal attempts with mixed quality.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "MEAN_RECLAIM inherits REVERSAL_EXHAUSTION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Compression may hint at exhaustion, but structure is still weak.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "MEAN_RECLAIM inherits REVERSAL_EXHAUSTION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Active expansion usually suppresses fading/exhaustion behavior unless later transition appears.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "mapping_rationale": "MEAN_RECLAIM inherits REVERSAL_EXHAUSTION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Transition structure is the clearest home for reversal exhaustion behavior.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "MEAN_RECLAIM inherits REVERSAL_EXHAUSTION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. No-trade context suppresses reversal exhaustion licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "MEAN_RECLAIM inherits REVERSAL_EXHAUSTION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Unknown regime suppresses reversal exhaustion licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits COMPRESSION structural regime-fit rules as the zone's primary family seed. Compression inside trend exists, but compression itself is not the dominant regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits COMPRESSION structural regime-fit rules as the zone's primary family seed. Compression inside trend exists, but compression itself is not the dominant regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits COMPRESSION structural regime-fit rules as the zone's primary family seed. Balanced range may host compression sequences that deserve conditional attention.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits COMPRESSION structural regime-fit rules as the zone's primary family seed. Dirty range degrades compression quality.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_ALLOWED_PRIMARY",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits COMPRESSION structural regime-fit rules as the zone's primary family seed. Compression regime is the clearest structural home for compression edges.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits COMPRESSION structural regime-fit rules as the zone's primary family seed. Expansion can emerge from compression, but once expansion dominates the fit becomes conditional.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits COMPRESSION structural regime-fit rules as the zone's primary family seed. Transition often hosts compression before directional resolution.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits COMPRESSION structural regime-fit rules as the zone's primary family seed. No-trade context suppresses compression edge licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "zone_membership_role": "ZONE_PRIMARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits COMPRESSION structural regime-fit rules as the zone's primary family seed. Unknown regime suppresses compression edge licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "VOL_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Trend regime can support breakout behavior when structure and expansion align.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "VOL_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Trend regime can support breakout behavior when structure and expansion align.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "VOL_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Balanced range alone is not enough; breakout fit is weak until expansion confirms.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "VOL_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Dirty range suppresses breakout quality.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "VOL_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Compression often precedes breakout, so fit is conditional rather than primary.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "mapping_rationale": "VOL_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Expansion is the clearest structural home for breakout behavior.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "VOL_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Transition can support breakout attempts, but continuation quality is conditional.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "VOL_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. No-trade context suppresses breakout licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "VOL_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Unknown regime suppresses breakout licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Trend regime can support breakout behavior when structure and expansion align.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Trend regime can support breakout behavior when structure and expansion align.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Balanced range alone is not enough; breakout fit is weak until expansion confirms.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Dirty range suppresses breakout quality.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Compression often precedes breakout, so fit is conditional rather than primary.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Expansion is the clearest structural home for breakout behavior.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Transition can support breakout attempts, but continuation quality is conditional.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. No-trade context suppresses breakout licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "COMPRESSION_BREAKOUT inherits EXPANSION_BREAKOUT structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Unknown regime suppresses breakout licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "EXPANSION_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Trend regime can support expansion continuation when initiative remains intact.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "EXPANSION_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Trend regime can support expansion continuation when initiative remains intact.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "EXPANSION_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Balanced range suppresses expansion continuation assumptions.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "EXPANSION_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Dirty range suppresses expansion continuation assumptions.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "EXPANSION_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Compression may precede expansion continuation but is not strong fit itself.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "mapping_rationale": "EXPANSION_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Expansion regime is the clearest structural home for expansion continuation.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "EXPANSION_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Transition may still allow expansion continuation, but structural commitment is conditional.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "EXPANSION_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. No-trade context suppresses expansion continuation licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "EXPANSION_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Unknown regime suppresses expansion continuation licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "TREND_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Trend regime can support expansion continuation when initiative remains intact.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "TREND_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Trend regime can support expansion continuation when initiative remains intact.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "TREND_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Balanced range suppresses expansion continuation assumptions.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "TREND_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Dirty range suppresses expansion continuation assumptions.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "TREND_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Compression may precede expansion continuation but is not strong fit itself.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "mapping_rationale": "TREND_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Expansion regime is the clearest structural home for expansion continuation.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "TREND_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Transition may still allow expansion continuation, but structural commitment is conditional.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "TREND_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. No-trade context suppresses expansion continuation licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "TREND_CONTINUATION inherits EXPANSION_CONTINUATION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Unknown regime suppresses expansion continuation licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_UP",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "MICRO_RANGE_BREAK inherits MICRO_RANGE_EXPANSION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Micro-range expansion is not a strong trend-regime driver by itself.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TREND_DOWN",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "MICRO_RANGE_BREAK inherits MICRO_RANGE_EXPANSION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Micro-range expansion is not a strong trend-regime driver by itself.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_BALANCED",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "MICRO_RANGE_BREAK inherits MICRO_RANGE_EXPANSION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Balanced range can host micro-range expansion attempts, but fit is conditional.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "RANGE_DIRTY",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "MICRO_RANGE_BREAK inherits MICRO_RANGE_EXPANSION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Dirty range weakens micro-range expansion quality.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "COMPRESSION",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "mapping_rationale": "MICRO_RANGE_BREAK inherits MICRO_RANGE_EXPANSION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Compression regime can support micro-range expansion behavior as a lower-level release structure.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "EXPANSION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "MICRO_RANGE_BREAK inherits MICRO_RANGE_EXPANSION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Expansion can absorb micro-range releases, but fit stays conditional.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "TRANSITION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "mapping_rationale": "MICRO_RANGE_BREAK inherits MICRO_RANGE_EXPANSION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Transition may contain micro-range releases, but structural fit remains weak.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "NO_TRADE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "MICRO_RANGE_BREAK inherits MICRO_RANGE_EXPANSION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. No-trade context suppresses micro-range expansion licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "zone_membership_role": "ZONE_SECONDARY_EDGE_FAMILY",
+      "regime_name": "UNKNOWN",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "mapping_rationale": "MICRO_RANGE_BREAK inherits MICRO_RANGE_EXPANSION structural regime-fit rules with one-step posture downgrade because it is a secondary zone member. Unknown regime suppresses micro-range expansion licensing.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    }
+  ],
+  "mapping_boundary_note": "Regime mapping is a factory-level structural compatibility layer only. It does not grant runtime licensing, trigger authority, or execution permission."
+}

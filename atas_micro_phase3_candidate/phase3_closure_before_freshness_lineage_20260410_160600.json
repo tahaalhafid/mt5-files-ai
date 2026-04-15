@@ -1,0 +1,44 @@
+{
+  "summary_version": "ATAS_PHASE3_FRESHNESS_LINEAGE_SUMMARY_V1",
+  "generated_at_utc": "2026-04-10T15:41:09.733575Z",
+  "freshness_summary": {
+    "source_freshness_states": {
+      "runtime_context": "EXPIRED",
+      "runtime_context_status": "EXPIRED",
+      "advisory_status": "EXPIRED",
+      "observation": "EXPIRED",
+      "acquisition_input": "EXPIRED",
+      "producer_input": "EXPIRED",
+      "exporter_status": "EXPIRED",
+      "adapter_status": "EXPIRED"
+    },
+    "family_freshness_states": {
+      "OrderFlowState": "EXPIRED",
+      "LiquidityState": "EXPIRED",
+      "LevelInteractionState": "EXPIRED",
+      "MicrostructureEnvironmentEvidence": "EXPIRED",
+      "QualityValidityState": "EXPIRED"
+    },
+    "freshness_state_counts": {
+      "EXPIRED": 13
+    }
+  },
+  "lineage_continuity_summary": {
+    "lineage_state": "PARTIAL_INCOMPLETE",
+    "lineage_reason": "LINEAGE_MISSING_STAGE_DATA",
+    "first_break_stage": "observation_to_acquisition",
+    "packet_chain": {
+      "observation_packet_id": "atas_ind_1775828930",
+      "acquisition_packet_id": null,
+      "producer_packet_id": "atas_ind_1775810216",
+      "runtime_packet_id": "atas_ind_1775810181",
+      "status_packet_id": "atas_ind_1775810181"
+    },
+    "transitions": {
+      "observation_to_acquisition": "MISSING",
+      "acquisition_to_producer": "MISSING",
+      "producer_to_runtime": "DIVERGED",
+      "runtime_to_status": "MATCH"
+    }
+  }
+}

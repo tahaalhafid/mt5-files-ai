@@ -1,0 +1,415 @@
+{
+  "summary_version": "ATAS_PHASE3_SOURCE_UTILIZATION_SUMMARY_V1",
+  "generated_at_utc": "2026-04-10T23:04:56.200701Z",
+  "source_files": {
+    "runtime_context": {
+      "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\atas_runtime_context.json",
+      "exists": true,
+      "mtime_utc": "2026-04-10T08:36:35.784432Z",
+      "age_seconds": 52100,
+      "size_bytes": 1544
+    },
+    "runtime_context_status": {
+      "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\atas_runtime_context_status.json",
+      "exists": true,
+      "mtime_utc": "2026-04-10T13:41:42.056442Z",
+      "age_seconds": 33794,
+      "size_bytes": 1889
+    },
+    "advisory_status": {
+      "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\atas_governed_advisory_status.json",
+      "exists": true,
+      "mtime_utc": "2026-04-10T13:41:39.861622Z",
+      "age_seconds": 33796,
+      "size_bytes": 3312
+    },
+    "observation": {
+      "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\future_exporter\\runtime\\acquisition_source\\atas_observation_export.json",
+      "exists": true,
+      "mtime_utc": "2026-04-10T13:48:50.864533Z",
+      "age_seconds": 33365,
+      "size_bytes": 3122
+    },
+    "acquisition_input": {
+      "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\future_exporter\\runtime\\acquisition_input\\acquisition_input_payload.json",
+      "exists": true,
+      "mtime_utc": "2026-04-10T08:36:58.700056Z",
+      "age_seconds": 52077,
+      "size_bytes": 3000
+    },
+    "producer_input": {
+      "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\runtime\\producer_input\\atas_export_payload.json",
+      "exists": true,
+      "mtime_utc": "2026-04-10T08:36:58.814875Z",
+      "age_seconds": 52077,
+      "size_bytes": 3041
+    },
+    "exporter_status": {
+      "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\future_exporter\\runtime\\exporter_status.json",
+      "exists": true,
+      "mtime_utc": "2026-04-10T16:20:27.407162Z",
+      "age_seconds": 24268,
+      "size_bytes": 1530
+    },
+    "adapter_status": {
+      "path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\runtime\\adapter_status.json",
+      "exists": true,
+      "mtime_utc": "2026-04-10T08:37:11.101712Z",
+      "age_seconds": 52065,
+      "size_bytes": 1109
+    }
+  },
+  "source_assessments": {
+    "runtime_context": {
+      "source_name": "runtime_context",
+      "state": "EXPIRED",
+      "reason": "SOURCE_EXPIRED",
+      "coverage_ratio": 1.0,
+      "required_missing": [],
+      "freshness": {
+        "freshness_state": "EXPIRED",
+        "freshness_reason": "FRESHNESS_EXPIRED",
+        "event_time_utc": "2026-04-10T08:36:21.070074Z",
+        "fresh_until_utc": "2026-04-10T08:39:21.320074Z",
+        "event_age_seconds": 52115,
+        "fresh_margin_seconds": -51934
+      },
+      "usability_state": "DEGRADED",
+      "packet_id": "atas_ind_1775810181",
+      "source_packet_id": null,
+      "trace_id": null
+    },
+    "runtime_context_status": {
+      "source_name": "runtime_context_status",
+      "state": "EXPIRED",
+      "reason": "SOURCE_EXPIRED",
+      "coverage_ratio": 1.0,
+      "required_missing": [],
+      "freshness": {
+        "freshness_state": "EXPIRED",
+        "freshness_reason": "FRESHNESS_EXPIRED_FILE_AGE",
+        "event_time_utc": null,
+        "fresh_until_utc": null,
+        "event_age_seconds": null,
+        "fresh_margin_seconds": null
+      },
+      "usability_state": "DEGRADED",
+      "packet_id": "atas_ind_1775810181",
+      "source_packet_id": null,
+      "trace_id": "ATAS_EVAL_1775828502_atas_ind_1775810181"
+    },
+    "advisory_status": {
+      "source_name": "advisory_status",
+      "state": "EXPIRED",
+      "reason": "SOURCE_EXPIRED",
+      "coverage_ratio": 1.0,
+      "required_missing": [],
+      "freshness": {
+        "freshness_state": "EXPIRED",
+        "freshness_reason": "FRESHNESS_EXPIRED_FILE_AGE",
+        "event_time_utc": null,
+        "fresh_until_utc": null,
+        "event_age_seconds": null,
+        "fresh_margin_seconds": null
+      },
+      "usability_state": "DEGRADED",
+      "packet_id": null,
+      "source_packet_id": null,
+      "trace_id": null
+    },
+    "observation": {
+      "source_name": "observation",
+      "state": "EXPIRED",
+      "reason": "SOURCE_EXPIRED",
+      "coverage_ratio": 1.0,
+      "required_missing": [],
+      "freshness": {
+        "freshness_state": "EXPIRED",
+        "freshness_reason": "FRESHNESS_EXPIRED",
+        "event_time_utc": "2026-04-10T13:48:50.614092Z",
+        "fresh_until_utc": "2026-04-10T13:51:50.864092Z",
+        "event_age_seconds": 33365,
+        "fresh_margin_seconds": -33185
+      },
+      "usability_state": "DEGRADED",
+      "packet_id": "atas_ind_1775828930",
+      "source_packet_id": null,
+      "trace_id": "ATAS_IND_EXP_1775828930_242bc8f67e24454daeed4519"
+    },
+    "acquisition_input": {
+      "source_name": "acquisition_input",
+      "state": "EXPIRED",
+      "reason": "SOURCE_EXPIRED",
+      "coverage_ratio": 0.7143,
+      "required_missing": [
+        "packet_id",
+        "source_packet_id"
+      ],
+      "freshness": {
+        "freshness_state": "EXPIRED",
+        "freshness_reason": "FRESHNESS_EXPIRED",
+        "event_time_utc": "2026-04-10T08:36:56.291461Z",
+        "fresh_until_utc": "2026-04-10T08:39:56.541461Z",
+        "event_age_seconds": 52079,
+        "fresh_margin_seconds": -51899
+      },
+      "usability_state": "DEGRADED",
+      "packet_id": "atas_ind_1775810216",
+      "source_packet_id": null,
+      "trace_id": null
+    },
+    "producer_input": {
+      "source_name": "producer_input",
+      "state": "EXPIRED",
+      "reason": "SOURCE_EXPIRED",
+      "coverage_ratio": 0.7143,
+      "required_missing": [
+        "source_packet_id",
+        "acquisition_event_id"
+      ],
+      "freshness": {
+        "freshness_state": "EXPIRED",
+        "freshness_reason": "FRESHNESS_EXPIRED",
+        "event_time_utc": "2026-04-10T08:36:56.291461Z",
+        "fresh_until_utc": "2026-04-10T08:39:56.541461Z",
+        "event_age_seconds": 52079,
+        "fresh_margin_seconds": -51899
+      },
+      "usability_state": "DEGRADED",
+      "packet_id": "atas_ind_1775810216",
+      "source_packet_id": null,
+      "trace_id": null
+    },
+    "exporter_status": {
+      "source_name": "exporter_status",
+      "state": "EXPIRED",
+      "reason": "SOURCE_EXPIRED",
+      "coverage_ratio": 1.0,
+      "required_missing": [],
+      "freshness": {
+        "freshness_state": "EXPIRED",
+        "freshness_reason": "FRESHNESS_EXPIRED_EVENT_AGE",
+        "event_time_utc": "2026-04-10T16:20:26.532372Z",
+        "fresh_until_utc": null,
+        "event_age_seconds": 24269,
+        "fresh_margin_seconds": null
+      },
+      "usability_state": "DEGRADED",
+      "packet_id": "closure_test_1775848817",
+      "source_packet_id": null,
+      "trace_id": "ATAS_EXPORTER_1775838026_9642b5e98b9a47549f0323a"
+    },
+    "adapter_status": {
+      "source_name": "adapter_status",
+      "state": "EXPIRED",
+      "reason": "SOURCE_EXPIRED",
+      "coverage_ratio": 1.0,
+      "required_missing": [],
+      "freshness": {
+        "freshness_state": "EXPIRED",
+        "freshness_reason": "FRESHNESS_EXPIRED_EVENT_AGE",
+        "event_time_utc": "2026-04-10T08:37:10.387231Z",
+        "fresh_until_utc": null,
+        "event_age_seconds": 52065,
+        "fresh_margin_seconds": null
+      },
+      "usability_state": "DEGRADED",
+      "packet_id": "atas_ind_1775810216",
+      "source_packet_id": null,
+      "trace_id": "ATAS_ADAPTER_1775810230_ERROR"
+    }
+  },
+  "source_completeness_summary": {
+    "average_source_coverage_ratio": 0.9286,
+    "source_state_counts": {
+      "EXPIRED": 8
+    },
+    "sources": {
+      "runtime_context": {
+        "source_name": "runtime_context",
+        "state": "EXPIRED",
+        "reason": "SOURCE_EXPIRED",
+        "coverage_ratio": 1.0,
+        "required_missing": [],
+        "freshness": {
+          "freshness_state": "EXPIRED",
+          "freshness_reason": "FRESHNESS_EXPIRED",
+          "event_time_utc": "2026-04-10T08:36:21.070074Z",
+          "fresh_until_utc": "2026-04-10T08:39:21.320074Z",
+          "event_age_seconds": 52115,
+          "fresh_margin_seconds": -51934
+        },
+        "usability_state": "DEGRADED",
+        "packet_id": "atas_ind_1775810181",
+        "source_packet_id": null,
+        "trace_id": null
+      },
+      "runtime_context_status": {
+        "source_name": "runtime_context_status",
+        "state": "EXPIRED",
+        "reason": "SOURCE_EXPIRED",
+        "coverage_ratio": 1.0,
+        "required_missing": [],
+        "freshness": {
+          "freshness_state": "EXPIRED",
+          "freshness_reason": "FRESHNESS_EXPIRED_FILE_AGE",
+          "event_time_utc": null,
+          "fresh_until_utc": null,
+          "event_age_seconds": null,
+          "fresh_margin_seconds": null
+        },
+        "usability_state": "DEGRADED",
+        "packet_id": "atas_ind_1775810181",
+        "source_packet_id": null,
+        "trace_id": "ATAS_EVAL_1775828502_atas_ind_1775810181"
+      },
+      "advisory_status": {
+        "source_name": "advisory_status",
+        "state": "EXPIRED",
+        "reason": "SOURCE_EXPIRED",
+        "coverage_ratio": 1.0,
+        "required_missing": [],
+        "freshness": {
+          "freshness_state": "EXPIRED",
+          "freshness_reason": "FRESHNESS_EXPIRED_FILE_AGE",
+          "event_time_utc": null,
+          "fresh_until_utc": null,
+          "event_age_seconds": null,
+          "fresh_margin_seconds": null
+        },
+        "usability_state": "DEGRADED",
+        "packet_id": null,
+        "source_packet_id": null,
+        "trace_id": null
+      },
+      "observation": {
+        "source_name": "observation",
+        "state": "EXPIRED",
+        "reason": "SOURCE_EXPIRED",
+        "coverage_ratio": 1.0,
+        "required_missing": [],
+        "freshness": {
+          "freshness_state": "EXPIRED",
+          "freshness_reason": "FRESHNESS_EXPIRED",
+          "event_time_utc": "2026-04-10T13:48:50.614092Z",
+          "fresh_until_utc": "2026-04-10T13:51:50.864092Z",
+          "event_age_seconds": 33365,
+          "fresh_margin_seconds": -33185
+        },
+        "usability_state": "DEGRADED",
+        "packet_id": "atas_ind_1775828930",
+        "source_packet_id": null,
+        "trace_id": "ATAS_IND_EXP_1775828930_242bc8f67e24454daeed4519"
+      },
+      "acquisition_input": {
+        "source_name": "acquisition_input",
+        "state": "EXPIRED",
+        "reason": "SOURCE_EXPIRED",
+        "coverage_ratio": 0.7143,
+        "required_missing": [
+          "packet_id",
+          "source_packet_id"
+        ],
+        "freshness": {
+          "freshness_state": "EXPIRED",
+          "freshness_reason": "FRESHNESS_EXPIRED",
+          "event_time_utc": "2026-04-10T08:36:56.291461Z",
+          "fresh_until_utc": "2026-04-10T08:39:56.541461Z",
+          "event_age_seconds": 52079,
+          "fresh_margin_seconds": -51899
+        },
+        "usability_state": "DEGRADED",
+        "packet_id": "atas_ind_1775810216",
+        "source_packet_id": null,
+        "trace_id": null
+      },
+      "producer_input": {
+        "source_name": "producer_input",
+        "state": "EXPIRED",
+        "reason": "SOURCE_EXPIRED",
+        "coverage_ratio": 0.7143,
+        "required_missing": [
+          "source_packet_id",
+          "acquisition_event_id"
+        ],
+        "freshness": {
+          "freshness_state": "EXPIRED",
+          "freshness_reason": "FRESHNESS_EXPIRED",
+          "event_time_utc": "2026-04-10T08:36:56.291461Z",
+          "fresh_until_utc": "2026-04-10T08:39:56.541461Z",
+          "event_age_seconds": 52079,
+          "fresh_margin_seconds": -51899
+        },
+        "usability_state": "DEGRADED",
+        "packet_id": "atas_ind_1775810216",
+        "source_packet_id": null,
+        "trace_id": null
+      },
+      "exporter_status": {
+        "source_name": "exporter_status",
+        "state": "EXPIRED",
+        "reason": "SOURCE_EXPIRED",
+        "coverage_ratio": 1.0,
+        "required_missing": [],
+        "freshness": {
+          "freshness_state": "EXPIRED",
+          "freshness_reason": "FRESHNESS_EXPIRED_EVENT_AGE",
+          "event_time_utc": "2026-04-10T16:20:26.532372Z",
+          "fresh_until_utc": null,
+          "event_age_seconds": 24269,
+          "fresh_margin_seconds": null
+        },
+        "usability_state": "DEGRADED",
+        "packet_id": "closure_test_1775848817",
+        "source_packet_id": null,
+        "trace_id": "ATAS_EXPORTER_1775838026_9642b5e98b9a47549f0323a"
+      },
+      "adapter_status": {
+        "source_name": "adapter_status",
+        "state": "EXPIRED",
+        "reason": "SOURCE_EXPIRED",
+        "coverage_ratio": 1.0,
+        "required_missing": [],
+        "freshness": {
+          "freshness_state": "EXPIRED",
+          "freshness_reason": "FRESHNESS_EXPIRED_EVENT_AGE",
+          "event_time_utc": "2026-04-10T08:37:10.387231Z",
+          "fresh_until_utc": null,
+          "event_age_seconds": 52065,
+          "fresh_margin_seconds": null
+        },
+        "usability_state": "DEGRADED",
+        "packet_id": "atas_ind_1775810216",
+        "source_packet_id": null,
+        "trace_id": "ATAS_ADAPTER_1775810230_ERROR"
+      }
+    }
+  },
+  "families_to_sources": {
+    "OrderFlowState": [
+      "runtime_context_snapshot",
+      "observation_event_stream",
+      "advisory_status_cached"
+    ],
+    "LiquidityState": [
+      "runtime_context_snapshot",
+      "observation_event_stream",
+      "advisory_status_cached"
+    ],
+    "LevelInteractionState": [
+      "advisory_status_cached",
+      "runtime_context_snapshot",
+      "observation_event_stream"
+    ],
+    "MicrostructureEnvironmentEvidence": [
+      "runtime_context_snapshot",
+      "runtime_context_status_cached",
+      "advisory_status_cached"
+    ],
+    "QualityValidityState": [
+      "runtime_context_status_cached",
+      "advisory_status_cached",
+      "runtime_context_snapshot"
+    ]
+  }
+}

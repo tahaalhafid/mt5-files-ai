@@ -1,0 +1,93 @@
+{
+  "summary_version": "ATAS_PHASE3_PROVISIONAL_FIELDS_SUMMARY_V1",
+  "generated_at_utc": "2026-04-10T23:04:56.200809Z",
+  "families": {
+    "OrderFlowState": {
+      "field_status": {
+        "direct_fields": 7,
+        "provisional_fields": 0,
+        "derived_later_fields": 0,
+        "direct_field_names": [
+          "aggression_state",
+          "passivity_state",
+          "absorption_state",
+          "exhaustion_state",
+          "imbalance_state",
+          "initiative_response_state",
+          "reaction_quality_state"
+        ],
+        "unsupported_field_names": []
+      },
+      "reason_codes": []
+    },
+    "LiquidityState": {
+      "field_status": {
+        "direct_fields": 5,
+        "provisional_fields": 0,
+        "derived_later_fields": 0,
+        "direct_field_names": [
+          "liquidity_pressure_state",
+          "pull_stack_behavior",
+          "density_void_state",
+          "book_asymmetry_state",
+          "local_microstructure_stability"
+        ],
+        "unsupported_field_names": []
+      },
+      "reason_codes": []
+    },
+    "LevelInteractionState": {
+      "field_status": {
+        "direct_fields": 6,
+        "provisional_fields": 0,
+        "derived_later_fields": 0,
+        "direct_field_names": [
+          "candidate_area_interaction_state",
+          "defended_failed_area_behavior",
+          "rejection_acceptance_character",
+          "absorption_near_area",
+          "pressure_around_band",
+          "local_interaction_state"
+        ],
+        "unsupported_field_names": []
+      },
+      "reason_codes": []
+    },
+    "MicrostructureEnvironmentEvidence": {
+      "field_status": {
+        "direct_fields": 5,
+        "provisional_fields": 0,
+        "derived_later_fields": 0,
+        "direct_field_names": [
+          "compression_expansion_evidence",
+          "order_disorder_evidence",
+          "contradiction_evidence",
+          "microstructure_cleanliness_evidence",
+          "local_instability_markers"
+        ],
+        "unsupported_field_names": []
+      },
+      "reason_codes": []
+    },
+    "QualityValidityState": {
+      "field_status": {
+        "direct_fields": 6,
+        "provisional_fields": 1,
+        "derived_later_fields": 0,
+        "direct_field_names": [
+          "degradation_state",
+          "suppression_flags",
+          "suppression_reason_codes",
+          "export_eligibility_candidate",
+          "confidence_ceiling_candidate",
+          "invalid_or_missing_family_indicators"
+        ],
+        "unsupported_field_names": [],
+        "provisional_field_names": [
+          "export_eligibility_candidate"
+        ]
+      },
+      "reason_codes": []
+    }
+  }
+}

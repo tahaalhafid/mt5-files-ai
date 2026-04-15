@@ -1,0 +1,31 @@
+{
+  "artifact_role": "STRATEGY_TRANSFER_PACKAGE3_STATUS",
+  "artifact_authority_class": "PACKAGE_LEVEL_TRANSFER_STATUS",
+  "package_id": "PACKAGE3",
+  "package3_state": "FACTORY_INGESTION_BATCH_001_AND_FIRST_PASS_RECLASSIFICATION_COMPLETE",
+  "factory_first_admission_policy_locked": true,
+  "strategy_transfer_runtime_freeze_active": true,
+  "runtime_freeze_preserved_from_package1": true,
+  "master_inventory_defined": true,
+  "legacy_intake_preparation_defined": true,
+  "ingestion_batches_defined": true,
+  "actual_factory_ingestion_performed": true,
+  "actual_ingested_legacy_element_count": 27,
+  "existing_factory_records_linked_count": 26,
+  "new_factory_records_created_count": 1,
+  "remaining_prepared_only_count": 45,
+  "first_pass_reclassification_counts": {
+    "RESEARCH_ONLY": 4,
+    "DEEPER_CANDIDATE": 4,
+    "CONDITIONAL_CANDIDATE": 17,
+    "PRIMITIVE": 2
+  },
+  "actual_reclassification_performed": true,
+  "primitive_extraction_performed": false,
+  "shell_collapse_performed": false,
+  "actual_archive_finalization_performed": false,
+  "runtime_reactivation_performed": false,
+  "controlled_readmission_performed": false,
+  "lineage_preservation_mode": "NON_DESTRUCTIVE_LEGACY_TRANSFER_WITH_EXISTING_FACTORY_RECORD_LINKAGE",
+  "status_note": "Package 3 performed bounded actual factory ingestion for the runtime-critical first wave only. Non-ingested legacy elements remain prepared-only."
+}

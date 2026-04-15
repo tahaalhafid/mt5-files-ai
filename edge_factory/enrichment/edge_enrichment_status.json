@@ -1,0 +1,77 @@
+{
+  "artifact_role": "AUTHORITATIVE_EDGE_FACTORY_ENRICHMENT_STATUS",
+  "artifact_authority_class": "FACTORY_GOVERNANCE_LAYER_ONLY",
+  "edge_enrichment_status_version": "E10_EDGE_ENRICHMENT_STATUS_V1",
+  "phase_id": "E10",
+  "counts_by_enrichment_status": {
+    "ENRICHMENT_REENTRY_ELIGIBLE": 4,
+    "ENRICHMENT_READY_FOR_RESCOPING": 5,
+    "ENRICHMENT_RESEARCH_ONLY": 1,
+    "ENRICHMENT_REVIEW_REQUIRED": 3,
+    "ENRICHMENT_SIGNAL_REGISTERED": 1,
+    "ENRICHMENT_READY_FOR_REINTAKE": 1,
+    "ENRICHMENT_BLOCKED_BY_BOUNDARY": 1
+  },
+  "counts_by_target_reentry_path": {
+    "SCORECARD_SIGNAL_TO_GOVERNANCE_REVIEW": 4,
+    "GOVERNANCE_OUTCOME_TO_RESCOPING_REENTRY": 5,
+    "SUPPRESSION_SIGNAL_TO_RESEARCH_OR_ARCHIVE_REENTRY": 3,
+    "INTERNAL_RUNTIME_FINDING_TO_ENRICHMENT_REENTRY": 1,
+    "MARKET_NATIVE_FINDING_TO_DECOMPOSITION_REENTRY": 1,
+    "RAW_SOURCE_TO_INTAKE_REENTRY": 1,
+    "RUNTIME_EVIDENCE_TO_DIRECT_RUNTIME_MUTATION": 1
+  },
+  "inputs_likely_to_create_loop_noise": [
+    "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+    "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+    "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+    "MAT_RUNTIME_FAMILY_VOL_BREAKOUT"
+  ],
+  "repeated_low_value_reentry_signals": [
+    "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+    "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION"
+  ],
+  "enrichment_signals_blocked_by_governance_boundary": [
+    "ENRICH_TEMPLATE_BOUNDARY_BLOCK_001"
+  ],
+  "likely_archive_or_research_only_enrichment_paths": [
+    "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION"
+  ],
+  "enrichment_signals_likely_to_require_later_review_board_attention": [
+    "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+    "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+    "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+    "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+    "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+    "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+    "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+    "MAT_RUNTIME_FAMILY_VOL_BREAKOUT"
+  ],
+  "edge_factory_enrichment_ready": true,
+  "edge_factory_state": "EDGE_ENRICHMENT_READY",
+  "enrichment_boundary_note": "Continuous enrichment in E10 remains governed re-entry only, not autonomous self-modification.",
+  "hybrid_intake_compatible": true,
+  "codification_reference_supported": true,
+  "codification_runtime_authority": false,
+  "codification_review_required_by_default": true,
+  "rich_intake_lineage_supported": true,
+  "rich_intake_source_awareness_supported": true,
+  "rich_material_detail_awareness_supported": true,
+  "semantic_priority_over_code_enforced": true,
+  "ambiguity_preservation_supported": true,
+  "contradiction_visibility_supported": true,
+  "downstream_richness_utilization_ready": true,
+  "source_intake_gateway_richness_utilization_model_version": "V1",
+  "factory_hybrid_intake_operational_consistency_rules_version": "V1",
+  "factory_truth_vocabulary_contract_version": "PHASE1_TRUTH_VOCAB_DISCIPLINE_V1",
+  "legacy_ready_field_interpretation": "ARCHITECTURE_DEFINED_AND_STRUCTURALLY_SUPPORTED_ONLY",
+  "enrichment_architecture_defined": true,
+  "enrichment_structural_support_enabled": true,
+  "enrichment_records_emitted": true,
+  "enrichment_records_linked": true,
+  "enrichment_records_reviewed": false,
+  "enrichment_records_validated": false,
+  "enrichment_experiment_ready": false,
+  "enrichment_canon_eligible": false,
+  "enrichment_truth_note": "enrichment architecture and branch records may be defined/supported/emitted here, but this does not imply reviewed, validated, experiment-ready, or canon-eligible outputs."
+}

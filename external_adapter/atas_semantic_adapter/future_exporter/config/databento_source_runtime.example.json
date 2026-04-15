@@ -1,0 +1,12 @@
+{
+  "schema_version": "DATABENTO_SOURCE_RUNTIME_CONFIG_V1",
+  "databento_enabled": false,
+  "primary_branch": true,
+  "auth_present": false,
+  "symbol_map_ready": false,
+  "source_runtime_mode": "FILE_OR_PLACEHOLDER",
+  "semantic_adapter_mandatory": true,
+  "direct_mt5_write_allowed": false,
+  "fusion_enabled": false,
+  "notes": "HY-1 example only. No production Databento connectivity is enabled by this file."
+}

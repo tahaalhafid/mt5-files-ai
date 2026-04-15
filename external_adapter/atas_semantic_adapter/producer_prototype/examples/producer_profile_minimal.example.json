@@ -1,0 +1,26 @@
+{
+  "profile_name": "minimal",
+  "default_symbol": "XAUUSD",
+  "default_execution_symbol": "XAUUSD",
+  "freshness_seconds": 180,
+  "session_context": "LONDON_NY_OVERLAP",
+  "data_quality_state": "MEDIUM",
+  "packet_confidence": 0.56,
+  "overlay_weight_hint": 0.18,
+  "market_state_class": "BALANCED",
+  "microstructure_template": {
+    "liquidity_sweep_state": "NONE",
+    "absorption_state": "NEUTRAL",
+    "delta_bias_state": "NEUTRAL",
+    "imbalance_state": "NEUTRAL",
+    "liquidity_stability_state": "STABLE",
+    "continuation_exhaustion_hint": "NONE"
+  },
+  "level_candidates_template": [
+    {
+      "level_side_candidate": "SUPPORT_CANDIDATE",
+      "level_class": "SESSION_NODE",
+      "candidate_role": "BEHAVIOR_EVIDENCE"
+    }
+  ]
+}

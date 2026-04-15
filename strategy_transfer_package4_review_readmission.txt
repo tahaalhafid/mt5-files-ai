@@ -1,0 +1,11 @@
+artifact_role=STRATEGY_TRANSFER_PACKAGE4_REVIEW_READMISSION
+package_id=PACKAGE4
+controlled_review_readmission_contract_path=MQL5/Experts/AI/docs/strategy_transfer_controlled_review_readmission_contract.txt
+review_scope=PACKAGE3_INGESTED_FIRST_WAVE_ONLY
+controlled_review_performed=true
+reviewed_readmission_defined=true
+controlled_review_outcome_counts={"REVIEW_ACCEPTED_AS_RESEARCH_ONLY": 3, "REVIEW_ACCEPTED_FOR_FACTORY_CANON_LAYER": 4, "REVIEW_ACCEPTED_AS_CONDITIONAL_ONLY": 17, "REVIEW_ACCEPTED_AS_PRIMITIVE_ONLY": 3}
+reviewed_readmission_status_counts={"RETAINED_FOR_FUTURE_RESEARCH_LAYER_ONLY": 3, "ELIGIBLE_FOR_FUTURE_DEEPER_CANDIDATE_CONSIDERATION": 4, "ELIGIBLE_FOR_FUTURE_CONDITIONAL_SHELL_CONSIDERATION": 17, "ELIGIBLE_FOR_FUTURE_PRIMITIVE_LAYER_ONLY": 3}
+runtime_reactivation_performed=false
+archive_finalization_performed=false
+remaining_prepared_only_elements_processed_here=false

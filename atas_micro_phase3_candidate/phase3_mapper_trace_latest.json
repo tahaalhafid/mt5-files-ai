@@ -1,0 +1,174 @@
+{
+  "trace_version": "ATAS_PHASE3_MAPPER_TRACE_V1",
+  "generated_at_utc": "2026-04-10T23:04:56.200680Z",
+  "candidate_bundle_id": "PHASE3_atas_ind_1775810181_1775862296",
+  "family_traces": {
+    "OrderFlowState": {
+      "mapper": "OrderFlowStateMapper",
+      "source_families_used": [
+        "runtime_context_snapshot",
+        "observation_event_stream",
+        "advisory_status_cached"
+      ],
+      "source_quality_label": "MEDIUM",
+      "family_usability_state": "EXPIRED",
+      "source_states": {
+        "runtime_context": "EXPIRED",
+        "observation": "EXPIRED",
+        "advisory_status": "EXPIRED"
+      },
+      "notes": [
+        "candidate only; no final regime/tradability meaning emitted",
+        "reaction quality inferred from level behavior candidates when present"
+      ]
+    },
+    "LiquidityState": {
+      "mapper": "LiquidityStateMapper",
+      "source_families_used": [
+        "runtime_context_snapshot",
+        "observation_event_stream",
+        "advisory_status_cached"
+      ],
+      "level_candidate_count_seen": 2,
+      "family_usability_state": "EXPIRED",
+      "source_states": {
+        "runtime_context": "EXPIRED",
+        "observation": "EXPIRED",
+        "advisory_status": "EXPIRED"
+      },
+      "notes": [
+        "pull/stack behavior uses bounded substitute logic where available",
+        "candidate only; non-authoritative"
+      ]
+    },
+    "LevelInteractionState": {
+      "mapper": "LevelInteractionStateMapper",
+      "source_families_used": [
+        "advisory_status_cached",
+        "runtime_context_snapshot",
+        "observation_event_stream"
+      ],
+      "confluence_csv": "CANONICAL_SUPPORT_NEAR,CANONICAL_RESISTANCE_NEAR,BREAKOUT_ROOM_TIGHT,REJECTION_RISK_ELEVATED,LEVEL_CONTEXT_SEMANTIC_ONLY",
+      "family_usability_state": "EXPIRED",
+      "source_states": {
+        "advisory_status": "EXPIRED",
+        "runtime_context": "EXPIRED",
+        "observation": "EXPIRED"
+      },
+      "notes": [
+        "candidate state excludes canonical ownership and final continuation validity"
+      ]
+    },
+    "MicrostructureEnvironmentEvidence": {
+      "mapper": "MicrostructureEnvironmentEvidenceMapper",
+      "source_families_used": [
+        "runtime_context_snapshot",
+        "runtime_context_status_cached",
+        "advisory_status_cached"
+      ],
+      "family_usability_state": "EXPIRED",
+      "source_states": {
+        "runtime_context": "EXPIRED",
+        "runtime_context_status": "EXPIRED",
+        "advisory_status": "EXPIRED"
+      },
+      "notes": [
+        "environment evidence remains non-binding and non-authoritative",
+        "no final regime/tradability outputs emitted"
+      ]
+    },
+    "QualityValidityState": {
+      "mapper": "QualityValidityStateMapper",
+      "source_families_used": [
+        "runtime_context_status_cached",
+        "advisory_status_cached",
+        "runtime_context_snapshot"
+      ],
+      "family_usability_state": "EXPIRED",
+      "source_states": {
+        "runtime_context": "EXPIRED",
+        "runtime_context_status": "EXPIRED",
+        "advisory_status": "EXPIRED"
+      },
+      "boundary_violation": false,
+      "notes": [
+        "candidate quality logic only; not final export governance engine",
+        "does not change MT5 authority semantics"
+      ]
+    }
+  },
+  "family_reason_codes": {
+    "OrderFlowState": [
+      "BOUNDARY_OK_NON_AUTHORITATIVE",
+      "FIELD_DIRECT",
+      "FRESHNESS_EXPIRED",
+      "ORDERFLOW_INITIATIVE_RESPONSE_INFERRED",
+      "ORDERFLOW_MICROSTRUCTURE_SOURCE_RUNTIME_CONTEXT",
+      "ORDERFLOW_REACTION_QUALITY_FROM_LEVEL_BEHAVIOR",
+      "PRESENT_BUT_LOW_FRESHNESS",
+      "PRESENT_BUT_LOW_QUALITY",
+      "QUALITY_LOW",
+      "SOURCE_ADVISORY_STATUS_EXPIRED",
+      "SOURCE_OBSERVATION_EXPIRED",
+      "SOURCE_RUNTIME_CONTEXT_EXPIRED"
+    ],
+    "LiquidityState": [
+      "BOUNDARY_OK_NON_AUTHORITATIVE",
+      "FRESHNESS_EXPIRED",
+      "LIQUIDITY_DENSITY_VOID_INFERRED",
+      "LIQUIDITY_DISTANCES_FROM_ADVISORY_CONTEXT",
+      "LIQUIDITY_FROM_STABILITY_AND_IMBALANCE",
+      "LIQUIDITY_PULL_STACK_SUBSTITUTE_APPLIED",
+      "PRESENT_BUT_LOW_FRESHNESS",
+      "PRESENT_BUT_LOW_QUALITY",
+      "QUALITY_LOW",
+      "SOURCE_ADVISORY_STATUS_EXPIRED",
+      "SOURCE_OBSERVATION_EXPIRED",
+      "SOURCE_RUNTIME_CONTEXT_EXPIRED"
+    ],
+    "LevelInteractionState": [
+      "BOUNDARY_OK_NON_AUTHORITATIVE",
+      "FRESHNESS_EXPIRED",
+      "LEVEL_INTERACTION_CANONICAL_OWNERSHIP_EXCLUDED",
+      "LEVEL_INTERACTION_FINAL_MEANING_EXCLUDED",
+      "LEVEL_INTERACTION_FROM_ADVISORY_CONTEXT",
+      "PRESENT_BUT_LOW_FRESHNESS",
+      "PRESENT_BUT_LOW_QUALITY",
+      "QUALITY_LOW",
+      "SOURCE_ADVISORY_STATUS_EXPIRED",
+      "SOURCE_OBSERVATION_EXPIRED",
+      "SOURCE_RUNTIME_CONTEXT_EXPIRED"
+    ],
+    "MicrostructureEnvironmentEvidence": [
+      "BOUNDARY_OK_NON_AUTHORITATIVE",
+      "ENV_CLEANLINESS_FROM_QUALITY_AND_FRESHNESS",
+      "ENV_CONTRADICTION_FROM_ADVISORY_FLAG",
+      "ENV_EVIDENCE_FROM_MARKET_STATE_CLASS",
+      "ENV_FINAL_REGIME_EXCLUDED",
+      "FRESHNESS_EXPIRED",
+      "PRESENT_BUT_LOW_FRESHNESS",
+      "PRESENT_BUT_LOW_QUALITY",
+      "QUALITY_LOW",
+      "SOURCE_ADVISORY_STATUS_EXPIRED",
+      "SOURCE_RUNTIME_CONTEXT_EXPIRED",
+      "SOURCE_RUNTIME_CONTEXT_STATUS_EXPIRED"
+    ],
+    "QualityValidityState": [
+      "BOUNDARY_OK_NON_AUTHORITATIVE",
+      "FRESHNESS_EXPIRED",
+      "GATED_BY_ATTACHMENT",
+      "GATED_BY_FRESHNESS",
+      "GATED_BY_TRANSLATION_STATE",
+      "PRESENT_BUT_LOW_FRESHNESS",
+      "PRESENT_BUT_LOW_QUALITY",
+      "QUALITY_LOW",
+      "QUALITY_VALIDITY_EXPORT_ELIGIBILITY_CANDIDATE_ONLY",
+      "QUALITY_VALIDITY_FROM_STATUS_SURFACES",
+      "QUALITY_VALIDITY_NOT_EXPORT_GOVERNANCE_ENGINE",
+      "QUALITY_VALIDITY_SUPPRESSION_FLAGS_MERGED",
+      "SOURCE_ADVISORY_STATUS_EXPIRED",
+      "SOURCE_RUNTIME_CONTEXT_EXPIRED",
+      "SOURCE_RUNTIME_CONTEXT_STATUS_EXPIRED"
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+﻿{
+    "artifact_role":  "ATAS_MICROSTRUCTURE_PHASE0_BASELINE_SNAPSHOT",
+    "schema_version":  "ATAS_MICROSTRUCTURE_BASELINE_SNAPSHOT_V1",
+    "snapshot_timestamp_utc":  "2026-04-10T14:10:58.6988928Z",
+    "snapshot_id":  "p0p1_20260410_171057",
+    "source_root":  "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075",
+    "operating_posture":  "RESEARCH_BUILD_TRACK_ONLY",
+    "governed_scope_included":  [
+                                    "MQL5/Experts/AI",
+                                    "MQL5/Files/AI"
+                                ],
+    "exclusions":  [
+                       {
+                           "path":  "MQL5/Files/AI/ai_performance_journal.jsonl",
+                           "reason":  "LIVE_LOCKED_APPEND_ONLY_JOURNAL_EXCLUDED_PER_AGENTS"
+                       }
+                   ],
+    "files":  [
+                  {
+                      "source_rel":  "MQL5\\Experts\\AI\\atas_runtime_contract.mqh",
+                      "snapshot_rel":  "payload/src/atas_runtime_contract.mqh",
+                      "family":  "source_contract",
+                      "exists":  true,
+                      "size_bytes":  10079,
+                      "last_write_utc":  "2026-04-08T05:17:39.9578593Z",
+                      "sha256":  "BAE390FC67800F5E942DC1500E7B767C938ECD33ABB09A5430C4EF56959097D4"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Experts\\AI\\atas_intake_layer.mqh",
+                      "snapshot_rel":  "payload/src/atas_intake_layer.mqh",
+                      "family":  "source_intake",
+                      "exists":  true,
+                      "size_bytes":  31961,
+                      "last_write_utc":  "2026-04-10T07:36:56.9139706Z",
+                      "sha256":  "69F40FD7E796F3AF6716CCAB0661CCF7B3EE889895F7BB4E9EEC74600BF6613C"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Experts\\AI\\atas_governed_advisory_contract.mqh",
+                      "snapshot_rel":  "payload/src/atas_governed_advisory_contract.mqh",
+                      "family":  "source_advisory_contract",
+                      "exists":  true,
+                      "size_bytes":  18883,
+                      "last_write_utc":  "2026-04-08T23:39:46.3129326Z",
+                      "sha256":  "8CD47BD82AECC9F4AABF6A1B622CB6EDA734DC013593DA772F8A8A43C299C2B8"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Experts\\AI\\atas_governed_advisory_layer.mqh",
+                      "snapshot_rel":  "payload/src/atas_governed_advisory_layer.mqh",
+                      "family":  "source_advisory_layer",
+                      "exists":  true,
+                      "size_bytes":  50402,
+                      "last_write_utc":  "2026-04-10T05:36:21.6667515Z",
+                      "sha256":  "BA50A8185143BF35BDAEEED7A71913AD1F5960E084142D07401D5130612B78CA"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Experts\\AI\\atas_governed_advisory_artifacts.mqh",
+                      "snapshot_rel":  "payload/src/atas_governed_advisory_artifacts.mqh",
+                      "family":  "source_advisory_artifacts",
+                      "exists":  true,
+                      "size_bytes":  27612,
+                      "last_write_utc":  "2026-04-08T23:43:12.0705155Z",
+                      "sha256":  "C704C1DC536F5168400E631F815DDBA977059F97510DCC079F55DDE3EF11F271"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Experts\\AI\\main_ea.mq5",
+                      "snapshot_rel":  "payload/src/main_ea.mq5",
+                      "family":  "source_entrypoint",
+                      "exists":  true,
+                      "size_bytes":  620534,
+                      "last_write_utc":  "2026-04-10T05:39:58.0999438Z",
+                      "sha256":  "CD6DD4ED0870457A317D1659924B58CDF81A40A58D9883A74D126B5234E61727"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\atas_runtime_context.json",
+                      "snapshot_rel":  "payload/runtime/atas_runtime_context.json",
+                      "family":  "runtime_context",
+                      "exists":  true,
+                      "size_bytes":  1544,
+                      "last_write_utc":  "2026-04-10T08:36:35.7844320Z",
+                      "sha256":  "869268106DEF845B3143A8F971536EBBC38387135DFD054ED0641DF8119ADF07"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\atas_runtime_context_status.json",
+                      "snapshot_rel":  "payload/runtime/atas_runtime_context_status.json",
+                      "family":  "runtime_status",
+                      "exists":  true,
+                      "size_bytes":  1889,
+                      "last_write_utc":  "2026-04-10T13:41:42.0564423Z",
+                      "sha256":  "54B4CA1644A31C28B11C7BC573B6ECFAF7C9D8F7236B254B4879B5D687822513"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\atas_governed_advisory_status.json",
+                      "snapshot_rel":  "payload/runtime/atas_governed_advisory_status.json",
+                      "family":  "advisory_status",
+                      "exists":  true,
+                      "size_bytes":  3312,
+                      "last_write_utc":  "2026-04-10T13:41:39.8616217Z",
+                      "sha256":  "4BBA9F69C7DDDFB175B998ACA7492560CD6AA76417107F688BAF6785629A7CBF"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\atas_governed_advisory_effectiveness.json",
+                      "snapshot_rel":  "payload/runtime/atas_governed_advisory_effectiveness.json",
+                      "family":  "advisory_effectiveness",
+                      "exists":  true,
+                      "size_bytes":  735,
+                      "last_write_utc":  "2026-04-10T13:41:39.8616217Z",
+                      "sha256":  "62B71B704BF8C9795A8D61F3805A8BAE664C097005AF2B828DC9E5CF7932B603"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\runtime_governance_status.json",
+                      "snapshot_rel":  "payload/runtime/runtime_governance_status.json",
+                      "family":  "governance_status",
+                      "exists":  true,
+                      "size_bytes":  1614,
+                      "last_write_utc":  "2026-04-10T13:41:40.1687054Z",
+                      "sha256":  "B98EDE31BF44C32A78F4BDB414A692FBD321E475A0C3F5C56D2C0C56ABFB0E25"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\execution_authority_status.json",
+                      "snapshot_rel":  "payload/runtime/execution_authority_status.json",
+                      "family":  "authority_status",
+                      "exists":  true,
+                      "size_bytes":  1162,
+                      "last_write_utc":  "2026-04-10T13:41:40.1667061Z",
+                      "sha256":  "214B2F0BFE202950F943638F5636FFA8FAEEE961136915214E3BF7F278F99931"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\operating_risk_envelope_status.json",
+                      "snapshot_rel":  "payload/runtime/operating_risk_envelope_status.json",
+                      "family":  "risk_status",
+                      "exists":  true,
+                      "size_bytes":  669,
+                      "last_write_utc":  "2026-04-10T13:41:40.1637081Z",
+                      "sha256":  "6B0CCA3658F9C303BB02EE9D77396720450781658AC1A1AF0EF9C4B9A1EC05BC"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\ai_activation_readiness_status.json",
+                      "snapshot_rel":  "payload/runtime/ai_activation_readiness_status.json",
+                      "family":  "ai_readiness_status",
+                      "exists":  true,
+                      "size_bytes":  2583,
+                      "last_write_utc":  "2026-04-10T13:41:40.1607102Z",
+                      "sha256":  "5259F724C9E0D8E42CFCC1A163D1919CA819D5EFBD55F15F5F463150CD3FCDD1"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\diagnostic_runtime_summary.json",
+                      "snapshot_rel":  "payload/runtime/diagnostic_runtime_summary.json",
+                      "family":  "diagnostic_summary",
+                      "exists":  true,
+                      "size_bytes":  1583,
+                      "last_write_utc":  "2026-04-10T13:38:55.0234402Z",
+                      "sha256":  "F2E1A8B4C5E8E44B2BBD4B997A25168A3F7D22F11B4C7AA3F712028D5F1E6DA7"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\last_meaningful_runtime_event.json",
+                      "snapshot_rel":  "payload/runtime/last_meaningful_runtime_event.json",
+                      "family":  "runtime_event",
+                      "exists":  true,
+                      "size_bytes":  561,
+                      "last_write_utc":  "2026-04-10T13:39:28.2405234Z",
+                      "sha256":  "0AB759C5E8CDE727B3A02725B469A33A2F476524129A28D56719391DE2BEA449"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\future_exporter\\runtime\\acquisition_source\\atas_observation_export.json",
+                      "snapshot_rel":  "payload/adapter/atas_observation_export.json",
+                      "family":  "observation_source",
+                      "exists":  true,
+                      "size_bytes":  3122,
+                      "last_write_utc":  "2026-04-10T13:48:50.8645330Z",
+                      "sha256":  "02A2EC535E67CA8835F9E864CD0F2C9BCCD4E404A0D4BFC13D9E7C5C2938F2CA"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\future_exporter\\runtime\\acquisition_input\\acquisition_input_payload.json",
+                      "snapshot_rel":  "payload/adapter/acquisition_input_payload.json",
+                      "family":  "acquisition_input",
+                      "exists":  true,
+                      "size_bytes":  3000,
+                      "last_write_utc":  "2026-04-10T08:36:58.7000556Z",
+                      "sha256":  "195125673D8D3437ADEB64B3685E8BDAF7B43095D9C0A7821A6E5E83773800B1"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\runtime\\producer_input\\atas_export_payload.json",
+                      "snapshot_rel":  "payload/adapter/atas_export_payload.json",
+                      "family":  "producer_input",
+                      "exists":  true,
+                      "size_bytes":  3041,
+                      "last_write_utc":  "2026-04-10T08:36:58.8148746Z",
+                      "sha256":  "3E93BF5E72819A9265270D2CDA658BF19DB838FA0CFFAE81A900FD2AFBF3BD8D"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\future_exporter\\runtime\\exporter_status.json",
+                      "snapshot_rel":  "payload/adapter/exporter_status.json",
+                      "family":  "exporter_status",
+                      "exists":  true,
+                      "size_bytes":  1591,
+                      "last_write_utc":  "2026-04-10T08:36:58.8384184Z",
+                      "sha256":  "ABF167685EBEAE6DAC82123C0D02552DC91CA2B2AA82FCB40E6B3430E96BEB78"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\runtime\\adapter_status.json",
+                      "snapshot_rel":  "payload/adapter/adapter_status.json",
+                      "family":  "adapter_status",
+                      "exists":  true,
+                      "size_bytes":  1109,
+                      "last_write_utc":  "2026-04-10T08:37:11.1017124Z",
+                      "sha256":  "EF1A80CC8719EC88DC80B49BF2D9F3DECAC4ABA9F6CD0F7CED6B86065C317B2E"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\atas_live_capture\\atas_live_chain_status.json",
+                      "snapshot_rel":  "payload/capture/atas_live_chain_status.json",
+                      "family":  "capture_chain_status",
+                      "exists":  true,
+                      "size_bytes":  6319,
+                      "last_write_utc":  "2026-04-10T08:37:15.9337268Z",
+                      "sha256":  "2199FF7610AE0E25C6DAAA9CBDA32C943DE0C490EC0B23F01DBD3BDD01CD76A8"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\atas_live_capture\\atas_live_field_inventory.json",
+                      "snapshot_rel":  "payload/capture/atas_live_field_inventory.json",
+                      "family":  "capture_field_inventory",
+                      "exists":  true,
+                      "size_bytes":  11621,
+                      "last_write_utc":  "2026-04-10T08:37:15.9357276Z",
+                      "sha256":  "0CBD1CF2D0E2143827072EA61936B35E3BD3BCCCF3468FBE9B7499AF833DEE61"
+                  },
+                  {
+                      "source_rel":  "MQL5\\Files\\AI\\atas_live_capture\\latest_mt5_intake_snapshot.json",
+                      "snapshot_rel":  "payload/capture/latest_mt5_intake_snapshot.json",
+                      "family":  "capture_intake_snapshot",
+                      "exists":  true,
+                      "size_bytes":  3921,
+                      "last_write_utc":  "2026-04-10T08:37:15.9271947Z",
+                      "sha256":  "93D5F2C61955B71F069CB795DC9D228A69ABA81E1A15544D409B420033282AF1"
+                  }
+              ]
+}

@@ -1,0 +1,93 @@
+﻿{
+    "schema_version":  "ATAS_PHASE3_WEEKEND_SAFE_TOOL_READINESS_V1",
+    "generated_at_utc":  "2026-04-10T23:04:57.0328562Z",
+    "market_state_assumption":  "MARKET_CLOSED",
+    "required_tools":  [
+                           "python",
+                           "dotnet",
+                           "powershell"
+                       ],
+    "tool_checks":  {
+                        "powershell":  {
+                                           "available":  true,
+                                           "version":  "5.1.19041.6456"
+                                       },
+                        "dotnet":  {
+                                       "available":  true,
+                                       "version":  "10.0.201"
+                                   },
+                        "python":  {
+                                       "available":  true,
+                                       "version":  "Python 3.14.3"
+                                   }
+                    },
+    "script_checks":  [
+                          {
+                              "name":  "run_phase3_candidate_pipeline.ps1",
+                              "path":  "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\AI\\atas_microstructure_phase3_sandbox_v1\\tools\\run_phase3_candidate_pipeline.ps1",
+                              "exists":  true
+                          },
+                          {
+                              "name":  "run_phase3_1_refinement_cycles.ps1",
+                              "path":  "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\AI\\atas_microstructure_phase3_sandbox_v1\\tools\\run_phase3_1_refinement_cycles.ps1",
+                              "exists":  true
+                          },
+                          {
+                              "name":  "build_phase3_closure_before_after_comparison.py",
+                              "path":  "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\AI\\atas_microstructure_phase3_sandbox_v1\\tools\\build_phase3_closure_before_after_comparison.py",
+                              "exists":  true
+                          },
+                          {
+                              "name":  "build_phase3_weekend_safe_prelive_pack.py",
+                              "path":  "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\AI\\atas_microstructure_phase3_sandbox_v1\\tools\\build_phase3_weekend_safe_prelive_pack.py",
+                              "exists":  true
+                          }
+                      ],
+    "execution_steps":  [
+                            {
+                                "step_id":  "S1_PHASE3_PIPELINE",
+                                "command":  "powershell -ExecutionPolicy Bypass -File .\\\\atas_microstructure_phase3_sandbox_v1\\\\tools\\\\run_phase3_candidate_pipeline.ps1",
+                                "status":  "PASS",
+                                "exit_code":  0,
+                                "started_at_utc":  "2026-04-10T23:04:48.5958215Z",
+                                "finished_at_utc":  "2026-04-10T23:04:49.4448651Z",
+                                "message":  ""
+                            },
+                            {
+                                "step_id":  "S2_PHASE3_REFINEMENT_CYCLES",
+                                "command":  "powershell -ExecutionPolicy Bypass -File .\\\\atas_microstructure_phase3_sandbox_v1\\\\tools\\\\run_phase3_1_refinement_cycles.ps1 -Cycles 5 -IntervalSeconds 1",
+                                "status":  "PASS",
+                                "exit_code":  0,
+                                "started_at_utc":  "2026-04-10T23:04:49.5027041Z",
+                                "finished_at_utc":  "2026-04-10T23:04:56.5422607Z",
+                                "message":  ""
+                            },
+                            {
+                                "step_id":  "S3_PHASE3_CLOSURE_COMPARISON",
+                                "command":  "python .\\\\atas_microstructure_phase3_sandbox_v1\\\\tools\\\\build_phase3_closure_before_after_comparison.py --output-dir .\\\\..\\\\..\\\\Files\\\\AI\\\\atas_micro_phase3_candidate",
+                                "status":  "PASS",
+                                "exit_code":  0,
+                                "started_at_utc":  "2026-04-10T23:04:56.5422607Z",
+                                "finished_at_utc":  "2026-04-10T23:04:56.7619232Z",
+                                "message":  ""
+                            },
+                            {
+                                "step_id":  "S4_BUILD_WEEKEND_SAFE_PACK",
+                                "command":  "python .\\\\atas_microstructure_phase3_sandbox_v1\\\\tools\\\\build_phase3_weekend_safe_prelive_pack.py --output-dir .\\\\..\\\\..\\\\Files\\\\AI\\\\atas_micro_phase3_candidate --market-state MARKET_CLOSED",
+                                "status":  "PASS",
+                                "exit_code":  0,
+                                "started_at_utc":  "2026-04-10T23:04:56.7639243Z",
+                                "finished_at_utc":  "2026-04-10T23:04:57.0328562Z",
+                                "message":  ""
+                            }
+                        ],
+    "overall_result":  "PASS",
+    "fatal_error":  "",
+    "produced_artifacts":  {
+                               "weekend_safe_status":  "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\\\Files\\\\AI\\atas_micro_phase3_candidate\\phase3_weekend_safe_prelive_status_latest.json",
+                               "weekend_safe_pack":  "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\\\Files\\\\AI\\atas_micro_phase3_candidate\\phase3_weekend_safe_verification_pack_latest.md",
+                               "closure_comparison":  "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\\\Files\\\\AI\\atas_micro_phase3_candidate\\phase3_closure_before_after_comparison_latest.json",
+                               "validation_latest":  "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\\\Files\\\\AI\\atas_micro_phase3_candidate\\phase3_validation_latest.json",
+                               "refinement_latest":  "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\\\Files\\\\AI\\atas_micro_phase3_candidate\\phase3_1_refinement_cycles_latest.json"
+                           }
+}

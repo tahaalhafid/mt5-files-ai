@@ -1,0 +1,36 @@
+{
+  "schema_version": "HYBRID_FUSION_INPUT_EXAMPLE_V1",
+  "expected_case": "DATABENTO_PRESENT_ATAS_ABSENT_ACCEPT",
+  "databento_source_packet": {
+    "schema_version": "DATABENTO_SOURCE_ENVELOPE_V1",
+    "source_packet_id": "db_fusion_only_001",
+    "source_mode": "FILE_OR_PLACEHOLDER",
+    "source_symbol": "XAUUSD",
+    "execution_symbol": "XAUUSD",
+    "event_time": "2026-04-07T10:00:00Z",
+    "created_time": "2026-04-07T10:00:03Z",
+    "fresh_until": "2026-04-07T10:03:03Z",
+    "source_health": "HEALTHY",
+    "data_quality_state": "MEDIUM",
+    "packet_confidence": 0.63,
+    "trace_id": "DB_FUSION_ONLY_TRACE_001",
+    "market_state": {
+      "session_context": "LONDON",
+      "mid_price": 3231.35,
+      "spread_ticks": 8.0,
+      "trade_intensity_state": "NEUTRAL",
+      "book_pressure_state": "BALANCED",
+      "volatility_state": "NORMAL",
+      "liquidity_state": "STABLE"
+    },
+    "book_trade_state": {
+      "best_bid_price": 3231.3,
+      "best_ask_price": 3231.4,
+      "last_trade_price": 3231.35,
+      "last_trade_size": 1.1,
+      "rolling_volume_hint": 120.0
+    }
+  },
+  "atas_semantic_packet": null
+}
+

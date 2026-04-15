@@ -1,0 +1,20 @@
+{
+  "artifact_role": "STRATEGY_TRANSFER_RUNTIME_FREEZE_STATUS",
+  "artifact_authority_class": "NON_AUTHORITATIVE_PACKAGE_STATUS",
+  "package_name": "Policy Lock + Runtime Freeze",
+  "package_id": "STRATEGY_TRANSFER_PACKAGE1",
+  "factory_first_admission_policy_locked": true,
+  "strategy_transfer_runtime_freeze_active": true,
+  "strategy_transfer_runtime_freeze_scope": "COUNCIL_AND_COMPILED_PLAN_RUNTIME_EXECUTION_AUTHORITY",
+  "strategy_transfer_runtime_freeze_mode": "CENTRAL_RUNTIME_POLICY_GATE",
+  "future_factory_admission_required_for_execution": true,
+  "strategy_execution_identity_authority_frozen": true,
+  "compiled_plan_runtime_privilege_frozen": true,
+  "council_runtime_execution_privilege_frozen": true,
+  "current_strategies_deleted": false,
+  "reclassification_completed": false,
+  "migration_completed": false,
+  "factory_ingestion_completed": false,
+  "lineage_preservation_mode": "NON_DESTRUCTIVE_PRESERVE_FOR_LATER_TRANSFER",
+  "freeze_boundary_note": "Execution privilege is blocked centrally. Strategy files, family identities, and lineage remain present for later governed transfer packages."
+}

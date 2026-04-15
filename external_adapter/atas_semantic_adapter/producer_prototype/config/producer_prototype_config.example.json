@@ -1,0 +1,24 @@
+{
+  "schema_version": "ATAS_PRODUCER_PROTOTYPE_CONFIG_V1",
+  "output_producer_input_path": "..\\..\\runtime\\producer_input",
+  "default_output_filename": "atas_export_payload.json",
+  "default_symbol": "XAUUSD",
+  "default_execution_symbol": "XAUUSD",
+  "default_freshness_seconds": 180,
+  "default_profile": "minimal",
+  "default_session_context": "LONDON_NY_OVERLAP",
+  "profile_defaults": {
+    "minimal": {
+      "data_quality_state": "MEDIUM",
+      "packet_confidence": 0.56,
+      "overlay_weight_hint": 0.18,
+      "market_state_class": "BALANCED"
+    },
+    "rich": {
+      "data_quality_state": "HIGH",
+      "packet_confidence": 0.78,
+      "overlay_weight_hint": 0.23,
+      "market_state_class": "BALANCED_TO_EXPANSION"
+    }
+  }
+}

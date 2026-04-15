@@ -1,0 +1,13 @@
+artifact_role=LAST_MEANINGFUL_RUNTIME_EVENT
+artifact_authority_class=NON_AUTHORITATIVE_RUNTIME_EVENT_SUMMARY
+summary_version=O5_LAST_MEANINGFUL_EVENT_V1
+event_type=REJECT
+event_time=2026.04.15 13:13:55
+candidate_name=sweep_reversal
+candidate_family=LIQUIDITY_REVERSAL
+reason_code=Environment zone is NO_TRADE
+direction=
+short_note=Live runtime decision rejected at council_pre_ai_rejection with reason Environment zone is NO_TRADE.
+source_owner=council_pre_ai_rejection
+decision_id=XAUUSD-1776258749-100799-83
+updated_at=2026.04.15 13:13:55

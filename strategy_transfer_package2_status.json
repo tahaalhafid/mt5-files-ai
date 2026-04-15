@@ -1,0 +1,19 @@
+{
+  "artifact_role": "STRATEGY_TRANSFER_PACKAGE2_STATUS",
+  "artifact_authority_class": "NON_AUTHORITATIVE_TRANSITION_STATUS",
+  "package_id": "PACKAGE2_MASTER_INVENTORY_LEGACY_INTAKE_PREPARATION",
+  "package2_state": "MASTER_INVENTORY_AND_LEGACY_INTAKE_PREPARATION_COMPLETE",
+  "factory_first_admission_policy_locked": true,
+  "strategy_transfer_runtime_freeze_active": true,
+  "runtime_freeze_preserved_from_package1": true,
+  "master_inventory_defined": true,
+  "master_inventory_record_count": 72,
+  "legacy_intake_preparation_defined": true,
+  "legacy_intake_preparation_record_count": 72,
+  "actual_factory_ingestion_performed": false,
+  "actual_reclassification_performed": false,
+  "actual_archive_finalization_performed": false,
+  "runtime_reactivation_performed": false,
+  "lineage_preservation_mode": "NON_DESTRUCTIVE_PRESERVE_FOR_LATER_TRANSFER",
+  "status_note": "Package 2 completed truthful inventory and legacy intake preparation only. No ingestion, no reclassification, no archive finalization, no re-admission."
+}

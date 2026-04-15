@@ -1,0 +1,15 @@
+{
+  "schema_version": "ATAS_DIRECT_WRITE_STATUS_V1",
+  "last_write_attempt_utc": "2026-04-14T15:35:46.4573305\u002B00:00",
+  "output_path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\atas_microstructure_context.json",
+  "write_status": "WRITTEN",
+  "last_rejection_reason": "NONE",
+  "last_packet_id": "atas_dw_1776180944190",
+  "last_file_timestamp_utc": "2026-04-14T15:35:44.1904095\u002B00:00",
+  "source_symbol": "GC",
+  "execution_symbol": "XAUUSD",
+  "source_mode": "LIVE",
+  "packet_validity": "SUPPRESSED",
+  "quality_state": "LOW",
+  "confidence_ceiling": 0.65
+}

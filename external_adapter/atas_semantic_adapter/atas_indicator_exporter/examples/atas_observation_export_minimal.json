@@ -1,0 +1,49 @@
+{
+  "acquisition_schema_version": "ATAS_ACQUISITION_INPUT_V1",
+  "acquisition_event_id": "atas_ind_1775600000",
+  "packet_id": "atas_ind_1775600000",
+  "trace_id": "ATAS_IND_EXP_1775600000_ABC123",
+  "source_platform": "ATAS_INDICATOR_DLL",
+  "source_mode": "LIVE",
+  "source_symbol": "XAUUSD",
+  "execution_symbol": "XAUUSD",
+  "event_time": "2026-04-08T00:30:00.0000000+00:00",
+  "created_time": "2026-04-08T00:30:00.1500000+00:00",
+  "fresh_until": "2026-04-08T00:33:00.1500000+00:00",
+  "session_context": "LONDON",
+  "quality_state": "MEDIUM",
+  "observation_confidence": 0.62,
+  "signal_stability_window_sec": 180,
+  "market_state_class": "BALANCED",
+  "overlay_weight_hint": 0.2,
+  "microstructure_observation": {
+    "liquidity_sweep_state": "NO_SWEEP",
+    "absorption_state": "NEUTRAL",
+    "delta_bias_state": "POSITIVE",
+    "imbalance_state": "BUY_IMBALANCE_PRESENT",
+    "liquidity_stability_state": "STABLE",
+    "continuation_exhaustion_hint": "LOW"
+  },
+  "level_behavior_candidates": [
+    {
+      "level_price": 3231.2,
+      "level_side_candidate": "SUPPORT_CANDIDATE",
+      "level_class": "INTRADAY",
+      "level_origin": "ATAS_INDICATOR_EXPORTER",
+      "session_context": "LONDON",
+      "absorption_strength": 0.58,
+      "sweep_detected": true,
+      "reclaim_confirmed": true,
+      "imbalance_ratio": 1.2,
+      "delta_divergence_state": "BULLISH_DIVERGENCE",
+      "exhaustion_hint": "LOW",
+      "touch_count_local": 1,
+      "reaction_strength": 0.56,
+      "stability_score": 0.62,
+      "fresh_until": "2026-04-08T00:33:00.1500000+00:00",
+      "invalidation_distance_ticks": 12,
+      "candidate_role": "BEHAVIOR_EVIDENCE",
+      "market_behavior_tag": "LOW_SWEEP_RECLAIM"
+    }
+  ]
+}

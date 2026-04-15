@@ -1,0 +1,18 @@
+{
+  "schema_version": "ATAS_INDICATOR_EXPORTER_STATUS_V1",
+  "last_run_timestamp": "2026-04-13T18:39:19.3032882\u002B00:00",
+  "export_path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\future_exporter\\runtime\\acquisition_source\\atas_observation_export.json",
+  "source_symbol": "GC",
+  "execution_symbol": "XAUUSD",
+  "packet_id": "atas_ind_1776105558",
+  "source_reference_price": 4755.5,
+  "execution_reference_price": null,
+  "cross_instrument_basis_value": null,
+  "cross_instrument_translation_applied": false,
+  "price_anchor_fields_suppressed": true,
+  "basis_capture_state": "EXECUTION_REFERENCE_UNAVAILABLE",
+  "write_status": "WRITTEN",
+  "rejection_reason": "NONE",
+  "trace_id": "ATAS_IND_EXP_1776105558_bb9f10a7009542658ab10757",
+  "exporter_mode": "ATAS_INDICATOR_DLL_EXPORT"
+}

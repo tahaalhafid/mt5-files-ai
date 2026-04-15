@@ -1,0 +1,817 @@
+------------------------------------------------------------
+COUNCIL MODE / SYSTEM REPORT
+------------------------------------------------------------
+generated_at: 2026.04.15 13:12:29
+symbol:       XAUUSD
+
+------------------------------------------------------------
+COUNCIL ENVIRONMENT
+------------------------------------------------------------
+valid:                YES
+tradable:             NO
+liquidity_ok:         YES
+spread_ok:            YES
+momentum_ok:          NO
+volatility_ok:        YES
+structure_ok:         YES
+sweep_context_ok:     YES
+session_ok:           YES
+
+liquidity_score:      0.84
+spread_score:         1.00
+momentum_score:       0.19
+volatility_score:     1.00
+structure_score:      0.60
+sweep_context_score:  0.80
+session_score:        1.00
+total_score:          0.77
+
+zone_name:            NO_TRADE
+zone_confidence:      0.80
+preferred_style:      DEFENSIVE
+blocked_style:        CONTINUATION
+exhaustion_hint:      YES
+continuation_bias:    NO
+reversal_bias:        YES
+
+regime_summary:       RANGE|HIGH_VOL|TIGHT_SPREAD|CLEAN
+summary:              EnvScore=0.77 | Zone=NO_TRADE | ZoneConf=0.80 | Pref=DEFENSIVE | Blocked=CONTINUATION | Liquidity=0.84 | Spread=1.00 | Momentum=0.19 | Volatility=1.00 | Structure=0.60 | Exhaustion=true | Regime=RANGE|HIGH_VOL|TIGHT_SPREAD|CLEAN
+reject_reason:        Environment unsuitable for scalping
+
+------------------------------------------------------------
+STRATEGY REPORT / 1
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          sweep_reversal
+strategy_name:        sweep_reversal
+strategy_family:      LIQUIDITY_REVERSAL
+direction_bias:       BOTH
+decision:             WAIT
+
+role_name:            SCOUT
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.00
+zone_alignment_score: 0.14
+priority_score:       0.31
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         Blocked by zone
+explanation:          Sweep reversal blocked | Environment zone is NO_TRADE
+
+------------------------------------------------------------
+STRATEGY REPORT / 2
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          bollinger_reclaim
+strategy_name:        bollinger_reclaim
+strategy_family:      MEAN_RECLAIM
+direction_bias:       BOTH
+decision:             WAIT
+
+role_name:            CONFIRM
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.00
+zone_alignment_score: 0.10
+priority_score:       0.28
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         Blocked by zone
+explanation:          Bollinger reclaim blocked | Environment zone is NO_TRADE
+
+------------------------------------------------------------
+STRATEGY REPORT / 3
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          trend_momentum
+strategy_name:        trend_momentum
+strategy_family:      TREND_CONTINUATION
+direction_bias:       BOTH
+decision:             WAIT
+
+role_name:            TREND_JUDGE
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.00
+zone_alignment_score: 0.10
+priority_score:       0.28
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         Blocked by zone
+explanation:          Trend momentum blocked | Environment zone is NO_TRADE
+
+------------------------------------------------------------
+STRATEGY REPORT / 4
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          mfi_reversal_assist
+strategy_name:        mfi_reversal_assist
+strategy_family:      MOMENTUM_REVERSAL_ASSIST
+direction_bias:       BOTH
+decision:             WAIT
+
+role_name:            EXHAUSTION_JUDGE
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.00
+zone_alignment_score: 0.15
+priority_score:       0.31
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         Blocked by zone
+explanation:          MFI reversal assist blocked | Environment zone is NO_TRADE
+
+------------------------------------------------------------
+STRATEGY REPORT / 5
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          trend_pullback_cont_v1
+strategy_name:        Trend Pullback Continuation v1
+strategy_family:      TREND_PULLBACK_CONTINUATION
+direction_bias:       BOTH
+decision:             WAIT
+
+role_name:            CONFIRM
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.00
+zone_alignment_score: 0.10
+priority_score:       0.28
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         Non-trend zone
+explanation:          Trend pullback continuation only active in TREND_CONTINUATION zone
+
+------------------------------------------------------------
+STRATEGY REPORT / 6
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          momentum_breakout_cont_v1
+strategy_name:        Momentum Breakout Continuation
+strategy_family:      TREND_CONTINUATION
+direction_bias:       BOTH
+decision:             WAIT
+
+role_name:            CONFIRM
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.00
+zone_alignment_score: 0.10
+priority_score:       0.28
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         Inactive outside trend zone
+explanation:          Trend breakout continuation inactive | zone=NO_TRADE
+
+------------------------------------------------------------
+STRATEGY REPORT / 7
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          micro_structure_reentry_v1
+strategy_name:        Micro Structure Re-entry
+strategy_family:      TREND_CONTINUATION
+direction_bias:       BOTH
+decision:             WAIT
+
+role_name:            CONFIRM
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.00
+zone_alignment_score: 0.10
+priority_score:       0.28
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         Inactive outside trend zone
+explanation:          Micro re-entry inactive | zone=NO_TRADE
+
+------------------------------------------------------------
+STRATEGY REPORT / 8
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          breakdown_momentum_v1
+strategy_name:        Breakdown Momentum
+strategy_family:      TREND_CONTINUATION
+direction_bias:       SELL_ONLY
+decision:             WAIT
+
+role_name:            CONFIRM
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.00
+zone_alignment_score: 0.10
+priority_score:       0.28
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         Inactive outside trend zone
+explanation:          Breakdown momentum inactive | zone=NO_TRADE
+
+------------------------------------------------------------
+STRATEGY REPORT / 9
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          lower_high_rejection_v1
+strategy_name:        Lower High Rejection
+strategy_family:      TREND_CONTINUATION
+direction_bias:       SELL_ONLY
+decision:             WAIT
+
+role_name:            CONFIRM
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.00
+zone_alignment_score: 0.10
+priority_score:       0.28
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         Inactive outside trend zone
+explanation:          Lower-high rejection inactive | zone=NO_TRADE
+
+------------------------------------------------------------
+STRATEGY REPORT / 10
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          mean_reversion_bounce
+strategy_name:        Mean Reversion Bounce
+strategy_family:      MEAN_RECLAIM
+direction_bias:       BOTH
+decision:             WAIT
+
+role_name:            CONFIRM
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.77
+zone_alignment_score: 0.10
+priority_score:       0.28
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         No bounce / reclaim
+explanation:          Mean reversion bounce trigger not present
+
+------------------------------------------------------------
+STRATEGY REPORT / 11
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          range_edge_fade
+strategy_name:        Range Edge Fade
+strategy_family:      MEAN_RECLAIM
+direction_bias:       BOTH
+decision:             WAIT
+
+role_name:            CONFIRM
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.77
+zone_alignment_score: 0.10
+priority_score:       0.28
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         No edge rejection
+explanation:          Range edge fade trigger not present
+
+------------------------------------------------------------
+STRATEGY REPORT / 12
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          fake_break_reversal
+strategy_name:        Fake Break Reversal
+strategy_family:      LIQUIDITY_REVERSAL
+direction_bias:       BOTH
+decision:             WAIT
+
+role_name:            SCOUT
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.77
+zone_alignment_score: 0.14
+priority_score:       0.31
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         No failed-break reclaim
+explanation:          Fake break reversal trigger not present
+
+------------------------------------------------------------
+STRATEGY REPORT / 13
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          range_compression_breakout
+strategy_name:        Range Compression Breakout
+strategy_family:      COMPRESSION_BREAKOUT
+direction_bias:       BOTH
+decision:             WAIT
+
+role_name:            SCOUT
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.00
+zone_alignment_score: 0.10
+priority_score:       0.28
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         Not compression zone
+explanation:          Compression breakout inactive outside compression context
+
+------------------------------------------------------------
+STRATEGY REPORT / 14
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          volatility_squeeze_release
+strategy_name:        Volatility Squeeze Release
+strategy_family:      COMPRESSION_BREAKOUT
+direction_bias:       BOTH
+decision:             WAIT
+
+role_name:            CONFIRM
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.00
+zone_alignment_score: 0.10
+priority_score:       0.28
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         Not compression zone
+explanation:          Squeeze release inactive outside compression context
+
+------------------------------------------------------------
+STRATEGY REPORT / 15
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          volatility_breakout
+strategy_name:        Volatility Breakout
+strategy_family:      VOL_BREAKOUT
+direction_bias:       BOTH
+decision:             WAIT
+
+role_name:            TREND_JUDGE
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.00
+zone_alignment_score: 0.10
+priority_score:       0.28
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         Not expansion zone
+explanation:          Volatility breakout inactive outside expansion context
+
+------------------------------------------------------------
+STRATEGY REPORT / 16
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          expansion_continuation
+strategy_name:        Expansion Continuation
+strategy_family:      EXPANSION_CONTINUATION
+direction_bias:       BOTH
+decision:             WAIT
+
+role_name:            TREND_JUDGE
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.00
+zone_alignment_score: 0.10
+priority_score:       0.28
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         Not expansion zone
+explanation:          Expansion continuation inactive outside expansion context
+
+------------------------------------------------------------
+STRATEGY REPORT / 17
+------------------------------------------------------------
+enabled:              YES
+valid:                YES
+strategy_id:          micro_range_expansion
+strategy_name:        Micro Range Expansion
+strategy_family:      MICRO_RANGE_BREAK
+direction_bias:       BOTH
+decision:             WAIT
+
+role_name:            SCOUT
+eligibility_text:     BLOCKED
+zone_name:            NO_TRADE
+eligible_for_zone:    NO
+observe_only:         NO
+blocked_by_zone:      YES
+zone_block_reason:    Environment zone is NO_TRADE
+
+confidence:           0.00
+trigger_quality:      0.00
+confirmation_quality: 0.00
+environment_fit:      0.00
+zone_alignment_score: 0.10
+priority_score:       0.28
+conflict_score:       0.00
+score_final:          0.00
+vote_weight:          1.00
+
+trigger_present:      NO
+blocked_by_filter:    NO
+counter_trend:        NO
+
+short_reason:         Not expansion zone
+explanation:          Micro range expansion inactive outside expansion context
+
+------------------------------------------------------------
+COUNCIL AGGREGATE
+------------------------------------------------------------
+valid:                YES
+active_strategies:    17
+buy_votes:            0
+sell_votes:           0
+neutral_votes:        17
+
+total_buy_weight:     0.00
+total_sell_weight:    0.00
+total_neutral_weight: 0.00
+consensus_strength:   0.00
+conflict_score:       0.00
+environment_score:    0.77
+council_quality:      0.15
+
+consensus_label:      NONE
+family_diversity:     0.00
+zone_alignment:       0.11
+confirm_role_present: NO
+trend_judge_support:  NO
+exhaustion_warning:   YES
+
+dominant_side:        NONE
+best_strategy_id:     sweep_reversal
+support_strategy_ids: -
+summary:              CouncilAgg | BUYw=0.00 | SELLw=0.00 | Consensus=0.00 | Conflict=0.00 | Diversity=0.00 | ZoneAlign=0.11 | Confirm=false | TrendJudge=false | ExhaustionWarn=true | Type=NONE | Env=0.77 | Quality=0.15 | Best=sweep_reversal
+
+------------------------------------------------------------
+PRE-AI FILTER
+------------------------------------------------------------
+valid:                         YES
+passed:                        NO
+filtered_decision:             REJECT
+min_required_consensus:        0.45
+max_allowed_conflict:          0.55
+min_required_environment_score:0.40
+min_required_council_quality:  0.60
+reason:                        Environment zone is NO_TRADE
+summary:                       Pre-AI rejected | zone=NO_TRADE | reason=NO_TRADE
+
+------------------------------------------------------------
+AI FAILURE PATTERN DETECTOR
+------------------------------------------------------------
+valid:                      YES
+pressure_level:             NONE
+dominant_failure_tag:       -
+dominant_setup_type:        -
+
+recent_failure_pressure:    0.19
+continuation_risk_score:    0.92
+reversal_risk_score:        0.83
+mean_reclaim_risk_score:    0.78
+breakout_risk_score:        0.78
+confirm_gap_risk_score:     0.20
+exhaustion_ignore_risk:     0.35
+conflict_risk_score:        0.00
+zone_mismatch_risk_score:   0.30
+low_quality_risk_score:     0.00
+
+continuation_fragile:       YES
+reversal_fragile:           YES
+confirmation_gap_detected:  NO
+exhaustion_risk_detected:   NO
+zone_mismatch_detected:     NO
+low_quality_cluster:        NO
+
+recommended_state:          NORMAL
+recommendation_summary:     FailureDetector | Pressure=NONE | DominantFailure=- | DominantSetup=- | RecommendedState=NORMAL
+summary:                    FailurePattern | Pressure=0.19 | ContRisk=0.92 | RevRisk=0.83 | ConfirmGap=0.20 | ExhaustRisk=0.35 | ConflictRisk=0.00 | ZoneMismatch=0.30 | LowQuality=0.00 | State=NORMAL
+
+------------------------------------------------------------
+COUNCIL GOVERNOR / POLICY ADJUSTMENT
+------------------------------------------------------------
+valid:                      YES
+change_strategy_enablement: NO
+change_vote_weights:        NO
+change_pre_ai_thresholds:   YES
+suggest_mode_exit:          NO
+change_operating_state:     YES
+
+target_operating_state:     DEFENSIVE
+target_strategy_id:         sweep_reversal
+adjustment_reason:          Pre-AI gate failed; tighten thresholds | state=DEFENSIVE
+summary:                    AI Governor: tightened council thresholds | state=DEFENSIVE | filtered_decision=REJECT | best_strategy=sweep_reversal | support=
+
+new_vote_weight:            0.00
+new_min_consensus:          0.60
+new_max_conflict:           0.35
+new_min_environment_score:  0.55
+new_min_council_quality:    0.60
+
+------------------------------------------------------------
+LATEST COUNCIL FEEDBACK
+------------------------------------------------------------
+symbol:               XAUUSD
+plan_id:              -
+mode_name:            COUNCIL
+final_decision:       REJECT
+executed_direction:   -
+trade_result:         PENDING
+profit:               0.00
+environment_score:    0.77
+council_quality:      0.15
+consensus_strength:   0.00
+conflict_score:       0.00
+
+zone_name:            NO_TRADE
+zone_confidence:      0.80
+preferred_style:      DEFENSIVE
+governor_state:       DEFENSIVE
+consensus_label:      NONE
+
+failure_tag:          -
+quality_band:         LOW
+setup_type:           DEFENSIVE
+confirm_role_present: NO
+trend_judge_support:  NO
+exhaustion_warning:   YES
+
+best_strategy_id:     sweep_reversal
+support_strategy_ids: -
+regime_summary:       RANGE|HIGH_VOL|TIGHT_SPREAD|CLEAN
+explanation:          Environment unsuitable for scalping | zone=NO_TRADE | gov_state=DEFENSIVE | fail_pressure=NONE
+close_time:           2026.04.15 13:11:44
+
+------------------------------------------------------------
+COUNCIL MEMORY SUMMARY
+------------------------------------------------------------
+total_records:         0
+executed_records:      0
+wins:                  0
+losses:                0
+flats:                 0
+total_profit:          0.00
+avg_profit:            0.0000
+overall_win_rate:      0.00
+
+high_quality_records:  0
+medium_quality_records:0
+low_quality_records:   0
+confirm_supported:     0
+trend_judge_supported: 0
+exhaustion_warnings:   0
+
+top_failure_tag:       -
+top_setup_type:        -
+best_overall_strategy: -
+best_buy_strategy:     -
+best_sell_strategy:    -
+best_strategy_id:      -
+support_strategy_ids:  -
+
+
+[ZONE COVERAGE]
+zone_semantic: NO_TRADE
+coverage: NO_COVERAGE
+active_strategies: 0
+diversity: 0.00
+concentration: 0.00
+dominant_family: 
+dominant_strategy: 
+conflict: false
+reason: no active strategies

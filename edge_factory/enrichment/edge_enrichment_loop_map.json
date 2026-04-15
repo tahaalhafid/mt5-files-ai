@@ -1,0 +1,455 @@
+{
+  "artifact_role": "AUTHORITATIVE_EDGE_FACTORY_ENRICHMENT_LOOP_MAP",
+  "artifact_authority_class": "FACTORY_GOVERNANCE_LAYER_ONLY",
+  "edge_enrichment_loop_map_version": "E10_EDGE_ENRICHMENT_LOOP_MAP_V1",
+  "phase_id": "E10",
+  "allowed_reentry_path_definitions": [
+    {
+      "loop_path_name": "RAW_SOURCE_TO_INTAKE_REENTRY",
+      "loop_path_purpose": "Return new raw source material to the controlled intake gate.",
+      "default_target_stage": "INTAKE",
+      "boundary_note": "No direct decomposition or runtime bypass."
+    },
+    {
+      "loop_path_name": "MARKET_NATIVE_FINDING_TO_DECOMPOSITION_REENTRY",
+      "loop_path_purpose": "Return market-native findings to decomposition and normalization.",
+      "default_target_stage": "DECOMPOSITION",
+      "boundary_note": "No direct canon admission or runtime activation."
+    },
+    {
+      "loop_path_name": "SCORECARD_SIGNAL_TO_GOVERNANCE_REVIEW",
+      "loop_path_purpose": "Return scorecard evidence to later governance review.",
+      "default_target_stage": "GOVERNANCE_REVIEW",
+      "boundary_note": "No direct promotion or suppression."
+    },
+    {
+      "loop_path_name": "DETERIORATION_SIGNAL_TO_NARROWING_REVIEW",
+      "loop_path_purpose": "Return deterioration signals to narrowing or tightening review.",
+      "default_target_stage": "NARROWING_REVIEW",
+      "boundary_note": "No live suppression."
+    },
+    {
+      "loop_path_name": "SUPPRESSION_SIGNAL_TO_RESEARCH_OR_ARCHIVE_REENTRY",
+      "loop_path_purpose": "Return suppression pressure to bounded research or archive review.",
+      "default_target_stage": "RESEARCH_OR_ARCHIVE_REENTRY",
+      "boundary_note": "No direct disabling."
+    },
+    {
+      "loop_path_name": "GOVERNANCE_OUTCOME_TO_RESCOPING_REENTRY",
+      "loop_path_purpose": "Return governance outcomes to rescoping and controlled re-intake.",
+      "default_target_stage": "RESCOPING_REENTRY",
+      "boundary_note": "No direct runtime mutation."
+    },
+    {
+      "loop_path_name": "INTERNAL_RUNTIME_FINDING_TO_ENRICHMENT_REENTRY",
+      "loop_path_purpose": "Return post-trade or post-decision findings into the factory.",
+      "default_target_stage": "ENRICHMENT_REENTRY",
+      "boundary_note": "No direct strategy mutation."
+    }
+  ],
+  "forbidden_loop_path_definitions": [
+    "RUNTIME_EVIDENCE_TO_DIRECT_RUNTIME_MUTATION",
+    "SCORECARD_TO_DIRECT_SUPPRESSION",
+    "AI_OUTPUT_TO_DIRECT_PROMOTION",
+    "ENRICHMENT_TO_RUNTIME_BYPASS",
+    "GOVERNANCE_SIGNAL_TO_LIVE_PARAMETER_MUTATION",
+    "LOOP_OUTPUT_TO_AUTHORITY_ELEVATION"
+  ],
+  "enrichment_record_structure_fields": [
+    "enrichment_record_id",
+    "input_origin",
+    "input_type",
+    "source_reference",
+    "target_reentry_path",
+    "enrichment_reason",
+    "related_material_ids",
+    "related_zone_or_regime",
+    "related_scorecard_or_governance_refs",
+    "allowed_next_stage",
+    "forbidden_next_stage_note",
+    "confidence_posture",
+    "lineage_reference",
+    "enrichment_status"
+  ],
+  "enrichment_records": [
+    {
+      "enrichment_record_id": "ENRICH_001",
+      "input_origin": "EDGE_FACTORY_GOVERNANCE_AND_SCORECARD_STACK",
+      "input_type": "CURRENT_FAMILY_GOVERNANCE_SIGNAL",
+      "source_reference": "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT::COMPRESSION",
+      "target_reentry_path": "SCORECARD_SIGNAL_TO_GOVERNANCE_REVIEW",
+      "enrichment_reason": "Evidence stack is coherent enough to justify later governance-side re-entry for deeper review and enrichment.",
+      "related_material_ids": [
+        "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT"
+      ],
+      "related_zone_or_regime": {
+        "zone_name": "COMPRESSION",
+        "primary_regimes": [
+          "COMPRESSION"
+        ]
+      },
+      "related_scorecard_or_governance_refs": [
+        "edge_factory/scorecards/edge_scorecards.json::MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT::COMPRESSION",
+        "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT::COMPRESSION"
+      ],
+      "allowed_next_stage": "GOVERNANCE_REVIEW_REENTRY",
+      "forbidden_next_stage_note": "No direct runtime mutation, no direct promotion, no direct suppression, no runtime bypass, and no authority elevation are allowed from E10 enrichment.",
+      "confidence_posture": "MODERATE",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release",
+      "enrichment_status": "ENRICHMENT_REENTRY_ELIGIBLE"
+    },
+    {
+      "enrichment_record_id": "ENRICH_002",
+      "input_origin": "EDGE_FACTORY_GOVERNANCE_AND_SCORECARD_STACK",
+      "input_type": "CURRENT_FAMILY_GOVERNANCE_SIGNAL",
+      "source_reference": "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT::EXPANSION_BREAKOUT",
+      "target_reentry_path": "GOVERNANCE_OUTCOME_TO_RESCOPING_REENTRY",
+      "enrichment_reason": "Current governance posture recommends tighter evidence or narrower scope before broader future usage.",
+      "related_material_ids": [
+        "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT"
+      ],
+      "related_zone_or_regime": {
+        "zone_name": "EXPANSION_BREAKOUT",
+        "primary_regimes": []
+      },
+      "related_scorecard_or_governance_refs": [
+        "edge_factory/scorecards/edge_scorecards.json::MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT::EXPANSION_BREAKOUT",
+        "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT::EXPANSION_BREAKOUT"
+      ],
+      "allowed_next_stage": "REINTAKE_OR_RESCOPING_REVIEW",
+      "forbidden_next_stage_note": "No direct runtime mutation, no direct promotion, no direct suppression, no runtime bypass, and no authority elevation are allowed from E10 enrichment.",
+      "confidence_posture": "MODERATE",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release",
+      "enrichment_status": "ENRICHMENT_READY_FOR_RESCOPING"
+    },
+    {
+      "enrichment_record_id": "ENRICH_003",
+      "input_origin": "EDGE_FACTORY_GOVERNANCE_AND_SCORECARD_STACK",
+      "input_type": "CURRENT_FAMILY_GOVERNANCE_SIGNAL",
+      "source_reference": "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION::EXPANSION_CONTINUATION",
+      "target_reentry_path": "SUPPRESSION_SIGNAL_TO_RESEARCH_OR_ARCHIVE_REENTRY",
+      "enrichment_reason": "Suppression pressure is visible and should re-enter the factory through bounded research/archive review rather than direct mutation.",
+      "related_material_ids": [
+        "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION"
+      ],
+      "related_zone_or_regime": {
+        "zone_name": "EXPANSION_CONTINUATION",
+        "primary_regimes": []
+      },
+      "related_scorecard_or_governance_refs": [
+        "edge_factory/scorecards/edge_scorecards.json::MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION::EXPANSION_CONTINUATION",
+        "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION::EXPANSION_CONTINUATION"
+      ],
+      "allowed_next_stage": "RESEARCH_REVIEW_OR_ARCHIVE_REENTRY",
+      "forbidden_next_stage_note": "No direct runtime mutation, no direct promotion, no direct suppression, no runtime bypass, and no authority elevation are allowed from E10 enrichment.",
+      "confidence_posture": "MODERATE",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation",
+      "enrichment_status": "ENRICHMENT_RESEARCH_ONLY"
+    },
+    {
+      "enrichment_record_id": "ENRICH_004",
+      "input_origin": "EDGE_FACTORY_GOVERNANCE_AND_SCORECARD_STACK",
+      "input_type": "CURRENT_FAMILY_GOVERNANCE_SIGNAL",
+      "source_reference": "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL::RANGE_MEAN_RECLAIM",
+      "target_reentry_path": "GOVERNANCE_OUTCOME_TO_RESCOPING_REENTRY",
+      "enrichment_reason": "Current governance posture recommends tighter evidence or narrower scope before broader future usage.",
+      "related_material_ids": [
+        "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL"
+      ],
+      "related_zone_or_regime": {
+        "zone_name": "RANGE_MEAN_RECLAIM",
+        "primary_regimes": []
+      },
+      "related_scorecard_or_governance_refs": [
+        "edge_factory/scorecards/edge_scorecards.json::MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL::RANGE_MEAN_RECLAIM",
+        "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL::RANGE_MEAN_RECLAIM"
+      ],
+      "allowed_next_stage": "REINTAKE_OR_RESCOPING_REVIEW",
+      "forbidden_next_stage_note": "No direct runtime mutation, no direct promotion, no direct suppression, no runtime bypass, and no authority elevation are allowed from E10 enrichment.",
+      "confidence_posture": "MODERATE",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal",
+      "enrichment_status": "ENRICHMENT_READY_FOR_RESCOPING"
+    },
+    {
+      "enrichment_record_id": "ENRICH_005",
+      "input_origin": "EDGE_FACTORY_GOVERNANCE_AND_SCORECARD_STACK",
+      "input_type": "CURRENT_FAMILY_GOVERNANCE_SIGNAL",
+      "source_reference": "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL::REVERSAL_EXHAUSTION",
+      "target_reentry_path": "SCORECARD_SIGNAL_TO_GOVERNANCE_REVIEW",
+      "enrichment_reason": "Evidence stack is coherent enough to justify later governance-side re-entry for deeper review and enrichment.",
+      "related_material_ids": [
+        "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL"
+      ],
+      "related_zone_or_regime": {
+        "zone_name": "REVERSAL_EXHAUSTION",
+        "primary_regimes": [
+          "TRANSITION"
+        ]
+      },
+      "related_scorecard_or_governance_refs": [
+        "edge_factory/scorecards/edge_scorecards.json::MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL::REVERSAL_EXHAUSTION",
+        "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL::REVERSAL_EXHAUSTION"
+      ],
+      "allowed_next_stage": "GOVERNANCE_REVIEW_REENTRY",
+      "forbidden_next_stage_note": "No direct runtime mutation, no direct promotion, no direct suppression, no runtime bypass, and no authority elevation are allowed from E10 enrichment.",
+      "confidence_posture": "MODERATE",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal",
+      "enrichment_status": "ENRICHMENT_REENTRY_ELIGIBLE"
+    },
+    {
+      "enrichment_record_id": "ENRICH_006",
+      "input_origin": "EDGE_FACTORY_GOVERNANCE_AND_SCORECARD_STACK",
+      "input_type": "CURRENT_FAMILY_GOVERNANCE_SIGNAL",
+      "source_reference": "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_MEAN_RECLAIM::RANGE_MEAN_RECLAIM",
+      "target_reentry_path": "SCORECARD_SIGNAL_TO_GOVERNANCE_REVIEW",
+      "enrichment_reason": "Evidence stack is coherent enough to justify later governance-side re-entry for deeper review and enrichment.",
+      "related_material_ids": [
+        "MAT_RUNTIME_FAMILY_MEAN_RECLAIM"
+      ],
+      "related_zone_or_regime": {
+        "zone_name": "RANGE_MEAN_RECLAIM",
+        "primary_regimes": [
+          "RANGE_BALANCED"
+        ]
+      },
+      "related_scorecard_or_governance_refs": [
+        "edge_factory/scorecards/edge_scorecards.json::MAT_RUNTIME_FAMILY_MEAN_RECLAIM::RANGE_MEAN_RECLAIM",
+        "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_MEAN_RECLAIM::RANGE_MEAN_RECLAIM"
+      ],
+      "allowed_next_stage": "GOVERNANCE_REVIEW_REENTRY",
+      "forbidden_next_stage_note": "No direct runtime mutation, no direct promotion, no direct suppression, no runtime bypass, and no authority elevation are allowed from E10 enrichment.",
+      "confidence_posture": "MODERATE",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade",
+      "enrichment_status": "ENRICHMENT_REENTRY_ELIGIBLE"
+    },
+    {
+      "enrichment_record_id": "ENRICH_007",
+      "input_origin": "EDGE_FACTORY_GOVERNANCE_AND_SCORECARD_STACK",
+      "input_type": "CURRENT_FAMILY_GOVERNANCE_SIGNAL",
+      "source_reference": "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_MEAN_RECLAIM::REVERSAL_EXHAUSTION",
+      "target_reentry_path": "GOVERNANCE_OUTCOME_TO_RESCOPING_REENTRY",
+      "enrichment_reason": "Current governance posture recommends tighter evidence or narrower scope before broader future usage.",
+      "related_material_ids": [
+        "MAT_RUNTIME_FAMILY_MEAN_RECLAIM"
+      ],
+      "related_zone_or_regime": {
+        "zone_name": "REVERSAL_EXHAUSTION",
+        "primary_regimes": []
+      },
+      "related_scorecard_or_governance_refs": [
+        "edge_factory/scorecards/edge_scorecards.json::MAT_RUNTIME_FAMILY_MEAN_RECLAIM::REVERSAL_EXHAUSTION",
+        "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_MEAN_RECLAIM::REVERSAL_EXHAUSTION"
+      ],
+      "allowed_next_stage": "REINTAKE_OR_RESCOPING_REVIEW",
+      "forbidden_next_stage_note": "No direct runtime mutation, no direct promotion, no direct suppression, no runtime bypass, and no authority elevation are allowed from E10 enrichment.",
+      "confidence_posture": "MODERATE",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade",
+      "enrichment_status": "ENRICHMENT_READY_FOR_RESCOPING"
+    },
+    {
+      "enrichment_record_id": "ENRICH_008",
+      "input_origin": "EDGE_FACTORY_GOVERNANCE_AND_SCORECARD_STACK",
+      "input_type": "CURRENT_FAMILY_GOVERNANCE_SIGNAL",
+      "source_reference": "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK::MICRO_RANGE_EXPANSION",
+      "target_reentry_path": "SUPPRESSION_SIGNAL_TO_RESEARCH_OR_ARCHIVE_REENTRY",
+      "enrichment_reason": "Suppression pressure is visible and should re-enter the factory through bounded research/archive review rather than direct mutation.",
+      "related_material_ids": [
+        "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK"
+      ],
+      "related_zone_or_regime": {
+        "zone_name": "MICRO_RANGE_EXPANSION",
+        "primary_regimes": []
+      },
+      "related_scorecard_or_governance_refs": [
+        "edge_factory/scorecards/edge_scorecards.json::MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK::MICRO_RANGE_EXPANSION",
+        "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK::MICRO_RANGE_EXPANSION"
+      ],
+      "allowed_next_stage": "RESEARCH_REVIEW_OR_ARCHIVE_REENTRY",
+      "forbidden_next_stage_note": "No direct runtime mutation, no direct promotion, no direct suppression, no runtime bypass, and no authority elevation are allowed from E10 enrichment.",
+      "confidence_posture": "MODERATE",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion",
+      "enrichment_status": "ENRICHMENT_REVIEW_REQUIRED"
+    },
+    {
+      "enrichment_record_id": "ENRICH_009",
+      "input_origin": "EDGE_FACTORY_GOVERNANCE_AND_SCORECARD_STACK",
+      "input_type": "CURRENT_FAMILY_GOVERNANCE_SIGNAL",
+      "source_reference": "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_TREND_CONTINUATION::EXPANSION_CONTINUATION",
+      "target_reentry_path": "GOVERNANCE_OUTCOME_TO_RESCOPING_REENTRY",
+      "enrichment_reason": "Current governance posture recommends tighter evidence or narrower scope before broader future usage.",
+      "related_material_ids": [
+        "MAT_RUNTIME_FAMILY_TREND_CONTINUATION"
+      ],
+      "related_zone_or_regime": {
+        "zone_name": "EXPANSION_CONTINUATION",
+        "primary_regimes": []
+      },
+      "related_scorecard_or_governance_refs": [
+        "edge_factory/scorecards/edge_scorecards.json::MAT_RUNTIME_FAMILY_TREND_CONTINUATION::EXPANSION_CONTINUATION",
+        "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_TREND_CONTINUATION::EXPANSION_CONTINUATION"
+      ],
+      "allowed_next_stage": "REINTAKE_OR_RESCOPING_REVIEW",
+      "forbidden_next_stage_note": "No direct runtime mutation, no direct promotion, no direct suppression, no runtime bypass, and no authority elevation are allowed from E10 enrichment.",
+      "confidence_posture": "MODERATE",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1",
+      "enrichment_status": "ENRICHMENT_READY_FOR_RESCOPING"
+    },
+    {
+      "enrichment_record_id": "ENRICH_010",
+      "input_origin": "EDGE_FACTORY_GOVERNANCE_AND_SCORECARD_STACK",
+      "input_type": "CURRENT_FAMILY_GOVERNANCE_SIGNAL",
+      "source_reference": "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_TREND_CONTINUATION::TREND_CONTINUATION",
+      "target_reentry_path": "INTERNAL_RUNTIME_FINDING_TO_ENRICHMENT_REENTRY",
+      "enrichment_reason": "Family remains maintainable but still benefits from continued non-mutative runtime evidence enrichment.",
+      "related_material_ids": [
+        "MAT_RUNTIME_FAMILY_TREND_CONTINUATION"
+      ],
+      "related_zone_or_regime": {
+        "zone_name": "TREND_CONTINUATION",
+        "primary_regimes": [
+          "TREND_UP",
+          "TREND_DOWN"
+        ]
+      },
+      "related_scorecard_or_governance_refs": [
+        "edge_factory/scorecards/edge_scorecards.json::MAT_RUNTIME_FAMILY_TREND_CONTINUATION::TREND_CONTINUATION",
+        "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_TREND_CONTINUATION::TREND_CONTINUATION"
+      ],
+      "allowed_next_stage": "RUNTIME_ACCOUNTING_REENTRY",
+      "forbidden_next_stage_note": "No direct runtime mutation, no direct promotion, no direct suppression, no runtime bypass, and no authority elevation are allowed from E10 enrichment.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1",
+      "enrichment_status": "ENRICHMENT_SIGNAL_REGISTERED"
+    },
+    {
+      "enrichment_record_id": "ENRICH_011",
+      "input_origin": "EDGE_FACTORY_GOVERNANCE_AND_SCORECARD_STACK",
+      "input_type": "CURRENT_FAMILY_GOVERNANCE_SIGNAL",
+      "source_reference": "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_TREND_CONTINUATION::TREND_PULLBACK",
+      "target_reentry_path": "GOVERNANCE_OUTCOME_TO_RESCOPING_REENTRY",
+      "enrichment_reason": "Current governance posture recommends tighter evidence or narrower scope before broader future usage.",
+      "related_material_ids": [
+        "MAT_RUNTIME_FAMILY_TREND_CONTINUATION"
+      ],
+      "related_zone_or_regime": {
+        "zone_name": "TREND_PULLBACK",
+        "primary_regimes": []
+      },
+      "related_scorecard_or_governance_refs": [
+        "edge_factory/scorecards/edge_scorecards.json::MAT_RUNTIME_FAMILY_TREND_CONTINUATION::TREND_PULLBACK",
+        "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_TREND_CONTINUATION::TREND_PULLBACK"
+      ],
+      "allowed_next_stage": "REINTAKE_OR_RESCOPING_REVIEW",
+      "forbidden_next_stage_note": "No direct runtime mutation, no direct promotion, no direct suppression, no runtime bypass, and no authority elevation are allowed from E10 enrichment.",
+      "confidence_posture": "MODERATE",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1",
+      "enrichment_status": "ENRICHMENT_READY_FOR_RESCOPING"
+    },
+    {
+      "enrichment_record_id": "ENRICH_012",
+      "input_origin": "EDGE_FACTORY_GOVERNANCE_AND_SCORECARD_STACK",
+      "input_type": "CURRENT_FAMILY_GOVERNANCE_SIGNAL",
+      "source_reference": "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION::TREND_PULLBACK",
+      "target_reentry_path": "SCORECARD_SIGNAL_TO_GOVERNANCE_REVIEW",
+      "enrichment_reason": "Evidence is not strong enough for clean advancement and requires additional review before any future rescoping.",
+      "related_material_ids": [
+        "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION"
+      ],
+      "related_zone_or_regime": {
+        "zone_name": "TREND_PULLBACK",
+        "primary_regimes": []
+      },
+      "related_scorecard_or_governance_refs": [
+        "edge_factory/scorecards/edge_scorecards.json::MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION::TREND_PULLBACK",
+        "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION::TREND_PULLBACK"
+      ],
+      "allowed_next_stage": "GOVERNANCE_REVIEW_REENTRY",
+      "forbidden_next_stage_note": "No direct runtime mutation, no direct promotion, no direct suppression, no runtime bypass, and no authority elevation are allowed from E10 enrichment.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1",
+      "enrichment_status": "ENRICHMENT_REVIEW_REQUIRED"
+    },
+    {
+      "enrichment_record_id": "ENRICH_013",
+      "input_origin": "EDGE_FACTORY_GOVERNANCE_AND_SCORECARD_STACK",
+      "input_type": "CURRENT_FAMILY_GOVERNANCE_SIGNAL",
+      "source_reference": "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_VOL_BREAKOUT::EXPANSION_BREAKOUT",
+      "target_reentry_path": "SUPPRESSION_SIGNAL_TO_RESEARCH_OR_ARCHIVE_REENTRY",
+      "enrichment_reason": "Suppression pressure is visible and should re-enter the factory through bounded research/archive review rather than direct mutation.",
+      "related_material_ids": [
+        "MAT_RUNTIME_FAMILY_VOL_BREAKOUT"
+      ],
+      "related_zone_or_regime": {
+        "zone_name": "EXPANSION_BREAKOUT",
+        "primary_regimes": []
+      },
+      "related_scorecard_or_governance_refs": [
+        "edge_factory/scorecards/edge_scorecards.json::MAT_RUNTIME_FAMILY_VOL_BREAKOUT::EXPANSION_BREAKOUT",
+        "edge_factory/governance/edge_governance_map.json::MAT_RUNTIME_FAMILY_VOL_BREAKOUT::EXPANSION_BREAKOUT"
+      ],
+      "allowed_next_stage": "RESEARCH_REVIEW_OR_ARCHIVE_REENTRY",
+      "forbidden_next_stage_note": "No direct runtime mutation, no direct promotion, no direct suppression, no runtime bypass, and no authority elevation are allowed from E10 enrichment.",
+      "confidence_posture": "MODERATE",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout",
+      "enrichment_status": "ENRICHMENT_REVIEW_REQUIRED"
+    },
+    {
+      "enrichment_record_id": "ENRICH_TEMPLATE_MARKET_NATIVE_001",
+      "input_origin": "EDGE_FACTORY_MARKET_NATIVE_LAYER",
+      "input_type": "NEW_MARKET_NATIVE_FINDING",
+      "source_reference": "edge_factory/market_native/market_native_objects.json::TEMPLATE_NEW_MARKET_NATIVE_FINDING",
+      "target_reentry_path": "MARKET_NATIVE_FINDING_TO_DECOMPOSITION_REENTRY",
+      "enrichment_reason": "New market-native finding should re-enter through decomposition rather than bypass the factory.",
+      "related_material_ids": [],
+      "related_zone_or_regime": {
+        "zone_name": null,
+        "primary_regimes": []
+      },
+      "related_scorecard_or_governance_refs": [],
+      "allowed_next_stage": "DECOMPOSITION_REENTRY",
+      "forbidden_next_stage_note": "No direct runtime activation or direct canon admission from market-native enrichment signals.",
+      "confidence_posture": "LOW",
+      "lineage_reference": "E2 market-native intelligence layer template path",
+      "enrichment_status": "ENRICHMENT_REENTRY_ELIGIBLE"
+    },
+    {
+      "enrichment_record_id": "ENRICH_TEMPLATE_RAW_SOURCE_001",
+      "input_origin": "NEW_EXTERNAL_OR_INTERNAL_RAW_SOURCE",
+      "input_type": "RAW_SOURCE_REGISTRATION_SIGNAL",
+      "source_reference": "edge_factory/registry/source_registry.json::TEMPLATE_RAW_SOURCE_REENTRY",
+      "target_reentry_path": "RAW_SOURCE_TO_INTAKE_REENTRY",
+      "enrichment_reason": "New raw source must re-enter through the intake gate rather than bypass registration.",
+      "related_material_ids": [],
+      "related_zone_or_regime": {
+        "zone_name": null,
+        "primary_regimes": []
+      },
+      "related_scorecard_or_governance_refs": [],
+      "allowed_next_stage": "INTAKE_REENTRY",
+      "forbidden_next_stage_note": "No direct decomposition bypass, no direct promotion, and no direct runtime export.",
+      "confidence_posture": "LOW",
+      "lineage_reference": "E0 intake architecture template path",
+      "enrichment_status": "ENRICHMENT_READY_FOR_REINTAKE"
+    },
+    {
+      "enrichment_record_id": "ENRICH_TEMPLATE_BOUNDARY_BLOCK_001",
+      "input_origin": "RUNTIME_EVIDENCE_OUTSIDE_ALLOWED_REENTRY",
+      "input_type": "FORBIDDEN_DIRECT_MUTATION_ATTEMPT",
+      "source_reference": "edge_factory/enrichment/boundary_model::FORBIDDEN_PATH_TEMPLATE",
+      "target_reentry_path": "RUNTIME_EVIDENCE_TO_DIRECT_RUNTIME_MUTATION",
+      "enrichment_reason": "Template blocked example preserved to make forbidden loop paths explicit and auditable.",
+      "related_material_ids": [],
+      "related_zone_or_regime": {
+        "zone_name": null,
+        "primary_regimes": []
+      },
+      "related_scorecard_or_governance_refs": [],
+      "allowed_next_stage": "NONE_BLOCKED_BY_BOUNDARY",
+      "forbidden_next_stage_note": "This path is forbidden because it would bypass governance and mutate runtime directly.",
+      "confidence_posture": "HIGH",
+      "lineage_reference": "E10 forbidden loop path boundary template",
+      "enrichment_status": "ENRICHMENT_BLOCKED_BY_BOUNDARY"
+    }
+  ],
+  "enrichment_boundary_note": "E10 defines controlled re-entry only. No record here can directly mutate runtime, elevate authority, or bypass factory stages."
+}

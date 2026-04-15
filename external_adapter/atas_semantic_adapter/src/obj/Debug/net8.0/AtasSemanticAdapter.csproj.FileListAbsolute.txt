@@ -1,0 +1,14 @@
+C:\Users\INFINTY GROUP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\AI\external_adapter\atas_semantic_adapter\src\bin\Debug\net8.0\AtasSemanticAdapter.exe
+C:\Users\INFINTY GROUP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\AI\external_adapter\atas_semantic_adapter\src\bin\Debug\net8.0\AtasSemanticAdapter.deps.json
+C:\Users\INFINTY GROUP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\AI\external_adapter\atas_semantic_adapter\src\bin\Debug\net8.0\AtasSemanticAdapter.runtimeconfig.json
+C:\Users\INFINTY GROUP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\AI\external_adapter\atas_semantic_adapter\src\bin\Debug\net8.0\AtasSemanticAdapter.dll
+C:\Users\INFINTY GROUP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\AI\external_adapter\atas_semantic_adapter\src\bin\Debug\net8.0\AtasSemanticAdapter.pdb
+C:\Users\INFINTY GROUP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\AI\external_adapter\atas_semantic_adapter\src\obj\Debug\net8.0\AtasSemanticAdapter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\INFINTY GROUP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\AI\external_adapter\atas_semantic_adapter\src\obj\Debug\net8.0\AtasSemanticAdapter.AssemblyInfoInputs.cache
+C:\Users\INFINTY GROUP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\AI\external_adapter\atas_semantic_adapter\src\obj\Debug\net8.0\AtasSemanticAdapter.AssemblyInfo.cs
+C:\Users\INFINTY GROUP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\AI\external_adapter\atas_semantic_adapter\src\obj\Debug\net8.0\AtasSemanticAdapter.csproj.CoreCompileInputs.cache
+C:\Users\INFINTY GROUP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\AI\external_adapter\atas_semantic_adapter\src\obj\Debug\net8.0\AtasSemanticAdapter.dll
+C:\Users\INFINTY GROUP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\AI\external_adapter\atas_semantic_adapter\src\obj\Debug\net8.0\refint\AtasSemanticAdapter.dll
+C:\Users\INFINTY GROUP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\AI\external_adapter\atas_semantic_adapter\src\obj\Debug\net8.0\AtasSemanticAdapter.pdb
+C:\Users\INFINTY GROUP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\AI\external_adapter\atas_semantic_adapter\src\obj\Debug\net8.0\AtasSemanticAdapter.genruntimeconfig.cache
+C:\Users\INFINTY GROUP\AppData\Roaming\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\AI\external_adapter\atas_semantic_adapter\src\obj\Debug\net8.0\ref\AtasSemanticAdapter.dll

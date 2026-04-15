@@ -1,0 +1,17 @@
+{
+  "schema_version": "ATAS_SYMBOL_MAP_V1",
+  "mappings": [
+    {
+      "source_symbol": "GC",
+      "execution_symbol": "XAUUSD"
+    },
+    {
+      "source_symbol": "XAUUSD",
+      "execution_symbol": "XAUUSD"
+    },
+    {
+      "source_symbol": "EURUSD",
+      "execution_symbol": "EURUSD"
+    }
+  ]
+}

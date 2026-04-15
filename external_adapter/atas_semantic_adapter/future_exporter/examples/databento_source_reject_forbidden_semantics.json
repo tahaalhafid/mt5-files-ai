@@ -1,0 +1,31 @@
+{
+  "schema_version": "DATABENTO_SOURCE_ENVELOPE_V1",
+  "source_packet_id": "db_src_forbidden_001",
+  "source_mode": "FILE_OR_PLACEHOLDER",
+  "source_symbol": "XAUUSD",
+  "execution_symbol": "XAUUSD",
+  "event_time": "2026-04-07T08:12:00Z",
+  "created_time": "2026-04-07T08:12:01Z",
+  "fresh_until": "2026-04-07T08:15:01Z",
+  "source_health": "HEALTHY",
+  "data_quality_state": "HIGH",
+  "packet_confidence": 0.74,
+  "trace_id": "DB_TRACE_FORBID_001",
+  "market_state": {
+    "session_context": "LONDON",
+    "mid_price": 3233.2,
+    "spread_ticks": 5.0,
+    "trade_intensity_state": "ELEVATED",
+    "book_pressure_state": "BUY_PRESSURE",
+    "volatility_state": "MODERATE",
+    "liquidity_state": "STABLE"
+  },
+  "book_trade_state": {
+    "best_bid_price": 3233.18,
+    "best_ask_price": 3233.23,
+    "last_trade_price": 3233.2,
+    "last_trade_size": 1.7,
+    "rolling_volume_hint": 190.2
+  },
+  "buy_intent": "FORBIDDEN_EXAMPLE"
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "ATAS_SEMANTIC_SOURCE_ENVELOPE_V1",
+  "source_packet_id": "atas_sem_min_001",
+  "source_mode": "FILE_OR_PLACEHOLDER",
+  "source_symbol": "XAUUSD",
+  "execution_symbol": "XAUUSD",
+  "event_time": "2026-04-07T08:40:00Z",
+  "created_time": "2026-04-07T08:40:02Z",
+  "fresh_until": "2026-04-07T08:43:02Z",
+  "source_health": "HEALTHY",
+  "data_quality_state": "MEDIUM",
+  "packet_confidence": 0.64,
+  "trace_id": "ATAS_SEM_TRACE_MIN_001",
+  "auto_promote_to_primary": false,
+  "semantic_behavior_tags": [
+    "ABSORPTION_PRESENT",
+    "LOCAL_RECLAIM_ATTEMPT"
+  ],
+  "microstructure_interpretation": {
+    "liquidity_sweep_state": "NONE",
+    "absorption_state": "MILD_BUY",
+    "delta_bias_state": "SLIGHT_POSITIVE",
+    "imbalance_state": "BALANCED",
+    "continuation_exhaustion_hint": "NEUTRAL"
+  },
+  "level_behavior_evidence": [
+    {
+      "level_price": 3230.8,
+      "level_side_candidate": "SUPPORT_CANDIDATE",
+      "level_class": "INTRADAY",
+      "level_origin": "ATAS_SEMANTIC_BRANCH",
+      "session_context": "LONDON",
+      "absorption_strength": 0.58,
+      "sweep_detected": false,
+      "reclaim_confirmed": true,
+      "imbalance_ratio": 1.08,
+      "delta_divergence_state": "NONE",
+      "exhaustion_hint": "NONE",
+      "touch_count_local": 2,
+      "reaction_strength": 0.62,
+      "stability_score": 0.65,
+      "fresh_until": "2026-04-07T08:43:00Z",
+      "invalidation_distance_ticks": 18.0,
+      "candidate_role": "WATCHLIST",
+      "market_behavior_tag": "LOCAL_REJECTION"
+    }
+  ]
+}
+

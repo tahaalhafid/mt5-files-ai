@@ -1,0 +1,691 @@
+{
+  "artifact_role": "EDGE_SCORECARDS_STORE",
+  "artifact_authority_class": "AUTHORITATIVE_EDGE_FACTORY_SCORECARD_STORE",
+  "edge_scorecards_version": "E8_EDGE_SCORECARDS_V1",
+  "phase_id": "E8",
+  "scorecard_status_classes": [
+    "SCORECARD_PLACEHOLDER_ONLY",
+    "SCORECARD_READY_FOR_RUNTIME_FEED",
+    "SCORECARD_RUNTIME_FEED_PENDING",
+    "SCORECARD_ACTIVE_ACCOUNTING_READY",
+    "SCORECARD_REVIEW_SIGNAL_PRESENT"
+  ],
+  "health_posture_classes": [
+    "HEALTH_STRONG",
+    "HEALTH_STABLE",
+    "HEALTH_MIXED",
+    "HEALTH_FRAGILE",
+    "HEALTH_UNPROVEN"
+  ],
+  "deterioration_posture_classes": [
+    "DETERIORATION_NONE_VISIBLE",
+    "DETERIORATION_EARLY_SIGNAL",
+    "DETERIORATION_REPEAT_SIGNAL",
+    "DETERIORATION_MATERIAL",
+    "DETERIORATION_UNKNOWN"
+  ],
+  "tracked_metric_catalog": {
+    "attempts": {
+      "metric_purpose": "Count decision attempts routed toward the family/zone context.",
+      "metric_status": "PLACEHOLDER_PENDING_RUNTIME_MEASUREMENT"
+    },
+    "candidates": {
+      "metric_purpose": "Count structurally/timing-compatible candidates before execution.",
+      "metric_status": "PLACEHOLDER_PENDING_RUNTIME_MEASUREMENT"
+    },
+    "executions": {
+      "metric_purpose": "Count actual executions attributable to the family context.",
+      "metric_status": "PLACEHOLDER_PENDING_RUNTIME_MEASUREMENT"
+    },
+    "rejects": {
+      "metric_purpose": "Track rejected opportunities and rejection reasons.",
+      "metric_status": "PLACEHOLDER_PENDING_RUNTIME_MEASUREMENT"
+    },
+    "holds": {
+      "metric_purpose": "Track holds/deferments and hold-pressure concentration.",
+      "metric_status": "PLACEHOLDER_PENDING_RUNTIME_MEASUREMENT"
+    },
+    "win_loss_outcomes": {
+      "metric_purpose": "Track realized win/loss outcome distribution.",
+      "metric_status": "PLACEHOLDER_PENDING_RUNTIME_MEASUREMENT"
+    },
+    "expectancy": {
+      "metric_purpose": "Measure family-level expectancy after sufficient runtime feed exists.",
+      "metric_status": "PLACEHOLDER_PENDING_RUNTIME_MEASUREMENT"
+    },
+    "mae": {
+      "metric_purpose": "Track maximum adverse excursion by family/context.",
+      "metric_status": "PLACEHOLDER_PENDING_RUNTIME_MEASUREMENT"
+    },
+    "mfe": {
+      "metric_purpose": "Track maximum favorable excursion by family/context.",
+      "metric_status": "PLACEHOLDER_PENDING_RUNTIME_MEASUREMENT"
+    },
+    "regime_fit_quality": {
+      "metric_purpose": "Assess whether realized outcomes align with mapped regime posture.",
+      "metric_status": "QUALITATIVE_REVIEW_REQUIRED"
+    },
+    "session_fit_quality": {
+      "metric_purpose": "Assess whether family performance concentrates by session behavior.",
+      "metric_status": "PLACEHOLDER_PENDING_RUNTIME_MEASUREMENT"
+    },
+    "deterioration_signal": {
+      "metric_purpose": "Surface repeat weakness or declining quality over time.",
+      "metric_status": "QUALITATIVE_REVIEW_REQUIRED"
+    },
+    "suppression_pressure": {
+      "metric_purpose": "Track whether holds/rejects/suppressive posture may be rising.",
+      "metric_status": "QUALITATIVE_REVIEW_REQUIRED"
+    },
+    "overblocking_risk": {
+      "metric_purpose": "Track whether later suppression may be too restrictive relative to quality.",
+      "metric_status": "QUALITATIVE_REVIEW_REQUIRED"
+    },
+    "execution_quality_interaction": {
+      "metric_purpose": "Track interaction between family edge quality and execution-quality drag.",
+      "metric_status": "QUALITATIVE_REVIEW_REQUIRED"
+    }
+  },
+  "family_scorecards": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "current_canon_class": "CORE_CANON",
+      "zone_name": "COMPRESSION",
+      "primary_regimes": [
+        "COMPRESSION"
+      ],
+      "secondary_regimes": [
+        "TRANSITION"
+      ],
+      "conditional_regimes": [
+        "RANGE_BALANCED",
+        "EXPANSION"
+      ],
+      "suppressed_regimes": [
+        "NO_TRADE",
+        "UNKNOWN"
+      ],
+      "trigger_archetype": "COMPRESSION_RELEASE",
+      "invalidation_family": "RELEASE_ACCEPTANCE_FAILURE",
+      "exit_family": "BREAKOUT_STAGING_EXIT",
+      "scorecard_status": "SCORECARD_ACTIVE_ACCOUNTING_READY",
+      "accounting_window_note": "E8 defines family scorecards for later rolling runtime accounting only. No live scoring is activated in this phase.",
+      "tracked_metrics": [
+        "attempts",
+        "candidates",
+        "executions",
+        "rejects",
+        "holds",
+        "win_loss_outcomes",
+        "expectancy",
+        "mae",
+        "mfe",
+        "regime_fit_quality",
+        "session_fit_quality",
+        "deterioration_signal",
+        "suppression_pressure",
+        "overblocking_risk",
+        "execution_quality_interaction"
+      ],
+      "health_posture": "HEALTH_STABLE",
+      "deterioration_posture": "DETERIORATION_UNKNOWN",
+      "suppression_pressure_note": "Suppression pressure should remain visible where geometry crowding or failure-to-expand repeatedly degrades otherwise attractive triggers.",
+      "overfit_or_noise_note": "No special overfit/noise claim yet; later runtime feed should validate whether family-specific behavior remains distinct from generic edge labeling.",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "current_canon_class": "CORE_CANON",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "primary_regimes": [],
+      "secondary_regimes": [
+        "EXPANSION"
+      ],
+      "conditional_regimes": [
+        "TREND_UP",
+        "TREND_DOWN"
+      ],
+      "suppressed_regimes": [
+        "RANGE_DIRTY",
+        "NO_TRADE",
+        "UNKNOWN"
+      ],
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "invalidation_family": "RELEASE_ACCEPTANCE_FAILURE",
+      "exit_family": "BREAKOUT_STAGING_EXIT",
+      "scorecard_status": "SCORECARD_READY_FOR_RUNTIME_FEED",
+      "accounting_window_note": "E8 defines family scorecards for later rolling runtime accounting only. No live scoring is activated in this phase.",
+      "tracked_metrics": [
+        "attempts",
+        "candidates",
+        "executions",
+        "rejects",
+        "holds",
+        "win_loss_outcomes",
+        "expectancy",
+        "mae",
+        "mfe",
+        "regime_fit_quality",
+        "session_fit_quality",
+        "deterioration_signal",
+        "suppression_pressure",
+        "overblocking_risk",
+        "execution_quality_interaction"
+      ],
+      "health_posture": "HEALTH_MIXED",
+      "deterioration_posture": "DETERIORATION_UNKNOWN",
+      "suppression_pressure_note": "Suppression pressure should remain visible where geometry crowding or failure-to-expand repeatedly degrades otherwise attractive triggers.",
+      "overfit_or_noise_note": "No special overfit/noise claim yet; later runtime feed should validate whether family-specific behavior remains distinct from generic edge labeling.",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "primary_regimes": [],
+      "secondary_regimes": [
+        "EXPANSION"
+      ],
+      "conditional_regimes": [
+        "TREND_UP",
+        "TREND_DOWN"
+      ],
+      "suppressed_regimes": [
+        "RANGE_BALANCED",
+        "RANGE_DIRTY",
+        "NO_TRADE",
+        "UNKNOWN"
+      ],
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "invalidation_family": "POST_DISPLACEMENT_REENTRY_FAILURE",
+      "exit_family": "POST_DISPLACEMENT_HOLD_EXIT",
+      "scorecard_status": "SCORECARD_REVIEW_SIGNAL_PRESENT",
+      "accounting_window_note": "E8 defines family scorecards for later rolling runtime accounting only. No live scoring is activated in this phase.",
+      "tracked_metrics": [
+        "attempts",
+        "candidates",
+        "executions",
+        "rejects",
+        "holds",
+        "win_loss_outcomes",
+        "expectancy",
+        "mae",
+        "mfe",
+        "regime_fit_quality",
+        "session_fit_quality",
+        "deterioration_signal",
+        "suppression_pressure",
+        "overblocking_risk",
+        "execution_quality_interaction"
+      ],
+      "health_posture": "HEALTH_FRAGILE",
+      "deterioration_posture": "DETERIORATION_UNKNOWN",
+      "suppression_pressure_note": "Suppression pressure should remain visible where geometry crowding or failure-to-expand repeatedly degrades otherwise attractive triggers.",
+      "overfit_or_noise_note": "Later accounting should test whether attractive structural descriptions are masking low specificity, noisy confirmation, or unstable path quality.",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "current_canon_class": "CORE_CANON",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "primary_regimes": [],
+      "secondary_regimes": [
+        "RANGE_BALANCED"
+      ],
+      "conditional_regimes": [
+        "RANGE_DIRTY"
+      ],
+      "suppressed_regimes": [
+        "EXPANSION",
+        "NO_TRADE",
+        "UNKNOWN"
+      ],
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "invalidation_family": "SWEEP_RECLAIM_THESIS_FAILURE",
+      "exit_family": "ROTATION_REVERSION_EXIT",
+      "scorecard_status": "SCORECARD_READY_FOR_RUNTIME_FEED",
+      "accounting_window_note": "E8 defines family scorecards for later rolling runtime accounting only. No live scoring is activated in this phase.",
+      "tracked_metrics": [
+        "attempts",
+        "candidates",
+        "executions",
+        "rejects",
+        "holds",
+        "win_loss_outcomes",
+        "expectancy",
+        "mae",
+        "mfe",
+        "regime_fit_quality",
+        "session_fit_quality",
+        "deterioration_signal",
+        "suppression_pressure",
+        "overblocking_risk",
+        "execution_quality_interaction"
+      ],
+      "health_posture": "HEALTH_MIXED",
+      "deterioration_posture": "DETERIORATION_UNKNOWN",
+      "suppression_pressure_note": "Suppression pressure should be tracked later, but current architecture suggests moderate pressure rather than immediate structural suppression.",
+      "overfit_or_noise_note": "No special overfit/noise claim yet; later runtime feed should validate whether family-specific behavior remains distinct from generic edge labeling.",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "current_canon_class": "CORE_CANON",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "primary_regimes": [
+        "TRANSITION"
+      ],
+      "secondary_regimes": [
+        "RANGE_DIRTY"
+      ],
+      "conditional_regimes": [
+        "TREND_UP",
+        "TREND_DOWN",
+        "RANGE_BALANCED"
+      ],
+      "suppressed_regimes": [
+        "EXPANSION",
+        "NO_TRADE",
+        "UNKNOWN"
+      ],
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "invalidation_family": "SWEEP_RECLAIM_THESIS_FAILURE",
+      "exit_family": "ROTATION_REVERSION_EXIT",
+      "scorecard_status": "SCORECARD_ACTIVE_ACCOUNTING_READY",
+      "accounting_window_note": "E8 defines family scorecards for later rolling runtime accounting only. No live scoring is activated in this phase.",
+      "tracked_metrics": [
+        "attempts",
+        "candidates",
+        "executions",
+        "rejects",
+        "holds",
+        "win_loss_outcomes",
+        "expectancy",
+        "mae",
+        "mfe",
+        "regime_fit_quality",
+        "session_fit_quality",
+        "deterioration_signal",
+        "suppression_pressure",
+        "overblocking_risk",
+        "execution_quality_interaction"
+      ],
+      "health_posture": "HEALTH_STABLE",
+      "deterioration_posture": "DETERIORATION_UNKNOWN",
+      "suppression_pressure_note": "Suppression pressure should be tracked later, but current architecture suggests moderate pressure rather than immediate structural suppression.",
+      "overfit_or_noise_note": "No special overfit/noise claim yet; later runtime feed should validate whether family-specific behavior remains distinct from generic edge labeling.",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "current_canon_class": "CORE_CANON",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "primary_regimes": [
+        "RANGE_BALANCED"
+      ],
+      "secondary_regimes": [
+        "RANGE_DIRTY"
+      ],
+      "conditional_regimes": [
+        "COMPRESSION",
+        "TRANSITION"
+      ],
+      "suppressed_regimes": [
+        "EXPANSION",
+        "NO_TRADE",
+        "UNKNOWN"
+      ],
+      "trigger_archetype": "RANGE_EDGE_REJECTION",
+      "invalidation_family": "EDGE_REJECTION_RECLAIM_LOSS",
+      "exit_family": "ROTATION_REVERSION_EXIT",
+      "scorecard_status": "SCORECARD_ACTIVE_ACCOUNTING_READY",
+      "accounting_window_note": "E8 defines family scorecards for later rolling runtime accounting only. No live scoring is activated in this phase.",
+      "tracked_metrics": [
+        "attempts",
+        "candidates",
+        "executions",
+        "rejects",
+        "holds",
+        "win_loss_outcomes",
+        "expectancy",
+        "mae",
+        "mfe",
+        "regime_fit_quality",
+        "session_fit_quality",
+        "deterioration_signal",
+        "suppression_pressure",
+        "overblocking_risk",
+        "execution_quality_interaction"
+      ],
+      "health_posture": "HEALTH_STABLE",
+      "deterioration_posture": "DETERIORATION_UNKNOWN",
+      "suppression_pressure_note": "Suppression pressure should be tracked later, but current architecture suggests moderate pressure rather than immediate structural suppression.",
+      "overfit_or_noise_note": "No special overfit/noise claim yet; later runtime feed should validate whether family-specific behavior remains distinct from generic edge labeling.",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "current_canon_class": "CORE_CANON",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "primary_regimes": [],
+      "secondary_regimes": [
+        "TRANSITION"
+      ],
+      "conditional_regimes": [
+        "RANGE_DIRTY"
+      ],
+      "suppressed_regimes": [
+        "EXPANSION",
+        "NO_TRADE",
+        "UNKNOWN"
+      ],
+      "trigger_archetype": "FAILED_BREAK_RETURN",
+      "invalidation_family": "EDGE_REJECTION_RECLAIM_LOSS",
+      "exit_family": "ROTATION_REVERSION_EXIT",
+      "scorecard_status": "SCORECARD_READY_FOR_RUNTIME_FEED",
+      "accounting_window_note": "E8 defines family scorecards for later rolling runtime accounting only. No live scoring is activated in this phase.",
+      "tracked_metrics": [
+        "attempts",
+        "candidates",
+        "executions",
+        "rejects",
+        "holds",
+        "win_loss_outcomes",
+        "expectancy",
+        "mae",
+        "mfe",
+        "regime_fit_quality",
+        "session_fit_quality",
+        "deterioration_signal",
+        "suppression_pressure",
+        "overblocking_risk",
+        "execution_quality_interaction"
+      ],
+      "health_posture": "HEALTH_MIXED",
+      "deterioration_posture": "DETERIORATION_UNKNOWN",
+      "suppression_pressure_note": "Suppression pressure should be tracked later, but current architecture suggests moderate pressure rather than immediate structural suppression.",
+      "overfit_or_noise_note": "No special overfit/noise claim yet; later runtime feed should validate whether family-specific behavior remains distinct from generic edge labeling.",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "primary_regimes": [],
+      "secondary_regimes": [],
+      "conditional_regimes": [
+        "COMPRESSION"
+      ],
+      "suppressed_regimes": [
+        "NO_TRADE",
+        "UNKNOWN"
+      ],
+      "trigger_archetype": "MICRO_EXPANSION_RELEASE",
+      "invalidation_family": "MICRO_RELEASE_FAILURE",
+      "exit_family": "MICRO_EXPANSION_FAST_EXIT",
+      "scorecard_status": "SCORECARD_REVIEW_SIGNAL_PRESENT",
+      "accounting_window_note": "E8 defines family scorecards for later rolling runtime accounting only. No live scoring is activated in this phase.",
+      "tracked_metrics": [
+        "attempts",
+        "candidates",
+        "executions",
+        "rejects",
+        "holds",
+        "win_loss_outcomes",
+        "expectancy",
+        "mae",
+        "mfe",
+        "regime_fit_quality",
+        "session_fit_quality",
+        "deterioration_signal",
+        "suppression_pressure",
+        "overblocking_risk",
+        "execution_quality_interaction"
+      ],
+      "health_posture": "HEALTH_FRAGILE",
+      "deterioration_posture": "DETERIORATION_UNKNOWN",
+      "suppression_pressure_note": "Suppression pressure may rise quickly because the family currently depends on conditional/weak-fit posture rather than clear allowed-primary placement.",
+      "overfit_or_noise_note": "Later accounting should test whether attractive structural descriptions are masking low specificity, noisy confirmation, or unstable path quality.",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "current_canon_class": "CORE_CANON",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "primary_regimes": [],
+      "secondary_regimes": [
+        "EXPANSION"
+      ],
+      "conditional_regimes": [
+        "TREND_UP",
+        "TREND_DOWN"
+      ],
+      "suppressed_regimes": [
+        "RANGE_BALANCED",
+        "RANGE_DIRTY",
+        "NO_TRADE",
+        "UNKNOWN"
+      ],
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "exit_family": "STRUCTURAL_CONTINUATION_EXIT",
+      "scorecard_status": "SCORECARD_READY_FOR_RUNTIME_FEED",
+      "accounting_window_note": "E8 defines family scorecards for later rolling runtime accounting only. No live scoring is activated in this phase.",
+      "tracked_metrics": [
+        "attempts",
+        "candidates",
+        "executions",
+        "rejects",
+        "holds",
+        "win_loss_outcomes",
+        "expectancy",
+        "mae",
+        "mfe",
+        "regime_fit_quality",
+        "session_fit_quality",
+        "deterioration_signal",
+        "suppression_pressure",
+        "overblocking_risk",
+        "execution_quality_interaction"
+      ],
+      "health_posture": "HEALTH_MIXED",
+      "deterioration_posture": "DETERIORATION_UNKNOWN",
+      "suppression_pressure_note": "Suppression pressure should remain visible where geometry crowding or failure-to-expand repeatedly degrades otherwise attractive triggers.",
+      "overfit_or_noise_note": "Later accounting must ensure the family does not drift into generic confirmation/profit-taking behavior without preserving thesis-specific edge structure.",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "current_canon_class": "CORE_CANON",
+      "zone_name": "TREND_CONTINUATION",
+      "primary_regimes": [
+        "TREND_UP",
+        "TREND_DOWN"
+      ],
+      "secondary_regimes": [
+        "EXPANSION"
+      ],
+      "conditional_regimes": [
+        "TRANSITION"
+      ],
+      "suppressed_regimes": [
+        "RANGE_BALANCED",
+        "RANGE_DIRTY",
+        "NO_TRADE",
+        "UNKNOWN"
+      ],
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "exit_family": "STRUCTURAL_CONTINUATION_EXIT",
+      "scorecard_status": "SCORECARD_ACTIVE_ACCOUNTING_READY",
+      "accounting_window_note": "E8 defines family scorecards for later rolling runtime accounting only. No live scoring is activated in this phase.",
+      "tracked_metrics": [
+        "attempts",
+        "candidates",
+        "executions",
+        "rejects",
+        "holds",
+        "win_loss_outcomes",
+        "expectancy",
+        "mae",
+        "mfe",
+        "regime_fit_quality",
+        "session_fit_quality",
+        "deterioration_signal",
+        "suppression_pressure",
+        "overblocking_risk",
+        "execution_quality_interaction"
+      ],
+      "health_posture": "HEALTH_STABLE",
+      "deterioration_posture": "DETERIORATION_UNKNOWN",
+      "suppression_pressure_note": "Suppression pressure should remain visible where geometry crowding or failure-to-expand repeatedly degrades otherwise attractive triggers.",
+      "overfit_or_noise_note": "Later accounting must ensure the family does not drift into generic confirmation/profit-taking behavior without preserving thesis-specific edge structure.",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "current_canon_class": "CORE_CANON",
+      "zone_name": "TREND_PULLBACK",
+      "primary_regimes": [],
+      "secondary_regimes": [],
+      "conditional_regimes": [
+        "TREND_UP",
+        "TREND_DOWN"
+      ],
+      "suppressed_regimes": [
+        "RANGE_DIRTY",
+        "NO_TRADE",
+        "UNKNOWN"
+      ],
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "exit_family": "STRUCTURAL_CONTINUATION_EXIT",
+      "scorecard_status": "SCORECARD_READY_FOR_RUNTIME_FEED",
+      "accounting_window_note": "E8 defines family scorecards for later rolling runtime accounting only. No live scoring is activated in this phase.",
+      "tracked_metrics": [
+        "attempts",
+        "candidates",
+        "executions",
+        "rejects",
+        "holds",
+        "win_loss_outcomes",
+        "expectancy",
+        "mae",
+        "mfe",
+        "regime_fit_quality",
+        "session_fit_quality",
+        "deterioration_signal",
+        "suppression_pressure",
+        "overblocking_risk",
+        "execution_quality_interaction"
+      ],
+      "health_posture": "HEALTH_MIXED",
+      "deterioration_posture": "DETERIORATION_UNKNOWN",
+      "suppression_pressure_note": "Suppression pressure may rise quickly because the family currently depends on conditional/weak-fit posture rather than clear allowed-primary placement.",
+      "overfit_or_noise_note": "Later accounting must ensure the family does not drift into generic confirmation/profit-taking behavior without preserving thesis-specific edge structure.",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "zone_name": "TREND_PULLBACK",
+      "primary_regimes": [],
+      "secondary_regimes": [],
+      "conditional_regimes": [
+        "TREND_UP",
+        "TREND_DOWN"
+      ],
+      "suppressed_regimes": [
+        "RANGE_DIRTY",
+        "NO_TRADE",
+        "UNKNOWN"
+      ],
+      "trigger_archetype": "PULLBACK_HOLD_THEN_EXPAND",
+      "invalidation_family": "PULLBACK_HOLD_FAILURE",
+      "exit_family": "STRUCTURAL_CONTINUATION_EXIT",
+      "scorecard_status": "SCORECARD_RUNTIME_FEED_PENDING",
+      "accounting_window_note": "E8 defines family scorecards for later rolling runtime accounting only. No live scoring is activated in this phase.",
+      "tracked_metrics": [
+        "attempts",
+        "candidates",
+        "executions",
+        "rejects",
+        "holds",
+        "win_loss_outcomes",
+        "expectancy",
+        "mae",
+        "mfe",
+        "regime_fit_quality",
+        "session_fit_quality",
+        "deterioration_signal",
+        "suppression_pressure",
+        "overblocking_risk",
+        "execution_quality_interaction"
+      ],
+      "health_posture": "HEALTH_UNPROVEN",
+      "deterioration_posture": "DETERIORATION_UNKNOWN",
+      "suppression_pressure_note": "Suppression pressure may rise quickly because the family currently depends on conditional/weak-fit posture rather than clear allowed-primary placement.",
+      "overfit_or_noise_note": "No special overfit/noise claim yet; later runtime feed should validate whether family-specific behavior remains distinct from generic edge labeling.",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "primary_regimes": [],
+      "secondary_regimes": [
+        "EXPANSION"
+      ],
+      "conditional_regimes": [
+        "TREND_UP",
+        "TREND_DOWN"
+      ],
+      "suppressed_regimes": [
+        "RANGE_DIRTY",
+        "NO_TRADE",
+        "UNKNOWN"
+      ],
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "invalidation_family": "BREAKOUT_ACCEPTANCE_FAILURE",
+      "exit_family": "BREAKOUT_STAGING_EXIT",
+      "scorecard_status": "SCORECARD_REVIEW_SIGNAL_PRESENT",
+      "accounting_window_note": "E8 defines family scorecards for later rolling runtime accounting only. No live scoring is activated in this phase.",
+      "tracked_metrics": [
+        "attempts",
+        "candidates",
+        "executions",
+        "rejects",
+        "holds",
+        "win_loss_outcomes",
+        "expectancy",
+        "mae",
+        "mfe",
+        "regime_fit_quality",
+        "session_fit_quality",
+        "deterioration_signal",
+        "suppression_pressure",
+        "overblocking_risk",
+        "execution_quality_interaction"
+      ],
+      "health_posture": "HEALTH_FRAGILE",
+      "deterioration_posture": "DETERIORATION_UNKNOWN",
+      "suppression_pressure_note": "Suppression pressure should remain visible where geometry crowding or failure-to-expand repeatedly degrades otherwise attractive triggers.",
+      "overfit_or_noise_note": "Later accounting should test whether attractive structural descriptions are masking low specificity, noisy confirmation, or unstable path quality.",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    }
+  ],
+  "scorecard_boundary_note": "E8 scorecards remain factory-level measurement design only. They do not suppress, promote, license, or execute any runtime behavior."
+}

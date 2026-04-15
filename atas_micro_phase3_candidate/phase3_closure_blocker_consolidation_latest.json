@@ -1,0 +1,43 @@
+{
+  "summary_version": "ATAS_PHASE3_CLOSURE_BLOCKER_CONSOLIDATION_V1",
+  "generated_at_utc": "2026-04-10T23:04:56.200931Z",
+  "blocker_consolidation_summary": {
+    "summary_version": "ATAS_PHASE3_CLOSURE_BLOCKER_CONSOLIDATION_V1",
+    "generated_at_utc": "2026-04-10T23:04:56.200531Z",
+    "blocker_count": 3,
+    "blockers": [
+      {
+        "blocker_id": "B001_OBSERVATION_TO_ACQUISITION_CONTINUITY",
+        "severity": "HIGH",
+        "status": "OPEN",
+        "fixability": "FIXABLE_NOW",
+        "evidence": {
+          "transition_state": "DIVERGED",
+          "transition_reason": "DOWNSTREAM_PACKET_ID_MISMATCH"
+        }
+      },
+      {
+        "blocker_id": "B002_EARLY_STAGE_TIMING_ALIGNMENT",
+        "severity": "HIGH",
+        "status": "OPEN",
+        "fixability": "PARTIALLY_FIXABLE_NOW",
+        "evidence": {
+          "timing_state": "REORDERED_OR_CLOCK_SKEW",
+          "timing_reason": "DOWNSTREAM_EVENT_TIME_BEFORE_UPSTREAM",
+          "event_lag_seconds": -18714
+        }
+      },
+      {
+        "blocker_id": "B005_LINEAGE_CONTINUITY_NOT_STABLE",
+        "severity": "HIGH",
+        "status": "OPEN",
+        "fixability": "PARTIALLY_FIXABLE_NOW",
+        "evidence": {
+          "lineage_state": "DIVERGED",
+          "lineage_reason": "LINEAGE_PACKET_ID_MISMATCH",
+          "first_break_stage": "observation_to_acquisition"
+        }
+      }
+    ]
+  }
+}

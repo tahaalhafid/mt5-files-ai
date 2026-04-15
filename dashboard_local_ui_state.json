@@ -1,0 +1,20 @@
+{
+  "artifact_role": "DASHBOARD_LOCAL_UI_STATE",
+  "artifact_authority_class": "LOCAL_ONLY_NON_AUTHORITATIVE_UI_STATE",
+  "dashboard_phase": "PHASE1_2_READ_ONLY_REFINEMENT_ACTIVE",
+  "current_page_id": "market_operational_context",
+  "layout_mode": "COMPACT_COLLAPSED",
+  "severity_filter": "ALL",
+  "panel_filter": "ALL",
+  "state_class_filter": "ALL",
+  "show_transitional_warnings": true,
+  "show_advanced_details": false,
+  "compact_view_enabled": true,
+  "collapsed_panels": true,
+  "auto_refresh_enabled": true,
+  "auto_refresh_interval_seconds": 6,
+  "view_options_expanded": false,
+  "last_resync_request_time": "",
+  "last_snapshot_export_time": "",
+  "non_goal_note": "Local UI state remains visibility-only and must not mutate runtime or governance truth."
+}

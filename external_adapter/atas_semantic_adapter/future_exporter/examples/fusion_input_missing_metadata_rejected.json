@@ -1,0 +1,82 @@
+{
+  "schema_version": "HYBRID_FUSION_INPUT_EXAMPLE_V1",
+  "expected_case": "DATABENTO_MISSING_METADATA_REJECT",
+  "databento_source_packet": {
+    "schema_version": "DATABENTO_SOURCE_ENVELOPE_V1",
+    "source_packet_id": "",
+    "source_mode": "FILE_OR_PLACEHOLDER",
+    "source_symbol": "",
+    "execution_symbol": "XAUUSD",
+    "event_time": "2026-04-07T11:10:00Z",
+    "created_time": "2026-04-07T11:10:01Z",
+    "fresh_until": "2026-04-07T11:13:01Z",
+    "source_health": "UNKNOWN",
+    "data_quality_state": "MEDIUM",
+    "packet_confidence": 0.55,
+    "trace_id": "",
+    "market_state": {
+      "session_context": "LONDON",
+      "mid_price": 3231.8,
+      "spread_ticks": 7.0,
+      "trade_intensity_state": "NEUTRAL",
+      "book_pressure_state": "BALANCED",
+      "volatility_state": "NORMAL",
+      "liquidity_state": "STABLE"
+    },
+    "book_trade_state": {
+      "best_bid_price": 3231.75,
+      "best_ask_price": 3231.82,
+      "last_trade_price": 3231.79,
+      "last_trade_size": 1.1,
+      "rolling_volume_hint": 132.0
+    }
+  },
+  "atas_semantic_packet": {
+    "schema_version": "ATAS_SEMANTIC_SOURCE_ENVELOPE_V1",
+    "source_packet_id": "atas_missing_meta_pair_001",
+    "source_mode": "FILE_OR_PLACEHOLDER",
+    "source_symbol": "XAUUSD",
+    "execution_symbol": "XAUUSD",
+    "event_time": "2026-04-07T11:10:01Z",
+    "created_time": "2026-04-07T11:10:02Z",
+    "fresh_until": "2026-04-07T11:13:02Z",
+    "source_health": "HEALTHY",
+    "data_quality_state": "MEDIUM",
+    "packet_confidence": 0.66,
+    "trace_id": "ATAS_MISSING_META_PAIR_TRACE_001",
+    "auto_promote_to_primary": false,
+    "semantic_behavior_tags": [
+      "PAIR_WITH_MISSING_PRIMARY_METADATA"
+    ],
+    "microstructure_interpretation": {
+      "liquidity_sweep_state": "NONE",
+      "absorption_state": "MILD_BUY",
+      "delta_bias_state": "POSITIVE",
+      "imbalance_state": "BUY_IMBALANCE",
+      "continuation_exhaustion_hint": "LOW"
+    },
+    "level_behavior_evidence": [
+      {
+        "level_price": 3231.2,
+        "level_side_candidate": "SUPPORT_CANDIDATE",
+        "level_class": "INTRADAY",
+        "level_origin": "ATAS_SEMANTIC_BRANCH",
+        "session_context": "LONDON",
+        "absorption_strength": 0.54,
+        "sweep_detected": false,
+        "reclaim_confirmed": true,
+        "imbalance_ratio": 1.09,
+        "delta_divergence_state": "NONE",
+        "exhaustion_hint": "NONE",
+        "touch_count_local": 2,
+        "reaction_strength": 0.57,
+        "stability_score": 0.61,
+        "fresh_until": "2026-04-07T11:13:00Z",
+        "invalidation_distance_ticks": 18.0,
+        "candidate_role": "WATCHLIST",
+        "market_behavior_tag": "LOCAL_SUPPORT"
+      }
+    ]
+  }
+}
+

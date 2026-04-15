@@ -1,0 +1,29 @@
+{
+  "schema_version": "ATAS_PRODUCER_EVIDENCE_V1",
+  "packet_id": "atas_pkt_20260407_010500_rejected",
+  "source_platform": "ATAS",
+  "source_mode": "REPLAY",
+  "source_symbol": "XAUUSD",
+  "execution_symbol": "XAUUSD",
+  "event_time": "2026-04-07T00:30:00Z",
+  "created_time": "2026-04-07T00:30:01Z",
+  "fresh_until": "2026-04-07T00:31:00Z",
+  "session_context": "LONDON_NY_OVERLAP",
+  "data_quality_state": "LOW",
+  "packet_confidence": 0.21,
+  "signal_stability_window_sec": 30,
+  "replay_flag": true,
+  "market_state_class": "UNKNOWN",
+  "ingestion_status": "REPLAY_PAYLOAD",
+  "overlay_enabled": true,
+  "overlay_weight_hint": 0.4,
+  "microstructure": {
+    "liquidity_sweep_state": "UNKNOWN",
+    "absorption_state": "UNKNOWN",
+    "delta_bias_state": "UNKNOWN",
+    "imbalance_state": "UNKNOWN",
+    "liquidity_stability_state": "UNSTABLE",
+    "continuation_exhaustion_hint": "UNKNOWN"
+  },
+  "level_candidates": []
+}

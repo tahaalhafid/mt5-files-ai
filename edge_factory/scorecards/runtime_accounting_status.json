@@ -1,0 +1,328 @@
+{
+  "artifact_role": "EDGE_RUNTIME_ACCOUNTING_STATUS",
+  "artifact_authority_class": "AUTHORITATIVE_EDGE_FACTORY_RUNTIME_ACCOUNTING_STATUS",
+  "runtime_accounting_status_version": "E8_RUNTIME_ACCOUNTING_STATUS_V1",
+  "phase_id": "E8",
+  "counts_by_scorecard_status": {
+    "SCORECARD_ACTIVE_ACCOUNTING_READY": 4,
+    "SCORECARD_READY_FOR_RUNTIME_FEED": 5,
+    "SCORECARD_REVIEW_SIGNAL_PRESENT": 3,
+    "SCORECARD_RUNTIME_FEED_PENDING": 1
+  },
+  "counts_by_health_posture": {
+    "HEALTH_STABLE": 4,
+    "HEALTH_MIXED": 5,
+    "HEALTH_FRAGILE": 3,
+    "HEALTH_UNPROVEN": 1
+  },
+  "counts_by_deterioration_posture": {
+    "DETERIORATION_UNKNOWN": 13
+  },
+  "families_with_weak_evidence_depth": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "reason": "Runtime accounting feed is not active yet and current structural allowance is narrow enough that evidence depth should be treated as weak until measured."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "reason": "Runtime accounting feed is not active yet and current structural allowance is narrow enough that evidence depth should be treated as weak until measured."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "reason": "Runtime accounting feed is not active yet and current structural allowance is narrow enough that evidence depth should be treated as weak until measured."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "reason": "Runtime accounting feed is not active yet and current structural allowance is narrow enough that evidence depth should be treated as weak until measured."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "reason": "Runtime accounting feed is not active yet and current structural allowance is narrow enough that evidence depth should be treated as weak until measured."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "reason": "Runtime accounting feed is not active yet and current structural allowance is narrow enough that evidence depth should be treated as weak until measured."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "reason": "Runtime accounting feed is not active yet and current structural allowance is narrow enough that evidence depth should be treated as weak until measured."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "reason": "Runtime accounting feed is not active yet and current structural allowance is narrow enough that evidence depth should be treated as weak until measured."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "reason": "Runtime accounting feed is not active yet and current structural allowance is narrow enough that evidence depth should be treated as weak until measured."
+    }
+  ],
+  "families_with_likely_overblocking_risk": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "reason": "Future suppression/hold logic could become too restrictive because the family is already narrow, fragile, or timing-sensitive."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "reason": "Future suppression/hold logic could become too restrictive because the family is already narrow, fragile, or timing-sensitive."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "reason": "Future suppression/hold logic could become too restrictive because the family is already narrow, fragile, or timing-sensitive."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "reason": "Future suppression/hold logic could become too restrictive because the family is already narrow, fragile, or timing-sensitive."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "reason": "Future suppression/hold logic could become too restrictive because the family is already narrow, fragile, or timing-sensitive."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "reason": "Future suppression/hold logic could become too restrictive because the family is already narrow, fragile, or timing-sensitive."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "reason": "Future suppression/hold logic could become too restrictive because the family is already narrow, fragile, or timing-sensitive."
+    }
+  ],
+  "families_with_regime_concentration_risk": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "reason": "Allowed posture concentrates on too few regimes, so later scorecards should track regime concentration explicitly."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "reason": "Allowed posture concentrates on too few regimes, so later scorecards should track regime concentration explicitly."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "reason": "Allowed posture concentrates on too few regimes, so later scorecards should track regime concentration explicitly."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "reason": "Allowed posture concentrates on too few regimes, so later scorecards should track regime concentration explicitly."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "reason": "Allowed posture concentrates on too few regimes, so later scorecards should track regime concentration explicitly."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "reason": "Allowed posture concentrates on too few regimes, so later scorecards should track regime concentration explicitly."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "reason": "Allowed posture concentrates on too few regimes, so later scorecards should track regime concentration explicitly."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "reason": "Allowed posture concentrates on too few regimes, so later scorecards should track regime concentration explicitly."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "reason": "Allowed posture concentrates on too few regimes, so later scorecards should track regime concentration explicitly."
+    }
+  ],
+  "families_with_session_concentration_risk": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "reason": "Expansion/release-style behavior is likely to cluster by session or overlap conditions once runtime feed exists."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "reason": "Expansion/release-style behavior is likely to cluster by session or overlap conditions once runtime feed exists."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "reason": "Expansion/release-style behavior is likely to cluster by session or overlap conditions once runtime feed exists."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "reason": "Expansion/release-style behavior is likely to cluster by session or overlap conditions once runtime feed exists."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "reason": "Expansion/release-style behavior is likely to cluster by session or overlap conditions once runtime feed exists."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "reason": "Expansion/release-style behavior is likely to cluster by session or overlap conditions once runtime feed exists."
+    }
+  ],
+  "families_with_poor_geometry_interacting_attractive_trigger_logic": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "reason": "The setup can look structurally/timing attractive while geometry degrades, so later accounting should explicitly track attractive-trigger/poor-geometry interaction."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "reason": "The setup can look structurally/timing attractive while geometry degrades, so later accounting should explicitly track attractive-trigger/poor-geometry interaction."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "reason": "The setup can look structurally/timing attractive while geometry degrades, so later accounting should explicitly track attractive-trigger/poor-geometry interaction."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "reason": "The setup can look structurally/timing attractive while geometry degrades, so later accounting should explicitly track attractive-trigger/poor-geometry interaction."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "reason": "The setup can look structurally/timing attractive while geometry degrades, so later accounting should explicitly track attractive-trigger/poor-geometry interaction."
+    }
+  ],
+  "families_likely_to_require_later_suppression_review": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "reason": "Current architecture already shows fragility, crowding, or ambiguity signals that may justify later suppression review once runtime evidence exists."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "reason": "Current architecture already shows fragility, crowding, or ambiguity signals that may justify later suppression review once runtime evidence exists."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "reason": "Current architecture already shows fragility, crowding, or ambiguity signals that may justify later suppression review once runtime evidence exists."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "reason": "Current architecture already shows fragility, crowding, or ambiguity signals that may justify later suppression review once runtime evidence exists."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "reason": "Current architecture already shows fragility, crowding, or ambiguity signals that may justify later suppression review once runtime evidence exists."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "reason": "Current architecture already shows fragility, crowding, or ambiguity signals that may justify later suppression review once runtime evidence exists."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "reason": "Current architecture already shows fragility, crowding, or ambiguity signals that may justify later suppression review once runtime evidence exists."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "reason": "Current architecture already shows fragility, crowding, or ambiguity signals that may justify later suppression review once runtime evidence exists."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "reason": "Current architecture already shows fragility, crowding, or ambiguity signals that may justify later suppression review once runtime evidence exists."
+    }
+  ],
+  "runtime_accounting_boundary_note": "Runtime accounting in E8 remains non-runtime, non-executing, and non-governing. It prepares later evidence structures only.",
+  "hybrid_intake_compatible": true,
+  "codification_reference_supported": true,
+  "codification_runtime_authority": false,
+  "codification_review_required_by_default": true,
+  "rich_intake_lineage_supported": true,
+  "rich_intake_source_awareness_supported": true,
+  "rich_material_detail_awareness_supported": true,
+  "semantic_priority_over_code_enforced": true,
+  "ambiguity_preservation_supported": true,
+  "contradiction_visibility_supported": true,
+  "downstream_richness_utilization_ready": true,
+  "source_intake_gateway_richness_utilization_model_version": "V1",
+  "factory_hybrid_intake_operational_consistency_rules_version": "V1",
+  "factory_truth_vocabulary_contract_version": "PHASE1_TRUTH_VOCAB_DISCIPLINE_V1",
+  "legacy_ready_field_interpretation": "ARCHITECTURE_DEFINED_AND_STRUCTURALLY_SUPPORTED_ONLY",
+  "scorecards_architecture_defined": true,
+  "scorecards_structural_support_enabled": true,
+  "scorecards_records_emitted": true,
+  "scorecards_records_linked": true,
+  "scorecards_records_reviewed": false,
+  "scorecards_records_validated": false,
+  "scorecards_experiment_ready": false,
+  "scorecards_canon_eligible": false,
+  "scorecards_truth_note": "scorecards architecture and branch records may be defined/supported/emitted here, but this does not imply reviewed, validated, experiment-ready, or canon-eligible outputs."
+}

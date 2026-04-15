@@ -1,0 +1,10 @@
+﻿{
+    "schema_version":  "ATAS_PHASE3_CLOSURE_BEFORE_BASELINE_INDEX_V1",
+    "captured_at_utc":  "2026-04-10T16:06:00.2202824Z",
+    "files":  [
+                  "phase3_closure_before_freshness_lineage_20260410_160600.json",
+                  "phase3_closure_before_validation_20260410_160600.json",
+                  "phase3_closure_before_source_completeness_20260410_160600.json",
+                  "phase3_closure_before_candidate_bundle_20260410_160600.json"
+              ]
+}

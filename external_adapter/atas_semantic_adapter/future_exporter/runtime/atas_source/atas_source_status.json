@@ -1,0 +1,20 @@
+{
+  "schema_version": "ATAS_SEMANTIC_SOURCE_STATUS_V1",
+  "branch_state": "NOT_STARTED",
+  "source_runtime_mode": "FILE_OR_PLACEHOLDER",
+  "secondary_branch": true,
+  "runtime_prerequisites_present": false,
+  "deployment_path_known": false,
+  "auto_promote_to_primary": false,
+  "source_health": "UNKNOWN",
+  "last_source_packet_id": "",
+  "last_acceptance_state": "NOT_RUN",
+  "last_rejection_reason": "NONE",
+  "last_run_timestamp": "",
+  "trace_id": "",
+  "shadow_only": true,
+  "semantic_adapter_mandatory": true,
+  "direct_mt5_write_allowed": false,
+  "notes": "HY-2 bootstrap-safe neutral status surface."
+}
+

@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "memory_entries": [
+    {
+      "plan_id": "plan_v001",
+      "generation": 1,
+      "main_trigger": "bollinger_reclaim_trigger",
+      "strong_confirmations": [
+        "sweep_detector",
+        "candle_rejection_validation"
+      ],
+      "medium_confirmations": [
+        "mfi_momentum",
+        "ema_trend_alignment"
+      ],
+      "entry_patterns": [
+        "pullback_entry",
+        "breakout_entry"
+      ],
+      "risk_models": [
+        "atr_stop_rr_exit",
+        "time_exit_with_move_sl"
+      ],
+      "notes": "Initial baseline strategy memory"
+    }
+  ]
+}
+
+
+
+
+
+
+

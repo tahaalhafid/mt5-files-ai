@@ -1,0 +1,40 @@
+artifact_role=STRATEGY_TRANSFER_PACKAGE_C_PILOT_EVIDENCE_DESIGN
+artifact_authority_class=NON_RUNTIME_GOVERNANCE_DESIGN
+package_c_defined=true
+covered_candidate_count=4
+covered_candidates=LIQUIDITY_REVERSAL,MEAN_RECLAIM,TREND_CONTINUATION,COMPRESSION_BREAKOUT
+pilot_evidence_mode=EVIDENCE_FIRST_ONLY
+runtime_reactivation_performed=false
+live_pilot_execution_started=false
+
+[candidate] LIQUIDITY_REVERSAL
+material_id=MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL
+pilot_review_cadence=CADENCE_WEEKLY_EVIDENCE_REVIEW
+pilot_evidence_expectations=regime-fit stability under balanced and transition conditions | reclaim integrity after sweep context | invalidation cleanliness versus noise | exit-architecture consistency under reversal path structure | hold condition if reversal thesis remains visually dependent or contradiction-prone
+pilot_hold_conditions=insufficient evidence depth for reclaim failure distinction | reversal narrative exceeds explicit trigger/invalidation structure | pilot evidence fails to separate sweep context from generic fade behavior
+pilot_runtime_execution_allowed=false
+live_pilot_execution_started=false
+
+[candidate] MEAN_RECLAIM
+material_id=MAT_RUNTIME_FAMILY_MEAN_RECLAIM
+pilot_review_cadence=CADENCE_WEEKLY_EVIDENCE_REVIEW
+pilot_evidence_expectations=range-edge to reclaim context consistency | mean-reclaim trigger repeatability without visual overreach | distance-to-invalidation versus target geometry discipline | context separation between healthy range reclaim and degraded range noise | hold condition if reclaim thesis remains under-specified across session conditions
+pilot_hold_conditions=mean-reclaim logic collapses into generic bounce narrative | range condition evidence remains too ambiguous | evidence does not distinguish reclaim from simple countertrend reaction
+pilot_runtime_execution_allowed=false
+live_pilot_execution_started=false
+
+[candidate] TREND_CONTINUATION
+material_id=MAT_RUNTIME_FAMILY_TREND_CONTINUATION
+pilot_review_cadence=CADENCE_WEEKLY_EVIDENCE_REVIEW
+pilot_evidence_expectations=trend structure persistence across allowed regimes | continuation trigger integrity after pullback or compression release | continuation failure versus temporary pause separation | risk geometry cleanliness and late-entry deterioration visibility | hold condition if continuation shell depends on generic momentum wording
+pilot_hold_conditions=trend continuation remains overly generic versus family-specific structure | late trigger and exhaustion evidence remains unresolved | pilot evidence does not distinguish continuation from broad momentum chasing
+pilot_runtime_execution_allowed=false
+live_pilot_execution_started=false
+
+[candidate] COMPRESSION_BREAKOUT
+material_id=MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT
+pilot_review_cadence=CADENCE_WEEKLY_EVIDENCE_REVIEW
+pilot_evidence_expectations=compression structure definition clarity | release trigger versus fake release separation | post-break acceptance evidence quality | failure-to-expand handling consistency | hold condition if breakout evidence remains highly path-dependent or threshold fragile
+pilot_hold_conditions=compression regime remains under-defined | release logic depends on false precision thresholds unsupported by source structure | pilot evidence cannot distinguish genuine release from noisy breakout drift
+pilot_runtime_execution_allowed=false
+live_pilot_execution_started=false

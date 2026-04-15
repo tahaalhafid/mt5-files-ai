@@ -1,0 +1,36 @@
+{
+  "profile_name": "rich",
+  "default_symbol": "XAUUSD",
+  "default_execution_symbol": "XAUUSD",
+  "freshness_seconds": 180,
+  "session_context": "LONDON_NY_OVERLAP",
+  "data_quality_state": "HIGH",
+  "packet_confidence": 0.78,
+  "overlay_weight_hint": 0.23,
+  "market_state_class": "BALANCED_TO_EXPANSION",
+  "microstructure_template": {
+    "liquidity_sweep_state": "RECENT_BUY_SIDE_SWEEP",
+    "absorption_state": "BID_ABSORPTION_BUILDING",
+    "delta_bias_state": "SLIGHT_POSITIVE",
+    "imbalance_state": "BUY_IMBALANCE_PRESENT",
+    "liquidity_stability_state": "STABLE",
+    "continuation_exhaustion_hint": "LOW_EXHAUSTION"
+  },
+  "level_candidates_template": [
+    {
+      "level_side_candidate": "SUPPORT_CANDIDATE",
+      "level_class": "SESSION_NODE",
+      "candidate_role": "BEHAVIOR_EVIDENCE"
+    },
+    {
+      "level_side_candidate": "RESISTANCE_CANDIDATE",
+      "level_class": "SWEEP_REVERSAL_ZONE",
+      "candidate_role": "BEHAVIOR_EVIDENCE"
+    },
+    {
+      "level_side_candidate": "SUPPORT_CANDIDATE",
+      "level_class": "LIQUIDITY_RETEST_ZONE",
+      "candidate_role": "BEHAVIOR_EVIDENCE"
+    }
+  ]
+}

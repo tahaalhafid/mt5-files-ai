@@ -1,0 +1,27 @@
+{
+  "summary_version": "ATAS_PHASE3_MAPPER_COVERAGE_SUMMARY_V1",
+  "generated_at_utc": "2026-04-10T23:04:56.200852Z",
+  "family_count": 5,
+  "families": [
+    "OrderFlowState",
+    "LiquidityState",
+    "LevelInteractionState",
+    "MicrostructureEnvironmentEvidence",
+    "QualityValidityState"
+  ],
+  "completeness_ratios": {
+    "OrderFlowState": 1.0,
+    "LiquidityState": 1.0,
+    "LevelInteractionState": 1.0,
+    "MicrostructureEnvironmentEvidence": 1.0,
+    "QualityValidityState": 0.7
+  },
+  "family_usability_states": {
+    "OrderFlowState": "EXPIRED",
+    "LiquidityState": "EXPIRED",
+    "LevelInteractionState": "EXPIRED",
+    "MicrostructureEnvironmentEvidence": "EXPIRED",
+    "QualityValidityState": "EXPIRED"
+  },
+  "coverage_score": 0.94
+}

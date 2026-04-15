@@ -1,0 +1,2831 @@
+{
+  "artifact_role": "AUTHORITATIVE_EDGE_FACTORY_INVALIDATION_RISK_MAP",
+  "artifact_authority_class": "FACTORY_INVALIDATION_RISK_MAPPING_ONLY",
+  "invalidation_risk_map_version": "E6_INVALIDATION_RISK_MAP_V1",
+  "phase_id": "E6",
+  "invalidation_state_classes": [
+    "INVALIDATION_NOT_APPLICABLE",
+    "INVALIDATION_NOT_REACHED",
+    "INVALIDATION_EARLY_WARNING",
+    "INVALIDATION_PENDING",
+    "INVALIDATION_CONFIRMED",
+    "INVALIDATION_STRUCTURAL",
+    "INVALIDATION_RECLAIM_FAILURE",
+    "INVALIDATION_ACCEPTANCE_FAILURE",
+    "INVALIDATION_CONTINUATION_FAILURE",
+    "INVALIDATION_EXHAUSTION_COLLAPSE"
+  ],
+  "geometry_posture_classes": [
+    "GEOMETRY_FAVORABLE",
+    "GEOMETRY_ACCEPTABLE",
+    "GEOMETRY_TIGHT_BUT_FRAGILE",
+    "GEOMETRY_CROWDED",
+    "GEOMETRY_POOR",
+    "GEOMETRY_NOT_APPLICABLE"
+  ],
+  "family_invalidation_records": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "regime_name": "TREND_UP",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "regime_posture": "REGIME_ALLOWED_PRIMARY",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the continuation hold/reset failure point, not beneath every local fluctuation in trend noise.",
+      "geometry_posture": "GEOMETRY_ACCEPTABLE",
+      "asymmetry_quality_note": "Asymmetry depends on not chasing already stretched continuation; reset quality matters as much as trend quality. Trend-side structure helps, but late continuation still degrades reward-to-risk quickly.",
+      "adverse_selection_risk_note": "Adverse selection rises when continuation is entered after extension, into nearby opposing liquidity, or without reset.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "regime_name": "TREND_DOWN",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "regime_posture": "REGIME_ALLOWED_PRIMARY",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the continuation hold/reset failure point, not beneath every local fluctuation in trend noise.",
+      "geometry_posture": "GEOMETRY_ACCEPTABLE",
+      "asymmetry_quality_note": "Asymmetry depends on not chasing already stretched continuation; reset quality matters as much as trend quality. Trend-side structure helps, but late continuation still degrades reward-to-risk quickly.",
+      "adverse_selection_risk_note": "Adverse selection rises when continuation is entered after extension, into nearby opposing liquidity, or without reset.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "regime_name": "RANGE_BALANCED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "regime_name": "RANGE_DIRTY",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "regime_name": "COMPRESSION",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the continuation hold/reset failure point, not beneath every local fluctuation in trend noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry depends on not chasing already stretched continuation; reset quality matters as much as trend quality. Compression context can improve asymmetry only if release remains fresh and uncrowded.",
+      "adverse_selection_risk_note": "Adverse selection rises when continuation is entered after extension, into nearby opposing liquidity, or without reset.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "regime_name": "EXPANSION",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the continuation hold/reset failure point, not beneath every local fluctuation in trend noise.",
+      "geometry_posture": "GEOMETRY_ACCEPTABLE",
+      "asymmetry_quality_note": "Asymmetry depends on not chasing already stretched continuation; reset quality matters as much as trend quality. Expansion context demands extra care around already-spent distance-to-target.",
+      "adverse_selection_risk_note": "Adverse selection rises when continuation is entered after extension, into nearby opposing liquidity, or without reset. Expansion context raises chase and post-impulse adverse-selection risk.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "regime_name": "TRANSITION",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the continuation hold/reset failure point, not beneath every local fluctuation in trend noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry depends on not chasing already stretched continuation; reset quality matters as much as trend quality. Transition context increases thesis plasticity; geometry must be treated conservatively until structure clarifies.",
+      "adverse_selection_risk_note": "Adverse selection rises when continuation is entered after extension, into nearby opposing liquidity, or without reset.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "regime_name": "NO_TRADE",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "regime_name": "UNKNOWN",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "TREND_UP",
+      "trigger_archetype": "PULLBACK_HOLD_THEN_EXPAND",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "PULLBACK_HOLD_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond pullback-hold failure and structural reset loss, not inside the intended pullback noise pocket.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Pullback continuation usually has better geometry than pure chase continuation when the hold level is clearly defined. Trend-side structure helps, but late continuation still degrades reward-to-risk quickly.",
+      "adverse_selection_risk_note": "Adverse selection rises when the pullback is shallow, already spent, or never truly held before re-expansion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "TREND_DOWN",
+      "trigger_archetype": "PULLBACK_HOLD_THEN_EXPAND",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "PULLBACK_HOLD_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond pullback-hold failure and structural reset loss, not inside the intended pullback noise pocket.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Pullback continuation usually has better geometry than pure chase continuation when the hold level is clearly defined. Trend-side structure helps, but late continuation still degrades reward-to-risk quickly.",
+      "adverse_selection_risk_note": "Adverse selection rises when the pullback is shallow, already spent, or never truly held before re-expansion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "RANGE_BALANCED",
+      "trigger_archetype": "PULLBACK_HOLD_THEN_EXPAND",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "PULLBACK_HOLD_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond pullback-hold failure and structural reset loss, not inside the intended pullback noise pocket.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Pullback continuation usually has better geometry than pure chase continuation when the hold level is clearly defined.",
+      "adverse_selection_risk_note": "Adverse selection rises when the pullback is shallow, already spent, or never truly held before re-expansion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "RANGE_DIRTY",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "COMPRESSION",
+      "trigger_archetype": "PULLBACK_HOLD_THEN_EXPAND",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "PULLBACK_HOLD_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond pullback-hold failure and structural reset loss, not inside the intended pullback noise pocket.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Pullback continuation usually has better geometry than pure chase continuation when the hold level is clearly defined. Compression context can improve asymmetry only if release remains fresh and uncrowded.",
+      "adverse_selection_risk_note": "Adverse selection rises when the pullback is shallow, already spent, or never truly held before re-expansion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "EXPANSION",
+      "trigger_archetype": "PULLBACK_HOLD_THEN_EXPAND",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "PULLBACK_HOLD_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond pullback-hold failure and structural reset loss, not inside the intended pullback noise pocket.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Pullback continuation usually has better geometry than pure chase continuation when the hold level is clearly defined. Expansion context demands extra care around already-spent distance-to-target.",
+      "adverse_selection_risk_note": "Adverse selection rises when the pullback is shallow, already spent, or never truly held before re-expansion. Expansion context raises chase and post-impulse adverse-selection risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "TRANSITION",
+      "trigger_archetype": "PULLBACK_HOLD_THEN_EXPAND",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "PULLBACK_HOLD_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond pullback-hold failure and structural reset loss, not inside the intended pullback noise pocket.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Pullback continuation usually has better geometry than pure chase continuation when the hold level is clearly defined. Transition context increases thesis plasticity; geometry must be treated conservatively until structure clarifies.",
+      "adverse_selection_risk_note": "Adverse selection rises when the pullback is shallow, already spent, or never truly held before re-expansion.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "NO_TRADE",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "UNKNOWN",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=trend_pullback_cont_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "TREND_UP",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the continuation hold/reset failure point, not beneath every local fluctuation in trend noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry depends on not chasing already stretched continuation; reset quality matters as much as trend quality. Trend-side structure helps, but late continuation still degrades reward-to-risk quickly.",
+      "adverse_selection_risk_note": "Adverse selection rises when continuation is entered after extension, into nearby opposing liquidity, or without reset.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "TREND_DOWN",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the continuation hold/reset failure point, not beneath every local fluctuation in trend noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry depends on not chasing already stretched continuation; reset quality matters as much as trend quality. Trend-side structure helps, but late continuation still degrades reward-to-risk quickly.",
+      "adverse_selection_risk_note": "Adverse selection rises when continuation is entered after extension, into nearby opposing liquidity, or without reset.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "RANGE_BALANCED",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the continuation hold/reset failure point, not beneath every local fluctuation in trend noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry depends on not chasing already stretched continuation; reset quality matters as much as trend quality.",
+      "adverse_selection_risk_note": "Adverse selection rises when continuation is entered after extension, into nearby opposing liquidity, or without reset.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "RANGE_DIRTY",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "COMPRESSION",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the continuation hold/reset failure point, not beneath every local fluctuation in trend noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry depends on not chasing already stretched continuation; reset quality matters as much as trend quality. Compression context can improve asymmetry only if release remains fresh and uncrowded.",
+      "adverse_selection_risk_note": "Adverse selection rises when continuation is entered after extension, into nearby opposing liquidity, or without reset.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "EXPANSION",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the continuation hold/reset failure point, not beneath every local fluctuation in trend noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry depends on not chasing already stretched continuation; reset quality matters as much as trend quality. Expansion context demands extra care around already-spent distance-to-target.",
+      "adverse_selection_risk_note": "Adverse selection rises when continuation is entered after extension, into nearby opposing liquidity, or without reset. Expansion context raises chase and post-impulse adverse-selection risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "TRANSITION",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the continuation hold/reset failure point, not beneath every local fluctuation in trend noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry depends on not chasing already stretched continuation; reset quality matters as much as trend quality. Transition context increases thesis plasticity; geometry must be treated conservatively until structure clarifies.",
+      "adverse_selection_risk_note": "Adverse selection rises when continuation is entered after extension, into nearby opposing liquidity, or without reset.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "NO_TRADE",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "regime_name": "UNKNOWN",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "TREND_UP",
+      "trigger_archetype": "RANGE_EDGE_REJECTION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "EDGE_REJECTION_RECLAIM_LOSS",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the defended range edge or reclaim-loss point, not in the middle of normal edge probing.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry improves when reclaim occurs close to the edge and the rotation target remains open.",
+      "adverse_selection_risk_note": "Adverse selection rises when the range edge is degraded, crowded, or already consumed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "TREND_DOWN",
+      "trigger_archetype": "RANGE_EDGE_REJECTION",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "EDGE_REJECTION_RECLAIM_LOSS",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the defended range edge or reclaim-loss point, not in the middle of normal edge probing.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry improves when reclaim occurs close to the edge and the rotation target remains open.",
+      "adverse_selection_risk_note": "Adverse selection rises when the range edge is degraded, crowded, or already consumed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "RANGE_BALANCED",
+      "trigger_archetype": "RANGE_EDGE_REJECTION",
+      "regime_posture": "REGIME_ALLOWED_PRIMARY",
+      "invalidation_family": "EDGE_REJECTION_RECLAIM_LOSS",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the defended range edge or reclaim-loss point, not in the middle of normal edge probing.",
+      "geometry_posture": "GEOMETRY_FAVORABLE",
+      "asymmetry_quality_note": "Asymmetry improves when reclaim occurs close to the edge and the rotation target remains open.",
+      "adverse_selection_risk_note": "Adverse selection rises when the range edge is degraded, crowded, or already consumed.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "RANGE_DIRTY",
+      "trigger_archetype": "RANGE_EDGE_REJECTION",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "invalidation_family": "EDGE_REJECTION_RECLAIM_LOSS",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the defended range edge or reclaim-loss point, not in the middle of normal edge probing.",
+      "geometry_posture": "GEOMETRY_ACCEPTABLE",
+      "asymmetry_quality_note": "Asymmetry improves when reclaim occurs close to the edge and the rotation target remains open. Dirty range structure compresses clean target visibility and often crowds stop placement.",
+      "adverse_selection_risk_note": "Adverse selection rises when the range edge is degraded, crowded, or already consumed. Dirty range context raises false reclaim and false break risk.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "COMPRESSION",
+      "trigger_archetype": "RANGE_EDGE_REJECTION",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "EDGE_REJECTION_RECLAIM_LOSS",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the defended range edge or reclaim-loss point, not in the middle of normal edge probing.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Asymmetry improves when reclaim occurs close to the edge and the rotation target remains open. Compression context can improve asymmetry only if release remains fresh and uncrowded.",
+      "adverse_selection_risk_note": "Adverse selection rises when the range edge is degraded, crowded, or already consumed.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "EXPANSION",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "TRANSITION",
+      "trigger_archetype": "RANGE_EDGE_REJECTION",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "EDGE_REJECTION_RECLAIM_LOSS",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the defended range edge or reclaim-loss point, not in the middle of normal edge probing.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Asymmetry improves when reclaim occurs close to the edge and the rotation target remains open. Transition context increases thesis plasticity; geometry must be treated conservatively until structure clarifies.",
+      "adverse_selection_risk_note": "Adverse selection rises when the range edge is degraded, crowded, or already consumed.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "NO_TRADE",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "UNKNOWN",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "TREND_UP",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "SWEEP_RECLAIM_THESIS_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the sweep/reclaim failure point and defended liquidity edge, not inside ordinary post-sweep noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Best asymmetry appears when reclaim is early and the nearby opposing liquidity is not too close.",
+      "adverse_selection_risk_note": "Adverse selection rises when reversal is attempted against still-active initiative or after the reclaim is already spent.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "TREND_DOWN",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "SWEEP_RECLAIM_THESIS_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the sweep/reclaim failure point and defended liquidity edge, not inside ordinary post-sweep noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Best asymmetry appears when reclaim is early and the nearby opposing liquidity is not too close.",
+      "adverse_selection_risk_note": "Adverse selection rises when reversal is attempted against still-active initiative or after the reclaim is already spent.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "RANGE_BALANCED",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "invalidation_family": "SWEEP_RECLAIM_THESIS_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the sweep/reclaim failure point and defended liquidity edge, not inside ordinary post-sweep noise.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Best asymmetry appears when reclaim is early and the nearby opposing liquidity is not too close.",
+      "adverse_selection_risk_note": "Adverse selection rises when reversal is attempted against still-active initiative or after the reclaim is already spent.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "RANGE_DIRTY",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "SWEEP_RECLAIM_THESIS_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the sweep/reclaim failure point and defended liquidity edge, not inside ordinary post-sweep noise.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Best asymmetry appears when reclaim is early and the nearby opposing liquidity is not too close. Dirty range structure compresses clean target visibility and often crowds stop placement.",
+      "adverse_selection_risk_note": "Adverse selection rises when reversal is attempted against still-active initiative or after the reclaim is already spent. Dirty range context raises false reclaim and false break risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "COMPRESSION",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "SWEEP_RECLAIM_THESIS_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the sweep/reclaim failure point and defended liquidity edge, not inside ordinary post-sweep noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Best asymmetry appears when reclaim is early and the nearby opposing liquidity is not too close. Compression context can improve asymmetry only if release remains fresh and uncrowded.",
+      "adverse_selection_risk_note": "Adverse selection rises when reversal is attempted against still-active initiative or after the reclaim is already spent.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "EXPANSION",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "TRANSITION",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "SWEEP_RECLAIM_THESIS_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the sweep/reclaim failure point and defended liquidity edge, not inside ordinary post-sweep noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Best asymmetry appears when reclaim is early and the nearby opposing liquidity is not too close. Transition context increases thesis plasticity; geometry must be treated conservatively until structure clarifies.",
+      "adverse_selection_risk_note": "Adverse selection rises when reversal is attempted against still-active initiative or after the reclaim is already spent.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "NO_TRADE",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "regime_name": "UNKNOWN",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "TREND_UP",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "SWEEP_RECLAIM_THESIS_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the sweep/reclaim failure point and defended liquidity edge, not inside ordinary post-sweep noise.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Best asymmetry appears when reclaim is early and the nearby opposing liquidity is not too close.",
+      "adverse_selection_risk_note": "Adverse selection rises when reversal is attempted against still-active initiative or after the reclaim is already spent.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "TREND_DOWN",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "SWEEP_RECLAIM_THESIS_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the sweep/reclaim failure point and defended liquidity edge, not inside ordinary post-sweep noise.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Best asymmetry appears when reclaim is early and the nearby opposing liquidity is not too close.",
+      "adverse_selection_risk_note": "Adverse selection rises when reversal is attempted against still-active initiative or after the reclaim is already spent.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "RANGE_BALANCED",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "SWEEP_RECLAIM_THESIS_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the sweep/reclaim failure point and defended liquidity edge, not inside ordinary post-sweep noise.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Best asymmetry appears when reclaim is early and the nearby opposing liquidity is not too close.",
+      "adverse_selection_risk_note": "Adverse selection rises when reversal is attempted against still-active initiative or after the reclaim is already spent.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "RANGE_DIRTY",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "invalidation_family": "SWEEP_RECLAIM_THESIS_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the sweep/reclaim failure point and defended liquidity edge, not inside ordinary post-sweep noise.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Best asymmetry appears when reclaim is early and the nearby opposing liquidity is not too close. Dirty range structure compresses clean target visibility and often crowds stop placement.",
+      "adverse_selection_risk_note": "Adverse selection rises when reversal is attempted against still-active initiative or after the reclaim is already spent. Dirty range context raises false reclaim and false break risk.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "COMPRESSION",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "SWEEP_RECLAIM_THESIS_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the sweep/reclaim failure point and defended liquidity edge, not inside ordinary post-sweep noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Best asymmetry appears when reclaim is early and the nearby opposing liquidity is not too close. Compression context can improve asymmetry only if release remains fresh and uncrowded.",
+      "adverse_selection_risk_note": "Adverse selection rises when reversal is attempted against still-active initiative or after the reclaim is already spent.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "EXPANSION",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "TRANSITION",
+      "trigger_archetype": "SWEEP_THEN_RECLAIM",
+      "regime_posture": "REGIME_ALLOWED_PRIMARY",
+      "invalidation_family": "SWEEP_RECLAIM_THESIS_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the sweep/reclaim failure point and defended liquidity edge, not inside ordinary post-sweep noise.",
+      "geometry_posture": "GEOMETRY_ACCEPTABLE",
+      "asymmetry_quality_note": "Best asymmetry appears when reclaim is early and the nearby opposing liquidity is not too close. Transition context increases thesis plasticity; geometry must be treated conservatively until structure clarifies.",
+      "adverse_selection_risk_note": "Adverse selection rises when reversal is attempted against still-active initiative or after the reclaim is already spent.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "NO_TRADE",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "UNKNOWN",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=sweep_reversal|fake_break_reversal"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "TREND_UP",
+      "trigger_archetype": "FAILED_BREAK_RETURN",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "EDGE_REJECTION_RECLAIM_LOSS",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the defended range edge or reclaim-loss point, not in the middle of normal edge probing.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry improves when reclaim occurs close to the edge and the rotation target remains open.",
+      "adverse_selection_risk_note": "Adverse selection rises when the range edge is degraded, crowded, or already consumed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "TREND_DOWN",
+      "trigger_archetype": "FAILED_BREAK_RETURN",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "EDGE_REJECTION_RECLAIM_LOSS",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the defended range edge or reclaim-loss point, not in the middle of normal edge probing.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry improves when reclaim occurs close to the edge and the rotation target remains open.",
+      "adverse_selection_risk_note": "Adverse selection rises when the range edge is degraded, crowded, or already consumed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "RANGE_BALANCED",
+      "trigger_archetype": "FAILED_BREAK_RETURN",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "EDGE_REJECTION_RECLAIM_LOSS",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the defended range edge or reclaim-loss point, not in the middle of normal edge probing.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry improves when reclaim occurs close to the edge and the rotation target remains open.",
+      "adverse_selection_risk_note": "Adverse selection rises when the range edge is degraded, crowded, or already consumed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "RANGE_DIRTY",
+      "trigger_archetype": "FAILED_BREAK_RETURN",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "EDGE_REJECTION_RECLAIM_LOSS",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the defended range edge or reclaim-loss point, not in the middle of normal edge probing.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry improves when reclaim occurs close to the edge and the rotation target remains open. Dirty range structure compresses clean target visibility and often crowds stop placement.",
+      "adverse_selection_risk_note": "Adverse selection rises when the range edge is degraded, crowded, or already consumed. Dirty range context raises false reclaim and false break risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "COMPRESSION",
+      "trigger_archetype": "FAILED_BREAK_RETURN",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "EDGE_REJECTION_RECLAIM_LOSS",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the defended range edge or reclaim-loss point, not in the middle of normal edge probing.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry improves when reclaim occurs close to the edge and the rotation target remains open. Compression context can improve asymmetry only if release remains fresh and uncrowded.",
+      "adverse_selection_risk_note": "Adverse selection rises when the range edge is degraded, crowded, or already consumed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "EXPANSION",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "TRANSITION",
+      "trigger_archetype": "FAILED_BREAK_RETURN",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "invalidation_family": "EDGE_REJECTION_RECLAIM_LOSS",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_RECLAIM_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the defended range edge or reclaim-loss point, not in the middle of normal edge probing.",
+      "geometry_posture": "GEOMETRY_ACCEPTABLE",
+      "asymmetry_quality_note": "Asymmetry improves when reclaim occurs close to the edge and the rotation target remains open. Transition context increases thesis plasticity; geometry must be treated conservatively until structure clarifies.",
+      "adverse_selection_risk_note": "Adverse selection rises when the range edge is degraded, crowded, or already consumed.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "NO_TRADE",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "regime_name": "UNKNOWN",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=bollinger_reclaim|mean_reversion_bounce|range_edge_fade"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "regime_name": "TREND_UP",
+      "trigger_archetype": "COMPRESSION_RELEASE",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "RELEASE_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed release or failed post-break acceptance, not inside the compression body itself.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Geometry is best when compression is fresh and release has room before immediate opposing structure.",
+      "adverse_selection_risk_note": "Adverse selection rises when release occurs directly into nearby opposing liquidity or after the expansion is already crowded.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "regime_name": "TREND_DOWN",
+      "trigger_archetype": "COMPRESSION_RELEASE",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "RELEASE_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed release or failed post-break acceptance, not inside the compression body itself.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Geometry is best when compression is fresh and release has room before immediate opposing structure.",
+      "adverse_selection_risk_note": "Adverse selection rises when release occurs directly into nearby opposing liquidity or after the expansion is already crowded.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "regime_name": "RANGE_BALANCED",
+      "trigger_archetype": "COMPRESSION_RELEASE",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "RELEASE_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed release or failed post-break acceptance, not inside the compression body itself.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Geometry is best when compression is fresh and release has room before immediate opposing structure.",
+      "adverse_selection_risk_note": "Adverse selection rises when release occurs directly into nearby opposing liquidity or after the expansion is already crowded.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "regime_name": "RANGE_DIRTY",
+      "trigger_archetype": "COMPRESSION_RELEASE",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "RELEASE_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed release or failed post-break acceptance, not inside the compression body itself.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Geometry is best when compression is fresh and release has room before immediate opposing structure. Dirty range structure compresses clean target visibility and often crowds stop placement.",
+      "adverse_selection_risk_note": "Adverse selection rises when release occurs directly into nearby opposing liquidity or after the expansion is already crowded. Dirty range context raises false reclaim and false break risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "regime_name": "COMPRESSION",
+      "trigger_archetype": "COMPRESSION_RELEASE",
+      "regime_posture": "REGIME_ALLOWED_PRIMARY",
+      "invalidation_family": "RELEASE_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed release or failed post-break acceptance, not inside the compression body itself.",
+      "geometry_posture": "GEOMETRY_ACCEPTABLE",
+      "asymmetry_quality_note": "Geometry is best when compression is fresh and release has room before immediate opposing structure. Compression context can improve asymmetry only if release remains fresh and uncrowded.",
+      "adverse_selection_risk_note": "Adverse selection rises when release occurs directly into nearby opposing liquidity or after the expansion is already crowded.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "regime_name": "EXPANSION",
+      "trigger_archetype": "COMPRESSION_RELEASE",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "RELEASE_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed release or failed post-break acceptance, not inside the compression body itself.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Geometry is best when compression is fresh and release has room before immediate opposing structure. Expansion context demands extra care around already-spent distance-to-target.",
+      "adverse_selection_risk_note": "Adverse selection rises when release occurs directly into nearby opposing liquidity or after the expansion is already crowded. Expansion context raises chase and post-impulse adverse-selection risk.",
+      "confidence_posture": "MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "regime_name": "TRANSITION",
+      "trigger_archetype": "COMPRESSION_RELEASE",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "invalidation_family": "RELEASE_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed release or failed post-break acceptance, not inside the compression body itself.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Geometry is best when compression is fresh and release has room before immediate opposing structure. Transition context increases thesis plasticity; geometry must be treated conservatively until structure clarifies.",
+      "adverse_selection_risk_note": "Adverse selection rises when release occurs directly into nearby opposing liquidity or after the expansion is already crowded.",
+      "confidence_posture": "HIGH",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "regime_name": "NO_TRADE",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "regime_name": "UNKNOWN",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "TREND_UP",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "BREAKOUT_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed break acceptance and failed continuation hold, not inside breakout noise that has not resolved.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Breakout asymmetry degrades quickly when acceptance quality is generic or nearby opposing liquidity is too close.",
+      "adverse_selection_risk_note": "Adverse selection rises when a breakout is already obvious, crowded, news-like, or extended before acceptance is proven.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "TREND_DOWN",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "BREAKOUT_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed break acceptance and failed continuation hold, not inside breakout noise that has not resolved.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Breakout asymmetry degrades quickly when acceptance quality is generic or nearby opposing liquidity is too close.",
+      "adverse_selection_risk_note": "Adverse selection rises when a breakout is already obvious, crowded, news-like, or extended before acceptance is proven.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "RANGE_BALANCED",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "BREAKOUT_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed break acceptance and failed continuation hold, not inside breakout noise that has not resolved.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Breakout asymmetry degrades quickly when acceptance quality is generic or nearby opposing liquidity is too close.",
+      "adverse_selection_risk_note": "Adverse selection rises when a breakout is already obvious, crowded, news-like, or extended before acceptance is proven.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "RANGE_DIRTY",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "COMPRESSION",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "BREAKOUT_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed break acceptance and failed continuation hold, not inside breakout noise that has not resolved.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Breakout asymmetry degrades quickly when acceptance quality is generic or nearby opposing liquidity is too close. Compression context can improve asymmetry only if release remains fresh and uncrowded.",
+      "adverse_selection_risk_note": "Adverse selection rises when a breakout is already obvious, crowded, news-like, or extended before acceptance is proven.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "EXPANSION",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "invalidation_family": "BREAKOUT_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed break acceptance and failed continuation hold, not inside breakout noise that has not resolved.",
+      "geometry_posture": "GEOMETRY_CROWDED",
+      "asymmetry_quality_note": "Breakout asymmetry degrades quickly when acceptance quality is generic or nearby opposing liquidity is too close. Expansion context demands extra care around already-spent distance-to-target.",
+      "adverse_selection_risk_note": "Adverse selection rises when a breakout is already obvious, crowded, news-like, or extended before acceptance is proven. Expansion context raises chase and post-impulse adverse-selection risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "TRANSITION",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "BREAKOUT_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed break acceptance and failed continuation hold, not inside breakout noise that has not resolved.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Breakout asymmetry degrades quickly when acceptance quality is generic or nearby opposing liquidity is too close. Transition context increases thesis plasticity; geometry must be treated conservatively until structure clarifies.",
+      "adverse_selection_risk_note": "Adverse selection rises when a breakout is already obvious, crowded, news-like, or extended before acceptance is proven.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "NO_TRADE",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "UNKNOWN",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=volatility_breakout"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "TREND_UP",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "RELEASE_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed release or failed post-break acceptance, not inside the compression body itself.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Geometry is best when compression is fresh and release has room before immediate opposing structure.",
+      "adverse_selection_risk_note": "Adverse selection rises when release occurs directly into nearby opposing liquidity or after the expansion is already crowded.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "TREND_DOWN",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "RELEASE_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed release or failed post-break acceptance, not inside the compression body itself.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Geometry is best when compression is fresh and release has room before immediate opposing structure.",
+      "adverse_selection_risk_note": "Adverse selection rises when release occurs directly into nearby opposing liquidity or after the expansion is already crowded.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "RANGE_BALANCED",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "RELEASE_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed release or failed post-break acceptance, not inside the compression body itself.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Geometry is best when compression is fresh and release has room before immediate opposing structure.",
+      "adverse_selection_risk_note": "Adverse selection rises when release occurs directly into nearby opposing liquidity or after the expansion is already crowded.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "RANGE_DIRTY",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "COMPRESSION",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "RELEASE_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed release or failed post-break acceptance, not inside the compression body itself.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Geometry is best when compression is fresh and release has room before immediate opposing structure. Compression context can improve asymmetry only if release remains fresh and uncrowded.",
+      "adverse_selection_risk_note": "Adverse selection rises when release occurs directly into nearby opposing liquidity or after the expansion is already crowded.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "EXPANSION",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "invalidation_family": "RELEASE_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed release or failed post-break acceptance, not inside the compression body itself.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Geometry is best when compression is fresh and release has room before immediate opposing structure. Expansion context demands extra care around already-spent distance-to-target.",
+      "adverse_selection_risk_note": "Adverse selection rises when release occurs directly into nearby opposing liquidity or after the expansion is already crowded. Expansion context raises chase and post-impulse adverse-selection risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "TRANSITION",
+      "trigger_archetype": "BREAK_THEN_ACCEPT",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "RELEASE_ACCEPTANCE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond failed release or failed post-break acceptance, not inside the compression body itself.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Geometry is best when compression is fresh and release has room before immediate opposing structure. Transition context increases thesis plasticity; geometry must be treated conservatively until structure clarifies.",
+      "adverse_selection_risk_note": "Adverse selection rises when release occurs directly into nearby opposing liquidity or after the expansion is already crowded.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "NO_TRADE",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "regime_name": "UNKNOWN",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=range_compression_breakout|volatility_squeeze_release"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "TREND_UP",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "POST_DISPLACEMENT_REENTRY_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond reentry/hold failure after displacement, not beneath every continuation wiggle inside expansion noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Post-displacement continuation is attractive only when there is enough remaining room after the initial move.",
+      "adverse_selection_risk_note": "Adverse selection rises when the displacement already consumed the clean reward path or when reentry acceptance is weak.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "TREND_DOWN",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "POST_DISPLACEMENT_REENTRY_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond reentry/hold failure after displacement, not beneath every continuation wiggle inside expansion noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Post-displacement continuation is attractive only when there is enough remaining room after the initial move.",
+      "adverse_selection_risk_note": "Adverse selection rises when the displacement already consumed the clean reward path or when reentry acceptance is weak.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "RANGE_BALANCED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "RANGE_DIRTY",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "COMPRESSION",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "POST_DISPLACEMENT_REENTRY_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond reentry/hold failure after displacement, not beneath every continuation wiggle inside expansion noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Post-displacement continuation is attractive only when there is enough remaining room after the initial move. Compression context can improve asymmetry only if release remains fresh and uncrowded.",
+      "adverse_selection_risk_note": "Adverse selection rises when the displacement already consumed the clean reward path or when reentry acceptance is weak.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "EXPANSION",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "invalidation_family": "POST_DISPLACEMENT_REENTRY_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond reentry/hold failure after displacement, not beneath every continuation wiggle inside expansion noise.",
+      "geometry_posture": "GEOMETRY_TIGHT_BUT_FRAGILE",
+      "asymmetry_quality_note": "Post-displacement continuation is attractive only when there is enough remaining room after the initial move. Expansion context demands extra care around already-spent distance-to-target.",
+      "adverse_selection_risk_note": "Adverse selection rises when the displacement already consumed the clean reward path or when reentry acceptance is weak. Expansion context raises chase and post-impulse adverse-selection risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "TRANSITION",
+      "trigger_archetype": "POST_DISPLACEMENT_REENTRY",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "POST_DISPLACEMENT_REENTRY_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_ACCEPTANCE_FAILURE"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond reentry/hold failure after displacement, not beneath every continuation wiggle inside expansion noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Post-displacement continuation is attractive only when there is enough remaining room after the initial move. Transition context increases thesis plasticity; geometry must be treated conservatively until structure clarifies.",
+      "adverse_selection_risk_note": "Adverse selection rises when the displacement already consumed the clean reward path or when reentry acceptance is weak.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "NO_TRADE",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "UNKNOWN",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=expansion_continuation"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "TREND_UP",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the continuation hold/reset failure point, not beneath every local fluctuation in trend noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry depends on not chasing already stretched continuation; reset quality matters as much as trend quality. Trend-side structure helps, but late continuation still degrades reward-to-risk quickly.",
+      "adverse_selection_risk_note": "Adverse selection rises when continuation is entered after extension, into nearby opposing liquidity, or without reset.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "TREND_DOWN",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the continuation hold/reset failure point, not beneath every local fluctuation in trend noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry depends on not chasing already stretched continuation; reset quality matters as much as trend quality. Trend-side structure helps, but late continuation still degrades reward-to-risk quickly.",
+      "adverse_selection_risk_note": "Adverse selection rises when continuation is entered after extension, into nearby opposing liquidity, or without reset.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "RANGE_BALANCED",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "RANGE_DIRTY",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "COMPRESSION",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the continuation hold/reset failure point, not beneath every local fluctuation in trend noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry depends on not chasing already stretched continuation; reset quality matters as much as trend quality. Compression context can improve asymmetry only if release remains fresh and uncrowded.",
+      "adverse_selection_risk_note": "Adverse selection rises when continuation is entered after extension, into nearby opposing liquidity, or without reset.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "EXPANSION",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "regime_posture": "REGIME_ALLOWED_SECONDARY",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the continuation hold/reset failure point, not beneath every local fluctuation in trend noise.",
+      "geometry_posture": "GEOMETRY_ACCEPTABLE",
+      "asymmetry_quality_note": "Asymmetry depends on not chasing already stretched continuation; reset quality matters as much as trend quality. Expansion context demands extra care around already-spent distance-to-target.",
+      "adverse_selection_risk_note": "Adverse selection rises when continuation is entered after extension, into nearby opposing liquidity, or without reset. Expansion context raises chase and post-impulse adverse-selection risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "TRANSITION",
+      "trigger_archetype": "MOMENTUM_CONTINUATION_CONFIRM",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "CONTINUATION_STRUCTURE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_CONTINUATION_FAILURE",
+        "INVALIDATION_STRUCTURAL"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond the continuation hold/reset failure point, not beneath every local fluctuation in trend noise.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Asymmetry depends on not chasing already stretched continuation; reset quality matters as much as trend quality. Transition context increases thesis plasticity; geometry must be treated conservatively until structure clarifies.",
+      "adverse_selection_risk_note": "Adverse selection rises when continuation is entered after extension, into nearby opposing liquidity, or without reset.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "NO_TRADE",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "regime_name": "UNKNOWN",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CORE_CANON",
+      "lineage_reference": "E-1 canon group=CORE_CANON; state=ACTIVE_RUNTIME_CANON; strategy_members=trend_momentum|momentum_breakout_cont_v1|micro_structure_reentry_v1|breakdown_momentum_v1|lower_high_rejection_v1"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "regime_name": "TREND_UP",
+      "trigger_archetype": "MICRO_EXPANSION_RELEASE",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "MICRO_RELEASE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond micro-release failure or failed micro acceptance, not inside the micro-range body where noise dominates.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Micro expansion geometry can be attractive only when the release is fresh, uncrowded, and not immediately target-complete.",
+      "adverse_selection_risk_note": "Adverse selection rises sharply when micro release is late, crowded, or dependent on very tight fragile stops.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "regime_name": "TREND_DOWN",
+      "trigger_archetype": "MICRO_EXPANSION_RELEASE",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "MICRO_RELEASE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond micro-release failure or failed micro acceptance, not inside the micro-range body where noise dominates.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Micro expansion geometry can be attractive only when the release is fresh, uncrowded, and not immediately target-complete.",
+      "adverse_selection_risk_note": "Adverse selection rises sharply when micro release is late, crowded, or dependent on very tight fragile stops.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "regime_name": "RANGE_BALANCED",
+      "trigger_archetype": "MICRO_EXPANSION_RELEASE",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "MICRO_RELEASE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond micro-release failure or failed micro acceptance, not inside the micro-range body where noise dominates.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Micro expansion geometry can be attractive only when the release is fresh, uncrowded, and not immediately target-complete.",
+      "adverse_selection_risk_note": "Adverse selection rises sharply when micro release is late, crowded, or dependent on very tight fragile stops.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "regime_name": "RANGE_DIRTY",
+      "trigger_archetype": "MICRO_EXPANSION_RELEASE",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "MICRO_RELEASE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond micro-release failure or failed micro acceptance, not inside the micro-range body where noise dominates.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Micro expansion geometry can be attractive only when the release is fresh, uncrowded, and not immediately target-complete. Dirty range structure compresses clean target visibility and often crowds stop placement.",
+      "adverse_selection_risk_note": "Adverse selection rises sharply when micro release is late, crowded, or dependent on very tight fragile stops. Dirty range context raises false reclaim and false break risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "regime_name": "COMPRESSION",
+      "trigger_archetype": "MICRO_EXPANSION_RELEASE",
+      "regime_posture": "REGIME_CONDITIONAL",
+      "invalidation_family": "MICRO_RELEASE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond micro-release failure or failed micro acceptance, not inside the micro-range body where noise dominates.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Micro expansion geometry can be attractive only when the release is fresh, uncrowded, and not immediately target-complete. Compression context can improve asymmetry only if release remains fresh and uncrowded.",
+      "adverse_selection_risk_note": "Adverse selection rises sharply when micro release is late, crowded, or dependent on very tight fragile stops.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "regime_name": "EXPANSION",
+      "trigger_archetype": "MICRO_EXPANSION_RELEASE",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "MICRO_RELEASE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond micro-release failure or failed micro acceptance, not inside the micro-range body where noise dominates.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Micro expansion geometry can be attractive only when the release is fresh, uncrowded, and not immediately target-complete. Expansion context demands extra care around already-spent distance-to-target.",
+      "adverse_selection_risk_note": "Adverse selection rises sharply when micro release is late, crowded, or dependent on very tight fragile stops. Expansion context raises chase and post-impulse adverse-selection risk.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "regime_name": "TRANSITION",
+      "trigger_archetype": "MICRO_EXPANSION_RELEASE",
+      "regime_posture": "REGIME_WEAK_FIT",
+      "invalidation_family": "MICRO_RELEASE_FAILURE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_REACHED",
+        "INVALIDATION_ACCEPTANCE_FAILURE",
+        "INVALIDATION_CONFIRMED"
+      ],
+      "secondary_invalidation_state_family": [
+        "INVALIDATION_EARLY_WARNING",
+        "INVALIDATION_PENDING",
+        "INVALIDATION_EXHAUSTION_COLLAPSE"
+      ],
+      "stop_location_logic_note": "Conceptual stop should sit beyond micro-release failure or failed micro acceptance, not inside the micro-range body where noise dominates.",
+      "geometry_posture": "GEOMETRY_POOR",
+      "asymmetry_quality_note": "Micro expansion geometry can be attractive only when the release is fresh, uncrowded, and not immediately target-complete. Transition context increases thesis plasticity; geometry must be treated conservatively until structure clarifies.",
+      "adverse_selection_risk_note": "Adverse selection rises sharply when micro release is late, crowded, or dependent on very tight fragile stops.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "regime_name": "NO_TRADE",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "regime_name": "UNKNOWN",
+      "trigger_archetype": "TRIGGER_NOT_APPLICABLE",
+      "regime_posture": "REGIME_SUPPRESSED",
+      "invalidation_family": "INVALIDATION_NOT_APPLICABLE",
+      "primary_invalidation_state_family": [
+        "INVALIDATION_NOT_APPLICABLE"
+      ],
+      "secondary_invalidation_state_family": [],
+      "stop_location_logic_note": "Suppressed regime posture: stop-location logic is intentionally not promoted because the thesis should not be licensed structurally here.",
+      "geometry_posture": "GEOMETRY_NOT_APPLICABLE",
+      "asymmetry_quality_note": "Geometry is not applicable while regime posture remains suppressed.",
+      "adverse_selection_risk_note": "Adverse selection is structurally dominant because the family is suppressed in this regime.",
+      "confidence_posture": "LOW_TO_MODERATE",
+      "current_canon_class": "CONDITIONAL_CANDIDATES",
+      "lineage_reference": "E-1 canon group=CONDITIONAL_CANDIDATES; state=ACTIVE_RUNTIME_BOUNDED; strategy_members=micro_range_expansion"
+    }
+  ],
+  "risk_mapping_boundary_note": "E6 invalidation/risk mapping is non-runtime, non-executing, and non-licensing until later exit/scorecard/governance phases."
+}

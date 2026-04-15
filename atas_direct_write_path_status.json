@@ -1,0 +1,20 @@
+{
+  "schema_version": "ATAS_DIRECT_WRITE_PATH_STATUS_V1",
+  "artifact_role": "ATAS_PATH_CLASSIFICATION_STATUS",
+  "active_direction": "ATAS_DIRECT_WRITE_CORE",
+  "active_path": "ATAS_CSHARP_WRITER_TO_SINGLE_JSON_TO_MT5_THIN_INTAKE",
+  "active_core_file": "MQL5/Files/AI/atas_microstructure_context.json",
+  "active_status_file": "MQL5/Files/AI/atas_microstructure_status.json",
+  "legacy_chain_state": "RECLASSIFIED_LEGACY_INACTIVE_FOR_ACTIVE_DIRECTION",
+  "legacy_surface_state": "TRANSITIONAL_MIRROR_ONLY",
+  "legacy_transitional_surfaces": [
+    "MQL5/Files/AI/atas_runtime_context.json",
+    "MQL5/Files/AI/atas_runtime_context_status.json"
+  ],
+  "legacy_chain_components": [
+    "external_adapter/atas_semantic_adapter/future_exporter",
+    "external_adapter/atas_semantic_adapter/runtime",
+    "external_adapter/atas_semantic_adapter/src"
+  ],
+  "authority_note": "ATAS remains bounded external advisory context only. MT5 remains sole runtime/decision/risk/governor/execution authority."
+}

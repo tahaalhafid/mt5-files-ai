@@ -1,0 +1,90 @@
+{
+  "validator_version": "ATAS_PHASE2_KICKOFF_VALIDATOR_V1",
+  "evaluated_at_utc": "2026-04-10T14:45:01.878153Z",
+  "candidate_path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Experts\\AI\\atas_microstructure_phase2_kickoff_v1\\samples\\state_bundle_candidate_example.json",
+  "result": "PASS",
+  "errors": [],
+  "warnings": [],
+  "family_reports": {
+    "OrderFlowState": {
+      "classification": "AVAILABLE",
+      "completeness_ratio": 0.8333,
+      "present_known_fields": 10,
+      "known_field_count": 12,
+      "missing_mandatory_fields": [],
+      "invalid_field_types": [],
+      "forbidden_field_hits": [],
+      "unknown_fields": []
+    },
+    "LiquidityState": {
+      "classification": "AVAILABLE",
+      "completeness_ratio": 0.4167,
+      "present_known_fields": 5,
+      "known_field_count": 12,
+      "missing_mandatory_fields": [],
+      "invalid_field_types": [],
+      "forbidden_field_hits": [],
+      "unknown_fields": []
+    },
+    "LevelInteractionState": {
+      "classification": "AVAILABLE",
+      "completeness_ratio": 0.3125,
+      "present_known_fields": 5,
+      "known_field_count": 16,
+      "missing_mandatory_fields": [],
+      "invalid_field_types": [],
+      "forbidden_field_hits": [],
+      "unknown_fields": []
+    },
+    "MicrostructureEnvironmentEvidence": {
+      "classification": "AVAILABLE",
+      "completeness_ratio": 0.8333,
+      "present_known_fields": 10,
+      "known_field_count": 12,
+      "missing_mandatory_fields": [],
+      "invalid_field_types": [],
+      "forbidden_field_hits": [],
+      "unknown_fields": []
+    },
+    "QualityValidityState": {
+      "classification": "AVAILABLE",
+      "completeness_ratio": 1.0,
+      "present_known_fields": 13,
+      "known_field_count": 13,
+      "missing_mandatory_fields": [],
+      "invalid_field_types": [],
+      "forbidden_field_hits": [],
+      "unknown_fields": []
+    }
+  },
+  "phase1_compatibility": {
+    "core_packet_check": {
+      "status": "SKIPPED",
+      "errors": []
+    },
+    "extended_packet_check": {
+      "status": "SKIPPED",
+      "errors": []
+    }
+  },
+  "telemetry": {
+    "generated_at_utc": "2026-04-10T17:45:00Z",
+    "evaluated_at_utc": "2026-04-10T14:45:01.878406Z",
+    "family_completeness": {
+      "OrderFlowState": 0.8333,
+      "LiquidityState": 0.4167,
+      "LevelInteractionState": 0.3125,
+      "MicrostructureEnvironmentEvidence": 0.8333,
+      "QualityValidityState": 1.0
+    },
+    "missing_field_families": [],
+    "invalid_field_families": [],
+    "forbidden_field_families": [],
+    "source_freshness": {
+      "candidate_age_seconds": -10798,
+      "quality_validity_age_seconds": 5
+    },
+    "freshness_state": "FRESH",
+    "attachment_state": "SHADOW_NOT_ATTACHED"
+  }
+}

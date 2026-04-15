@@ -1,0 +1,181 @@
+{
+  "artifact_role": "AUTHORITATIVE_EDGE_FACTORY_EXIT_ARCHITECTURE_STATUS",
+  "artifact_authority_class": "FACTORY_EXIT_ARCHITECTURE_VISIBILITY_ONLY",
+  "exit_architecture_status_version": "E7_EXIT_ARCHITECTURE_STATUS_V1",
+  "phase_id": "E7",
+  "counts_by_exit_family": {
+    "ROTATION_REVERSION_EXIT": 36,
+    "STRUCTURAL_CONTINUATION_EXIT": 36,
+    "BREAKOUT_STAGING_EXIT": 27,
+    "POST_DISPLACEMENT_HOLD_EXIT": 9,
+    "MICRO_EXPANSION_FAST_EXIT": 9,
+    "EXHAUSTION_PROTECTIVE_EXIT": 0
+  },
+  "counts_by_primary_exit_state": {
+    "EXIT_STRUCTURAL_TRAIL_ELIGIBLE": 21,
+    "EXIT_NOT_APPLICABLE": 40,
+    "EXIT_TARGET_1_ELIGIBLE": 44,
+    "EXIT_PARTIAL_REDUCTION_ELIGIBLE": 12
+  },
+  "counts_by_regime_primary_exit_state": {
+    "TREND_UP": {
+      "EXIT_STRUCTURAL_TRAIL_ELIGIBLE": 4,
+      "EXIT_TARGET_1_ELIGIBLE": 7,
+      "EXIT_PARTIAL_REDUCTION_ELIGIBLE": 2
+    },
+    "TREND_DOWN": {
+      "EXIT_STRUCTURAL_TRAIL_ELIGIBLE": 4,
+      "EXIT_TARGET_1_ELIGIBLE": 7,
+      "EXIT_PARTIAL_REDUCTION_ELIGIBLE": 2
+    },
+    "RANGE_BALANCED": {
+      "EXIT_NOT_APPLICABLE": 3,
+      "EXIT_TARGET_1_ELIGIBLE": 7,
+      "EXIT_STRUCTURAL_TRAIL_ELIGIBLE": 1,
+      "EXIT_PARTIAL_REDUCTION_ELIGIBLE": 2
+    },
+    "RANGE_DIRTY": {
+      "EXIT_NOT_APPLICABLE": 7,
+      "EXIT_TARGET_1_ELIGIBLE": 4,
+      "EXIT_PARTIAL_REDUCTION_ELIGIBLE": 2
+    },
+    "COMPRESSION": {
+      "EXIT_STRUCTURAL_TRAIL_ELIGIBLE": 4,
+      "EXIT_TARGET_1_ELIGIBLE": 7,
+      "EXIT_PARTIAL_REDUCTION_ELIGIBLE": 2
+    },
+    "EXPANSION": {
+      "EXIT_STRUCTURAL_TRAIL_ELIGIBLE": 4,
+      "EXIT_TARGET_1_ELIGIBLE": 5,
+      "EXIT_NOT_APPLICABLE": 4
+    },
+    "TRANSITION": {
+      "EXIT_STRUCTURAL_TRAIL_ELIGIBLE": 4,
+      "EXIT_TARGET_1_ELIGIBLE": 7,
+      "EXIT_PARTIAL_REDUCTION_ELIGIBLE": 2
+    },
+    "NO_TRADE": {
+      "EXIT_NOT_APPLICABLE": 13
+    },
+    "UNKNOWN": {
+      "EXIT_NOT_APPLICABLE": 13
+    }
+  },
+  "families_with_vague_exit_logic": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "reason": "Breakout staging remains conceptually useful but still leans on broad post-break management language rather than highly specific path segmentation."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "reason": "Post-displacement hold logic is structurally sensible but still broad around when to hold versus harvest versus time-stop."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "reason": "Micro expansion exit expectations are directionally clear but still sensitive to small-path noise and need later sharpening."
+    }
+  ],
+  "families_overdependent_on_generic_profit_taking": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "reason": "Without stronger later scorecards, continuation exits can collapse back into generic objective-taking instead of true structural hold logic."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "reason": "Breakout logic can degrade into simple fixed-profit thinking unless acceptance/failure-to-expand path logic stays visible."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "reason": "Post-displacement continuation can drift toward generic profit taking if momentum-decay handling is not made more explicit later."
+    }
+  ],
+  "families_highly_exposed_to_failure_to_expand": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "reason": "Release quality is highly path-dependent; many otherwise attractive breaks fail by not expanding sufficiently after release."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "reason": "Volatility breakout is structurally exposed to fast stall/no-follow-through deterioration after initial trigger."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "reason": "Micro expansion setups are especially vulnerable to immediate post-release stall."
+    }
+  ],
+  "families_with_weak_time_stop_definition": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "reason": "Continuation families conceptually prefer hold/trail logic, so time-stop thresholds are still less mature than path-based trailing logic."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "reason": "Post-displacement hold can remain directionally plausible while time efficiency decays gradually; later sharpening is needed."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "reason": "Reversal exit timing is more naturally structural/exhaustive than purely clock-based, so time-stop logic remains secondary and less specific."
+    }
+  ],
+  "families_with_exit_logic_mismatched_to_thesis_style": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "reason": "Breakout staging is appropriate, but path logic still risks being too generic for volatility-specific expansion behavior."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "reason": "Post-displacement hold logic is directionally aligned but still broad relative to the thesis nuances of already-spent displacement."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "reason": "Fast micro-expansion exits are structurally appropriate, but current exit articulation still needs more thesis-specific micro-path detail."
+    }
+  ],
+  "late_sensitive_regime_postures_inherited_from_E5": [
+    "TREND_UP",
+    "TREND_DOWN",
+    "EXPANSION",
+    "TRANSITION",
+    "COMPRESSION"
+  ],
+  "exit_status_boundary_note": "Exit architecture remains factory-level only. It does not grant runtime exit behavior, live licensing, or execution permission.",
+  "hybrid_intake_compatible": true,
+  "codification_reference_supported": true,
+  "codification_runtime_authority": false,
+  "codification_review_required_by_default": true,
+  "rich_intake_lineage_supported": true,
+  "rich_intake_source_awareness_supported": true,
+  "rich_material_detail_awareness_supported": true,
+  "semantic_priority_over_code_enforced": true,
+  "ambiguity_preservation_supported": true,
+  "contradiction_visibility_supported": true,
+  "downstream_richness_utilization_ready": true,
+  "source_intake_gateway_richness_utilization_model_version": "V1",
+  "factory_hybrid_intake_operational_consistency_rules_version": "V1",
+  "factory_truth_vocabulary_contract_version": "PHASE1_TRUTH_VOCAB_DISCIPLINE_V1",
+  "legacy_ready_field_interpretation": "ARCHITECTURE_DEFINED_AND_STRUCTURALLY_SUPPORTED_ONLY",
+  "exit_architecture_architecture_defined": true,
+  "exit_architecture_structural_support_enabled": true,
+  "exit_architecture_records_emitted": true,
+  "exit_architecture_records_linked": true,
+  "exit_architecture_records_reviewed": false,
+  "exit_architecture_records_validated": false,
+  "exit_architecture_experiment_ready": false,
+  "exit_architecture_canon_eligible": false,
+  "exit_architecture_truth_note": "exit_architecture architecture and branch records may be defined/supported/emitted here, but this does not imply reviewed, validated, experiment-ready, or canon-eligible outputs."
+}

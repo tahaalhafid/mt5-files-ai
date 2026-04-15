@@ -1,0 +1,30 @@
+{
+  "schema_version": "DATABENTO_SOURCE_ENVELOPE_V1",
+  "source_packet_id": "db_src_min_001",
+  "source_mode": "FILE_OR_PLACEHOLDER",
+  "source_symbol": "XAUUSD",
+  "execution_symbol": "XAUUSD",
+  "event_time": "2026-04-07T08:00:00Z",
+  "created_time": "2026-04-07T08:00:03Z",
+  "fresh_until": "2026-04-07T08:03:03Z",
+  "source_health": "HEALTHY",
+  "data_quality_state": "MEDIUM",
+  "packet_confidence": 0.62,
+  "trace_id": "DB_TRACE_MIN_001",
+  "market_state": {
+    "session_context": "LONDON",
+    "mid_price": 3231.15,
+    "spread_ticks": 8.0,
+    "trade_intensity_state": "NEUTRAL",
+    "book_pressure_state": "BALANCED",
+    "volatility_state": "NORMAL",
+    "liquidity_state": "STABLE"
+  },
+  "book_trade_state": {
+    "best_bid_price": 3231.1,
+    "best_ask_price": 3231.2,
+    "last_trade_price": 3231.15,
+    "last_trade_size": 1.2,
+    "rolling_volume_hint": 102.5
+  }
+}

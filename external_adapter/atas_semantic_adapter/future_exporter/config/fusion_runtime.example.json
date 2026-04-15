@@ -1,0 +1,22 @@
+{
+  "schema_version": "HYBRID_FUSION_RUNTIME_CONFIG_V1",
+  "fusion_enabled": false,
+  "databento_required_for_primary_market_state": true,
+  "atas_auto_promote_to_primary": false,
+  "concordance_tracking_enabled": true,
+  "conflict_tracking_enabled": true,
+  "freshness_alignment_required": true,
+  "symbol_alignment_required": true,
+  "semantic_adapter_mandatory": true,
+  "direct_mt5_write_allowed": false,
+  "max_branch_time_skew_sec": 120,
+  "databento_source_packet_path": "..\\runtime\\databento_source\\databento_source_packet.json",
+  "atas_semantic_packet_path": "..\\runtime\\atas_source\\atas_semantic_packet.json",
+  "acquisition_output_path": "..\\runtime\\acquisition_input\\acquisition_input_payload.json",
+  "fusion_status_output_path": "..\\runtime\\fusion\\fusion_status.json",
+  "write_policy": {
+    "write_mode": "ATOMIC_REPLACE",
+    "temp_suffix": ".tmp"
+  }
+}
+

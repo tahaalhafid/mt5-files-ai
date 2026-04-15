@@ -1,0 +1,10 @@
+active_operating_cohort_status
+active_operating_cohort_id=O3_FIRST_OPERATING_COHORT_V1
+active_operating_cohort_state=COHORT_ACTIVE
+active_operating_candidates=LIQUIDITY_REVERSAL,MEAN_RECLAIM,TREND_CONTINUATION,COMPRESSION_BREAKOUT
+candidate_count=4
+operating_cohort_admission_semantics=FAMILY_LEVEL
+candidate_sources=package5_pilot_cycle|packageC_pilot_evidence_design|factory_material_registry
+cohort_activation_reason=first_governance_valid_operating_cohort_cutover
+cohort_scope_note=Execution admitted only for current governance-valid operating cohort families. Family-level admission; not exact candidate identity-level admission.
+last_updated=2026.04.15 13:11:41

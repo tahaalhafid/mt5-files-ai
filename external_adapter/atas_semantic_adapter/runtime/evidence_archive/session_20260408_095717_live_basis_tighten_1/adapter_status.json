@@ -1,0 +1,22 @@
+{
+  "schema_version": "ATAS_ADAPTER_STATUS_V1",
+  "last_run_timestamp": "2026-04-08T06:56:36.0373743\u002B00:00",
+  "last_input_path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\external_adapter\\atas_semantic_adapter\\runtime\\producer_input\\atas_export_payload.json",
+  "last_output_path": "C:\\Users\\INFINTY GROUP\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\MQL5\\Files\\AI\\atas_runtime_context.json",
+  "last_packet_id": "atas_ind_1775631371",
+  "last_acceptance_state": "ACCEPTED_SHADOW_ONLY",
+  "last_rejection_reason": "NONE",
+  "source_symbol": "GC",
+  "execution_symbol": "XAUUSD",
+  "source_symbol_original": "GC",
+  "cross_instrument_translation_applied": false,
+  "price_anchor_fields_suppressed": true,
+  "cross_instrument_basis_value": null,
+  "quality_state": "HIGH",
+  "freshness_state": "FRESH",
+  "level_candidate_count": 0,
+  "packet_age_ms": 25139,
+  "shadow_packet_written": true,
+  "adapter_mode": "ONE_SHOT_SHADOW_ONLY",
+  "trace_id": "ATAS_ADAPTER_1775631396_atas_ind_1775631371"
+}

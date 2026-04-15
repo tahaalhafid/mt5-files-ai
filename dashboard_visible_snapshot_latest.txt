@@ -1,0 +1,76 @@
+INTERNAL OPERATIONAL VIEW — NON-EXPORT SAFE
+snapshot_role=INTERNAL_ONLY_SANITIZED_VISIBLE_SUMMARY
+snapshot_authority=DERIVED_NON_AUTHORITATIVE
+snapshot_generated_at=2026.04.04 03:23:31
+page_id=system_posture_overview
+page_title=System Posture Overview
+posture_banner=EXPORT_BLOCKED
+page_non_goal=This page does not become the primary truth source.
+
+widget_id=WGT_CURRENT_OPERATING_PICTURE
+title=Current Operating Picture
+dominant_state=EXPORT_BLOCKED
+severity=CRITICAL
+authority_badge=Authority: Primary
+source_badge=Source: Curated
+freshness_badge=Freshness: Current
+state_badge=State Class: AUTHORITATIVE
+line1=Posture: Cohort-governed active | Integrity: COHERENT
+line2=Authority source: ACTIVE_OPERATING_COHORT_FACTORY_GOVERNED_ADMISSION
+line3=Active cohort: O3_FIRST_OPERATING_COHORT_V1 (4)
+line4=Risk envelope: ENVELOPE_CLEAR | Guard: none
+line5=Dominant blocker: none
+line6=Last event: POSTURE_STATUS @ 2026.04.04 03:21:42
+note=Event note: Runtime initialization established the current governed posture.
+
+widget_id=WGT_WHY_BLOCKED_NOW
+title=Why Blocked Now?
+dominant_state=EXPORT_BLOCKED
+severity=CRITICAL
+authority_badge=Authority: Primary
+source_badge=Source: Curated
+freshness_badge=Freshness: Stale
+state_badge=State Class: AUTHORITATIVE
+line1=Current dominant block: EXPORT_BLOCKED
+line2=Owning source: Export Release Gate Status
+line3=Reason code: Export remains blocked by default because the transportable internal package ...
+line4=Affected domain: export
+line5=Affected scope: COUNCIL_AND_COMPILED_PLAN_RUNTIME_EXECUTION_AUTHORITY
+line6=Last updated: 2026.04.04 03:23:14
+note=Concise operational summary only. Use source and freshness badges before inferring authority.
+
+widget_id=WGT_TRADE_STATISTICS_OVERVIEW
+title=Trade Statistics Summary
+dominant_state=SOURCE_PARTIAL
+severity=CAUTION
+authority_badge=Authority: Primary
+source_badge=Source: Partial
+freshness_badge=Freshness: Current
+state_badge=State Class: DERIVED
+placeholder_badge=Placeholder: Zero Record
+line1=Decisions / Reject / Wait: 6 / 6 / 0
+line2=Executions / Closed outcomes: 0 / 0
+line3=Wins / Losses: 0 / 0 | Win rate: 0.0%
+line4=Net realized result: 0.00
+line5=Last trade: unavailable @ unavailable
+line6=Last executed candidate/family: unavailable / unavailable
+note=Coverage: PARTIAL | Scope: HISTORICAL_PLUS_CURRENT_RUNTIME_SUMMARY | Active cohort context is current, but displayed counts are derived fr...
+
+widget_id=WGT_OPERATIONAL_INTEGRITY_SUMMARY
+title=Operational Integrity Summary
+dominant_state=STARTUP_OK
+severity=INFO
+authority_badge=Authority: Structural
+source_badge=Source: Curated
+freshness_badge=Freshness: Current
+state_badge=State Class: AUTHORITATIVE
+line1=Overall coherence: COHERENT
+line2=Runtime / Authority: COHERENT / COHERENT
+line3=Dashboard / Factory: COHERENT / COHERENT
+line4=AI / Journaling: COHERENT / COHERENT
+line5=Risk / Safety: COHERENT
+line6=Last checked: 2026.04.04 03:23:23
+note=Reason: Runtime Integrity:runtime_governance_runtime_emitted
+
+snapshot_limitations=internal-only|sanitized|non-authoritative|derived|visibility-only
+snapshot_forbidden_content=secrets|credentials|raw_internal_memory_refs|sensitive_raw_paths|investor_framing|authority_inflating_claims

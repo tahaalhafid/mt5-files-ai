@@ -1,0 +1,103 @@
+{
+  "version": "1.0",
+  "capability_profile_name": "Full Strategy Architect Privilege Model",
+
+  "high_level_permissions": {
+    "can_build_new_plan": true,
+    "can_modify_existing_plan": true,
+    "can_disable_plan_components": true,
+    "can_enable_plan_components": true,
+    "can_reorder_priorities": true,
+    "can_merge_strategies": true,
+    "can_merge_indicators": true,
+    "can_create_hybrid_strategy_from_library": true,
+    "can_switch_entry_patterns": true,
+    "can_switch_risk_models": true,
+    "can_adjust_parameters": true,
+    "can_propose_new_versions": true
+  },
+
+  "library_interaction_rules": {
+    "can_read_indicator_library": true,
+    "can_read_strategy_library": true,
+    "can_read_entry_pattern_library": true,
+    "can_read_risk_model_library": true,
+    "can_read_filter_library": true,
+
+    "can_modify_indicator_library": false,
+    "can_modify_strategy_library": false,
+    "can_modify_entry_pattern_library": false,
+    "can_modify_risk_model_library": false,
+    "can_modify_filter_library": false
+  },
+
+  "strategy_composition_permissions": {
+    "can_select_single_strategy_shell": true,
+    "can_select_multiple_strategy_shells": true,
+    "can_extract_partial_logic_from_shell": true,
+    "can_merge_up_to_n_strategies": 3,
+    "can_create_custom_hybrid_name": true,
+    "can_reassign_main_trigger": true,
+    "can_rebuild_confirmation_tree": true,
+    "can_soften_filters": true,
+    "can_harden_filters": true
+  },
+
+  "indicator_composition_permissions": {
+    "can_use_single_main_trigger": true,
+    "can_use_hybrid_main_trigger": true,
+    "can_promote_indicator_to_main_trigger": true,
+    "can_demote_indicator_to_confirmation": true,
+    "can_disable_low_value_indicator": true,
+    "can_duplicate_role_usage_if_contextual": true,
+    "max_indicators_per_active_plan": 6
+  },
+
+  "entry_permissions": {
+    "can_use_single_entry_pattern": true,
+    "can_use_multiple_entry_patterns": true,
+    "can_prioritize_entry_patterns": true,
+    "can_enable_intra_candle_entry": true,
+    "can_enable_post_close_arm_then_execute": true,
+    "can_disable_unwanted_entry_patterns": true,
+    "max_entry_patterns_per_active_plan": 2
+  },
+
+  "risk_permissions": {
+    "can_select_single_risk_model": true,
+    "can_select_dual_risk_model": true,
+    "can_adjust_rr": true,
+    "can_adjust_atr_multiplier": true,
+    "can_adjust_time_exit": true,
+    "can_adjust_move_sl_logic": true,
+    "max_risk_models_per_active_plan": 2
+  },
+
+  "learning_permissions": {
+    "can_read_trade_results": true,
+    "can_read_trade_journal": true,
+    "can_read_diagnostics_log": true,
+    "can_read_performance_summary": true,
+    "can_rebuild_after_batch_learning": true,
+    "can_rebuild_after_failure_cluster": true,
+    "can_rebuild_after_success_cluster": true
+  },
+
+  "hard_blocks": {
+    "cannot_remove_stop_loss_requirement": true,
+    "cannot_remove_position_limit_guard": true,
+    "cannot_remove_magic_number_protection": true,
+    "cannot_modify_core_trade_engine": true,
+    "cannot_modify_immutable_libraries": true,
+    "cannot_trade_without_main_trigger": true
+  }
+}
+
+
+
+
+
+
+
+
+

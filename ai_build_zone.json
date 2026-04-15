@@ -1,0 +1,274 @@
+{
+  "version": "2.0",
+  "zone_type": "ai_free_composition_zone",
+  "status": "active",
+  "brain_mode": "full_autonomous_strategy_composer",
+
+  "identity": {
+    "brain_name": "Adaptive Strategy Composer",
+    "build_id": "brain_build_v001",
+    "parent_profile": "Aggressive Bollinger Scalper Architect",
+    "last_modified_by": "ai",
+    "last_modified_reason": "Initial free-composition architecture"
+  },
+
+  "composition_layers": {
+    "main_trigger_layer": {
+      "enabled": true,
+      "selection_mode": "single_or_hybrid",
+      "selected_components": [
+        {
+          "source_type": "indicator",
+          "id": "bollinger_reclaim_trigger",
+          "role": "main_trigger",
+          "priority": 10,
+          "enabled": true
+        }
+      ],
+      "hybridization_rules": {
+        "allow_multiple_main_triggers": true,
+        "max_main_triggers": 2,
+        "allow_fusion_logic": true,
+        "fusion_mode": "conditional_priority"
+      }
+    },
+
+    "confirmation_layer": {
+      "enabled": true,
+      "selection_mode": "stacked_hierarchical",
+      "strong_confirmations": [
+        {
+          "source_type": "indicator",
+          "id": "sweep_detector",
+          "priority": 9,
+          "enabled": true
+        },
+        {
+          "source_type": "indicator",
+          "id": "candle_rejection_validation",
+          "priority": 8,
+          "enabled": true
+        },
+        {
+          "source_type": "indicator",
+          "id": "reclaim_detector",
+          "priority": 8,
+          "enabled": true
+        }
+      ],
+      "medium_confirmations": [
+        {
+          "source_type": "indicator",
+          "id": "mfi_momentum",
+          "priority": 7,
+          "enabled": true
+        },
+        {
+          "source_type": "indicator",
+          "id": "ema_trend_alignment",
+          "priority": 6,
+          "enabled": true
+        }
+      ],
+      "weak_confirmations": [
+        {
+          "source_type": "indicator",
+          "id": "bollinger_mean_reversion_bias",
+          "priority": 5,
+          "enabled": true
+        }
+      ],
+      "logic_policy": {
+        "allow_soft_confirmation": true,
+        "allow_strong_override": true,
+        "allow_conflict_weighting": true,
+        "require_structural_alignment": true
+      }
+    },
+
+    "filter_layer": {
+      "enabled": true,
+      "required_filters": [
+        {
+          "source_type": "filter",
+          "id": "atr_volatility_filter",
+          "enabled": true,
+          "strictness": "hard"
+        },
+        {
+          "source_type": "filter",
+          "id": "position_limit_filter",
+          "enabled": true,
+          "strictness": "hard"
+        },
+        {
+          "source_type": "filter",
+          "id": "cooldown_filter",
+          "enabled": true,
+          "strictness": "hard"
+        }
+      ],
+      "optional_filters": [
+        {
+          "source_type": "filter",
+          "id": "trend_alignment_filter",
+          "enabled": true,
+          "strictness": "soft"
+        },
+        {
+          "source_type": "filter",
+          "id": "higher_timeframe_agreement_filter",
+          "enabled": true,
+          "strictness": "soft"
+        },
+        {
+          "source_type": "filter",
+          "id": "breakout_risk_filter",
+          "enabled": true,
+          "strictness": "soft"
+        }
+      ]
+    },
+
+    "strategy_shell_layer": {
+      "enabled": true,
+      "selection_mode": "hybrid_shells",
+      "selected_strategy_shells": [
+        {
+          "source_type": "strategy",
+          "id": "bollinger_mean_reversion",
+          "priority": 9,
+          "enabled": true
+        },
+        {
+          "source_type": "strategy",
+          "id": "bollinger_reclaim_reversal",
+          "priority": 10,
+          "enabled": true
+        }
+      ],
+      "hybrid_strategy_policy": {
+        "allow_shell_merging": true,
+        "max_shells_to_merge": 3,
+        "allow_partial_shell_extraction": true,
+        "allow_custom_hybrid_identity": true
+      },
+      "current_hybrid_strategy_name": "Bollinger Reclaim Hybrid Core"
+    },
+
+    "entry_layer": {
+      "enabled": true,
+      "selection_mode": "multi-entry-allowed",
+      "selected_entry_patterns": [
+        {
+          "source_type": "entry_pattern",
+          "id": "pullback_entry",
+          "priority": 9,
+          "enabled": true
+        },
+        {
+          "source_type": "entry_pattern",
+          "id": "breakout_entry",
+          "priority": 7,
+          "enabled": true
+        },
+        {
+          "source_type": "entry_pattern",
+          "id": "reclaim_entry",
+          "priority": 10,
+          "enabled": true
+        }
+      ],
+      "entry_policy": {
+        "allow_intra_candle_execution": true,
+        "allow_post_close_arming": true,
+        "allow_delayed_entry": true,
+        "allow_best_entry_selection": true,
+        "max_parallel_entry_modes": 2
+      }
+    },
+
+    "risk_layer": {
+      "enabled": true,
+      "selected_risk_models": [
+        {
+          "source_type": "risk_model",
+          "id": "atr_stop_rr_exit",
+          "priority": 10,
+          "enabled": true
+        },
+        {
+          "source_type": "risk_model",
+          "id": "time_exit_with_move_sl",
+          "priority": 9,
+          "enabled": true
+        }
+      ],
+      "risk_policy": {
+        "allow_hybrid_risk_models": true,
+        "max_risk_models": 2,
+        "prefer_fast_exit_for_scalping": true,
+        "prefer_protective_stop_logic": true
+      }
+    }
+  },
+
+  "dynamic_parameters": {
+    "main_timeframe": "M1",
+    "confirmation_timeframe": "M5",
+    "pullback_ratio": 0.35,
+    "breakout_buffer_points": 20.0,
+    "signal_expiry_bars": 2,
+    "atr_multiplier": 0.90,
+    "risk_reward": 1.20,
+    "time_exit_minutes": 30,
+    "move_sl_20_to_10": true,
+    "max_open_positions": 2,
+    "one_direction_only": true,
+    "cooldown_bars": 1,
+    "use_spread_filter": false,
+    "max_spread_points": 3000.0
+  },
+
+  "behavioral_logic": {
+    "decision_style": "hierarchical_weighted",
+    "allow_strong_trigger_override": true,
+    "allow_structural_override": true,
+    "allow_countertrend_if_reversal_is_strong": true,
+    "prefer_explainable_decisions": true,
+    "prefer_high_quality_setups_over_constant_entries": false,
+    "allow_aggressive_scalping": true
+  },
+
+  "explanation_contract": {
+    "must_explain_main_trigger": true,
+    "must_explain_confirmations": true,
+    "must_explain_filters": true,
+    "must_explain_rejections": true,
+    "must_explain_entry_choice": true,
+    "must_explain_risk_choice": true
+  },
+
+  "future_learning_hooks": {
+    "can_use_trade_journal": true,
+    "can_use_performance_summary": true,
+    "can_use_diagnostics_log": true,
+    "can_rebuild_plan_after_n_trades": 20,
+    "can_rebuild_plan_after_large_drawdown": true
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

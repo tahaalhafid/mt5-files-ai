@@ -1,0 +1,236 @@
+{
+  "artifact_role": "EDGE_FACTORY_MARKET_NATIVE_TAXONOMY",
+  "artifact_authority_class": "AUTHORITATIVE_EDGE_FACTORY_MARKET_NATIVE_TAXONOMY",
+  "taxonomy_version": "E2_MARKET_NATIVE_TAXONOMY_V1",
+  "phase_id": "E2",
+  "taxonomy_scope": "Market-native raw intelligence classes only. No runtime licensing.",
+  "highest_priority_raw_source_note": "MARKET_NATIVE_SOURCE is the highest-priority raw source class for future edge building.",
+  "anti_indicator_identity_rule": "Market-native intelligence must remain rooted in market behavior itself, not in indicator naming.",
+  "anti_bloat_rule": "Classes must remain compact, operationally useful, and later-testable.",
+  "object_roles_defined": [
+    "RAW_MARKET_EVENT",
+    "STRUCTURAL_CONTEXT_OBJECT",
+    "LIQUIDITY_CONTEXT_OBJECT",
+    "DISPLACEMENT_CONTEXT_OBJECT",
+    "VOLATILITY_CONTEXT_OBJECT",
+    "SESSION_CONTEXT_OBJECT",
+    "TOXICITY_SUPPRESSION_OBJECT"
+  ],
+  "taxonomy_categories": {
+    "LIQUIDITY_EVENT_CLASSES": [
+      {
+        "class_name": "LOCAL_SWEEP_HIGH",
+        "class_description": "Local liquidity raid above recent obvious highs.",
+        "default_object_role": "RAW_MARKET_EVENT"
+      },
+      {
+        "class_name": "LOCAL_SWEEP_LOW",
+        "class_description": "Local liquidity raid below recent obvious lows.",
+        "default_object_role": "RAW_MARKET_EVENT"
+      },
+      {
+        "class_name": "EXTERNAL_RANGE_RAID",
+        "class_description": "Raid through external range boundary liquidity.",
+        "default_object_role": "LIQUIDITY_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "INTERNAL_STOP_SWEEP",
+        "class_description": "Internal stop-cleaning event inside a broader structure.",
+        "default_object_role": "LIQUIDITY_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "FAILED_SWEEP",
+        "class_description": "Sweep that fails to produce meaningful acceptance or continuation.",
+        "default_object_role": "LIQUIDITY_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "SWEEP_AND_RECLAIM",
+        "class_description": "Sweep followed by reclaim back through the violated level/edge.",
+        "default_object_role": "RAW_MARKET_EVENT"
+      },
+      {
+        "class_name": "SWEEP_AND_CONTINUATION",
+        "class_description": "Sweep that resolves into initiative continuation.",
+        "default_object_role": "RAW_MARKET_EVENT"
+      },
+      {
+        "class_name": "LIQUIDITY_VACUUM_MOVE",
+        "class_description": "Fast movement through thin liquidity with weak opposing participation.",
+        "default_object_role": "LIQUIDITY_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "LIQUIDITY_ABSORPTION_SIGNAL",
+        "class_description": "Evidence that aggression is being absorbed at a key liquidity area.",
+        "default_object_role": "LIQUIDITY_CONTEXT_OBJECT"
+      }
+    ],
+    "STRUCTURE_QUALITY_CLASSES": [
+      {
+        "class_name": "CLEAN_TREND_STRUCTURE",
+        "class_description": "Ordered directional structure with coherent pullback hierarchy.",
+        "default_object_role": "STRUCTURAL_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "NOISY_TREND_STRUCTURE",
+        "class_description": "Directional structure exists but is cluttered or degraded.",
+        "default_object_role": "STRUCTURAL_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "RANGE_WITH_CLEAN_EDGES",
+        "class_description": "Range with readable boundaries and repeatable edge behavior.",
+        "default_object_role": "STRUCTURAL_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "DEGRADED_RANGE_STRUCTURE",
+        "class_description": "Range-like environment with weak edge clarity.",
+        "default_object_role": "STRUCTURAL_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "TRANSITION_STRUCTURE",
+        "class_description": "Structure is changing regime and directional quality is unresolved.",
+        "default_object_role": "STRUCTURAL_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "POST_DISPLACEMENT_STRUCTURE",
+        "class_description": "Structure immediately after a meaningful displacement event.",
+        "default_object_role": "STRUCTURAL_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "COMPRESSED_STRUCTURE",
+        "class_description": "Price compression with stored expansion potential.",
+        "default_object_role": "STRUCTURAL_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "FRAGMENTED_STRUCTURE",
+        "class_description": "Broken or incoherent structure unsuitable for clean edge framing.",
+        "default_object_role": "STRUCTURAL_CONTEXT_OBJECT"
+      }
+    ],
+    "DISPLACEMENT_RECLAIM_CLASSES": [
+      {
+        "class_name": "INITIATIVE_DISPLACEMENT",
+        "class_description": "Strong initiative move with clear displacement character.",
+        "default_object_role": "DISPLACEMENT_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "WEAK_DISPLACEMENT",
+        "class_description": "Break-like movement without strong initiative quality.",
+        "default_object_role": "DISPLACEMENT_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "RECLAIM_AFTER_SWEEP",
+        "class_description": "Reclaim sequence following a liquidity sweep event.",
+        "default_object_role": "DISPLACEMENT_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "RECLAIM_AFTER_BREAK",
+        "class_description": "Reclaim sequence after a structural break or acceptance failure.",
+        "default_object_role": "DISPLACEMENT_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "FAILED_RECLAIM",
+        "class_description": "Reclaim attempt that does not hold.",
+        "default_object_role": "DISPLACEMENT_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "IMPULSE_WITHOUT_ACCEPTANCE",
+        "class_description": "Impulse move that lacks meaningful acceptance afterward.",
+        "default_object_role": "DISPLACEMENT_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "ACCEPTANCE_AFTER_BREAK",
+        "class_description": "Post-break acceptance that supports continuation framing.",
+        "default_object_role": "DISPLACEMENT_CONTEXT_OBJECT"
+      }
+    ],
+    "SESSION_VOLATILITY_CLASSES": [
+      {
+        "class_name": "ASIAN_RANGE_BEHAVIOR",
+        "class_description": "Contained range formation or pre-expansion balance during Asian session.",
+        "default_object_role": "SESSION_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "LONDON_EXPANSION_BEHAVIOR",
+        "class_description": "London-session expansion potential and directional release.",
+        "default_object_role": "SESSION_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "NEWYORK_CONTINUATION_BEHAVIOR",
+        "class_description": "New York continuation or directional extension behavior.",
+        "default_object_role": "SESSION_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "OVERLAP_EXPANSION",
+        "class_description": "Expansion behavior emerging during key session overlap.",
+        "default_object_role": "SESSION_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "DEAD_HOURS_DRIFT",
+        "class_description": "Low-quality directional drift during weak hours.",
+        "default_object_role": "SESSION_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "VOLATILITY_CONTRACTION",
+        "class_description": "Compression or contraction state.",
+        "default_object_role": "VOLATILITY_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "VOLATILITY_EXPANSION",
+        "class_description": "Expanding volatility state with greater movement potential.",
+        "default_object_role": "VOLATILITY_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "UNSTABLE_NOISY_VOLATILITY",
+        "class_description": "Elevated volatility that is poorly structured and not cleanly usable.",
+        "default_object_role": "VOLATILITY_CONTEXT_OBJECT"
+      },
+      {
+        "class_name": "NEWS_LIKE_ABNORMAL_VOLATILITY",
+        "class_description": "Abnormal volatility resembling event-shock conditions.",
+        "default_object_role": "VOLATILITY_CONTEXT_OBJECT"
+      }
+    ],
+    "TOXIC_CONTEXT_CLASSES": [
+      {
+        "class_name": "BREAKOUT_INTO_NEAR_OPPOSING_LIQUIDITY",
+        "class_description": "Breakout path is immediately constrained by nearby opposing liquidity.",
+        "default_object_role": "TOXICITY_SUPPRESSION_OBJECT"
+      },
+      {
+        "class_name": "OVEREXTENDED_BREAKOUT",
+        "class_description": "Breakout is already overly extended relative to its clean opportunity window.",
+        "default_object_role": "TOXICITY_SUPPRESSION_OBJECT"
+      },
+      {
+        "class_name": "REVERSAL_ATTEMPT_AGAINST_ACTIVE_INITIATIVE",
+        "class_description": "Countermove attempts fight still-active initiative.",
+        "default_object_role": "TOXICITY_SUPPRESSION_OBJECT"
+      },
+      {
+        "class_name": "CONTINUATION_WITHOUT_STRUCTURE_RESET",
+        "class_description": "Continuation attempt occurs without enough reset/pullback/context repair.",
+        "default_object_role": "TOXICITY_SUPPRESSION_OBJECT"
+      },
+      {
+        "class_name": "FADE_BEFORE_LIQUIDITY_TARGET_COMPLETION",
+        "class_description": "Fade attempt appears before the more obvious liquidity objective is completed.",
+        "default_object_role": "TOXICITY_SUPPRESSION_OBJECT"
+      },
+      {
+        "class_name": "BREAKOUT_WITHOUT_EXPANSION_CONFIRMATION",
+        "class_description": "Breakout attempt lacks expansion/displacement/acceptance support.",
+        "default_object_role": "TOXICITY_SUPPRESSION_OBJECT"
+      }
+    ]
+  },
+  "counts_by_category": {
+    "LIQUIDITY_EVENT_CLASSES": 9,
+    "STRUCTURE_QUALITY_CLASSES": 8,
+    "DISPLACEMENT_RECLAIM_CLASSES": 7,
+    "SESSION_VOLATILITY_CLASSES": 9,
+    "TOXIC_CONTEXT_CLASSES": 6,
+    "TOTAL_CLASSES": 39
+  },
+  "provisional_affinity_rule": "Zone/regime affinity remains provisional only at E2.",
+  "forbidden_outputs": "CANON_ADMISSION,RUNTIME_LICENSING,FINAL_TRIGGER_AUTHORITY,DIRECT_EXECUTION_PERMISSION"
+}

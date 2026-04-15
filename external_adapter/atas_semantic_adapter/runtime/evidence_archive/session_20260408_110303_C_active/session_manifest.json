@@ -1,0 +1,32 @@
+﻿{
+    "session_label":  "session_C_active",
+    "archive_timestamp_utc":  "2026-04-08T08:03:03.4859867Z",
+    "packet_id":  "atas_ind_1775635367",
+    "source_symbol":  "GC",
+    "execution_symbol":  "XAUUSD",
+    "freshness_state":  "FRESH",
+    "acceptance_state":  "ACCEPTED_SHADOW_ONLY",
+    "observed_activity":  {
+                              "market_state_class":  "BALANCED",
+                              "quality_state":  "MEDIUM",
+                              "session_context":  "LONDON"
+                          },
+    "source_reference_price_present":  true,
+    "execution_reference_price_present":  true,
+    "basis_present":  true,
+    "translation_applied":  true,
+    "suppression_active":  false,
+    "translated_levels_appeared":  true,
+    "final_output_shadow_only":  true,
+    "context_updated":  true,
+    "status_updated":  false,
+    "archived_files":  [
+                           "atas_observation_export.json",
+                           "acquisition_input_payload.json",
+                           "atas_export_payload.json",
+                           "exporter_status.json",
+                           "adapter_status.json",
+                           "atas_runtime_context.json",
+                           "atas_runtime_context_status.json"
+                       ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "ATAS_DIRECT_HOOKUP_PREREQ_CHECK_V1",
+  "direct_source_expected": "ATAS_SDK_PLUGIN_RUNTIME",
+  "prerequisite_flags": {
+    "sdk_or_plugin_references_present": false,
+    "runtime_contract_interfaces_present": false,
+    "version_compatibility_known": false,
+    "capability_probe_artifacts_present": false,
+    "source_side_binding_surface_present": false,
+    "deployment_runtime_model_known": false
+  },
+  "entry_point_flags": {
+    "direct_entry_point_known": false,
+    "acquisition_contract_mapped": false
+  },
+  "first_observation_categories": [
+    "metadata_freshness_session_context",
+    "bounded_microstructure_states",
+    "bounded_level_behavior_evidence"
+  ],
+  "policy": {
+    "direct_hookup_allowed": false,
+    "fallback_file_drop_retained": true,
+    "semantic_adapter_mandatory": true,
+    "direct_mt5_write_allowed": false
+  },
+  "notes": "Example-only prerequisite check template for admission review. Does not enable direct runtime hookup."
+}

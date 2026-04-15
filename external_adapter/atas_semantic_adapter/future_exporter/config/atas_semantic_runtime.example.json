@@ -1,0 +1,14 @@
+{
+  "schema_version": "ATAS_SEMANTIC_RUNTIME_CONFIG_V1",
+  "atas_semantic_enabled": false,
+  "secondary_branch": true,
+  "runtime_prerequisites_present": false,
+  "deployment_path_known": false,
+  "source_runtime_mode": "FILE_OR_PLACEHOLDER",
+  "semantic_adapter_mandatory": true,
+  "direct_mt5_write_allowed": false,
+  "fusion_enabled": false,
+  "auto_promote_to_primary": false,
+  "notes": "HY-2 example only. No direct ATAS runtime semantic connectivity is enabled by this file."
+}
+

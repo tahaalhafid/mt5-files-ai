@@ -1,0 +1,171 @@
+{
+  "artifact_role": "EDGE_GOVERNANCE_STATUS",
+  "artifact_authority_class": "AUTHORITATIVE_EDGE_FACTORY_GOVERNANCE_STATUS",
+  "edge_governance_status_version": "E9_EDGE_GOVERNANCE_STATUS_V1",
+  "phase_id": "E9",
+  "counts_by_governance_posture": {
+    "PROMOTION_CANDIDATE": 3,
+    "TIGHTENING_RECOMMENDED": 2,
+    "SUPPRESSION_STRONG_SIGNAL": 1,
+    "NARROWING_RECOMMENDED": 3,
+    "SUPPRESSION_REVIEW_SIGNAL": 2,
+    "MAINTAIN_AS_IS": 1,
+    "GOVERNANCE_UNPROVEN": 1
+  },
+  "counts_by_scorecard_status": {
+    "SCORECARD_ACTIVE_ACCOUNTING_READY": 4,
+    "SCORECARD_READY_FOR_RUNTIME_FEED": 5,
+    "SCORECARD_REVIEW_SIGNAL_PRESENT": 3,
+    "SCORECARD_RUNTIME_FEED_PENDING": 1
+  },
+  "counts_by_health_posture": {
+    "HEALTH_STABLE": 4,
+    "HEALTH_MIXED": 5,
+    "HEALTH_FRAGILE": 3,
+    "HEALTH_UNPROVEN": 1
+  },
+  "counts_by_deterioration_posture": {
+    "DETERIORATION_UNKNOWN": 13
+  },
+  "families_with_promotion_ambiguity": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "COMPRESSION",
+      "reason": "Promotion candidate posture exists, but evidence depth and failure-to-expand sensitivity argue for later review before any stronger promotion claim."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "reason": "Family-context is structurally coherent, but promotion remains governance-only until evidence depth improves and suppression pressure stays moderate."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "reason": "Promotion candidate posture is justified structurally, but runtime-accounting depth remains insufficient for anything stronger than governed candidacy."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "reason": "Strategic value is high, but generic-confirmation and poor-geometry interaction create promotion ambiguity that should remain review-visible."
+    }
+  ],
+  "families_with_strong_suppression_pressure": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "reason": "Fragile health, persistent geometry pressure, vague timing/invalidation/exit logic, and later suppression review signals justify strong governance pressure."
+    }
+  ],
+  "families_likely_to_require_tightening": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_COMPRESSION_BREAKOUT",
+      "material_title": "COMPRESSION_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "reason": "Cross-zone breakout usage should require stronger confirmation, failure-to-expand discipline, and tighter evidence conditions."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "reason": "Pullback usage remains structurally plausible, but should be tightened because family identity can drift into generic continuation confirmation."
+    }
+  ],
+  "families_likely_to_require_narrowing": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_LIQUIDITY_REVERSAL",
+      "material_title": "LIQUIDITY_REVERSAL",
+      "zone_name": "RANGE_MEAN_RECLAIM",
+      "reason": "Family scope should later be narrowed toward cleaner reversal-exhaustion contexts rather than broader range reclaim usage."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MEAN_RECLAIM",
+      "material_title": "MEAN_RECLAIM",
+      "zone_name": "REVERSAL_EXHAUSTION",
+      "reason": "Secondary reversal usage should not compete equally with the cleaner range-mean-reclaim core context."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "reason": "Expansion-continuation usage should later be narrowed to avoid overextending the main continuation family into poorer-geometry contexts."
+    }
+  ],
+  "families_with_downgrade_pressure": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_PULLBACK_CONTINUATION",
+      "material_title": "TREND_PULLBACK_CONTINUATION",
+      "zone_name": "TREND_PULLBACK",
+      "reason": "Conditional standing remains unproven; downgrade pressure will rise if evidence depth and accounting readiness do not improve."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "reason": "Fragility, narrow context, and review-signal posture create visible downgrade pressure if later evidence remains weak."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "reason": "Conditional breakout usage remains vulnerable to vague exits, poor geometry, and suppression review, creating downgrade pressure if unresolved."
+    }
+  ],
+  "families_needing_escalation_review": [
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_EXPANSION_CONTINUATION",
+      "material_title": "EXPANSION_CONTINUATION",
+      "zone_name": "EXPANSION_CONTINUATION",
+      "reason": "Strong suppression signal plus strategic thematic value justify later review-board style escalation rather than silent decay."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_VOL_BREAKOUT",
+      "material_title": "VOL_BREAKOUT",
+      "zone_name": "EXPANSION_BREAKOUT",
+      "reason": "Family shows attractive breakout identity but weak specificity and poor geometry; escalation should decide between tightening, narrowing, or suppression."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_TREND_CONTINUATION",
+      "material_title": "TREND_CONTINUATION",
+      "zone_name": "TREND_CONTINUATION",
+      "reason": "Core strategic value with promotion ambiguity and poor-geometry interaction merits explicit later governance review instead of silent promotion."
+    },
+    {
+      "material_id": "MAT_RUNTIME_FAMILY_MICRO_RANGE_BREAK",
+      "material_title": "MICRO_RANGE_BREAK",
+      "zone_name": "MICRO_RANGE_EXPANSION",
+      "reason": "Review-signal posture and narrow contextual fit make later escalation preferable to ambiguous long-term conditional status."
+    }
+  ],
+  "governance_boundary_note": "E9 governance status is non-runtime, non-executing, non-licensing, and non-mutative. It organizes later governance pressure only.",
+  "edge_factory_governance_ready": true,
+  "edge_factory_state": "EDGE_GOVERNANCE_READY",
+  "hybrid_intake_compatible": true,
+  "codification_reference_supported": true,
+  "codification_runtime_authority": false,
+  "codification_review_required_by_default": true,
+  "rich_intake_lineage_supported": true,
+  "rich_intake_source_awareness_supported": true,
+  "rich_material_detail_awareness_supported": true,
+  "semantic_priority_over_code_enforced": true,
+  "ambiguity_preservation_supported": true,
+  "contradiction_visibility_supported": true,
+  "downstream_richness_utilization_ready": true,
+  "source_intake_gateway_richness_utilization_model_version": "V1",
+  "factory_hybrid_intake_operational_consistency_rules_version": "V1",
+  "factory_truth_vocabulary_contract_version": "PHASE1_TRUTH_VOCAB_DISCIPLINE_V1",
+  "legacy_ready_field_interpretation": "ARCHITECTURE_DEFINED_AND_STRUCTURALLY_SUPPORTED_ONLY",
+  "governance_architecture_defined": true,
+  "governance_structural_support_enabled": true,
+  "governance_records_emitted": true,
+  "governance_records_linked": true,
+  "governance_records_reviewed": false,
+  "governance_records_validated": false,
+  "governance_experiment_ready": false,
+  "governance_canon_eligible": false,
+  "governance_truth_note": "governance architecture and branch records may be defined/supported/emitted here, but this does not imply reviewed, validated, experiment-ready, or canon-eligible outputs."
+}

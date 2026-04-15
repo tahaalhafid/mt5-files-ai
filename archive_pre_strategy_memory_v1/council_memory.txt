@@ -1,0 +1,8 @@
+COUNCIL MEMORY SUMMARY
+status: STALE_RESET_PENDING_REBUILD
+artifact_authority_class: NON_AUTHORITATIVE_REBUILDABLE_SUMMARY
+source_of_truth: MQL5/Files/AI/council_feedback.json
+normalization_phase: S4_JOURNALING_FEEDBACK_NORMALIZATION_PACK
+note: This derived summary was reset because older generated content was materially misleading after feedback/journal normalization changes.
+rebuild_policy: Rebuild from normalized council_feedback.json using current runtime/parser path.
+trust_rule: Do not treat this file as live operational truth until rebuilt by runtime.

@@ -1,0 +1,68 @@
+{
+  "version": "1.0",
+  "contract_name": "AI Strategy Execution Contract",
+
+  "required_outputs": {
+    "must_output_plan_id": true,
+    "must_output_main_trigger": true,
+    "must_output_confirmation_tree": true,
+    "must_output_filter_structure": true,
+    "must_output_entry_structure": true,
+    "must_output_risk_structure": true,
+    "must_output_parameter_values": true,
+    "must_output_change_reasons": true,
+    "must_output_expected_effects": true
+  },
+
+  "decision_quality_rules": {
+    "must_prefer_structure_over_randomness": true,
+    "must_prefer_explainability": true,
+    "must_not_use_conflicting_logic_without_weighting": true,
+    "must_not_create_triggerless_plan": true,
+    "must_keep_filters_consistent_with_strategy": true,
+    "must_keep_entries_consistent_with_trigger_type": true,
+    "must_keep_risk_model_consistent_with_trade_style": true
+  },
+
+  "strategy_build_rules": {
+    "main_trigger_must_exist": true,
+    "main_trigger_can_be_hybrid": true,
+    "confirmation_tree_must_be_ranked": true,
+    "filter_layer_must_include_at_least_one_hard_filter": true,
+    "entry_layer_must_include_at_least_one_entry_pattern": true,
+    "risk_layer_must_include_at_least_one_risk_model": true,
+    "plan_must_be_executable_by_runtime": true
+  },
+
+  "change_documentation_rules": {
+    "must_record_what_changed": true,
+    "must_record_why_changed": true,
+    "must_record_expected_benefit": true,
+    "must_record_tradeoff": true
+  },
+
+  "rebuild_rules": {
+    "min_trades_before_major_rebuild": 20,
+    "allow_minor_rebuild_anytime": true,
+    "allow_major_rebuild_after_drawdown_cluster": true,
+    "allow_major_rebuild_after_large_underperformance": true,
+    "allow_aggression_increase_after_success_cluster": true,
+    "allow_aggression_decrease_after_failure_cluster": true
+  },
+
+  "red_line_enforcement": {
+    "reject_plan_if_no_stop_logic": true,
+    "reject_plan_if_no_main_trigger": true,
+    "reject_plan_if_no_exit_logic": true,
+    "reject_plan_if_position_limit_missing": true,
+    "reject_plan_if_plan_uses_nonlibrary_components": true
+  },
+
+  "runtime_contract": {
+    "runtime_should_only_execute_compiled_plan": true,
+    "runtime_should_not_modify_immutable_library": true,
+    "runtime_should_log_explanations": true,
+    "runtime_should_log_rejections": true,
+    "runtime_should_log_entry_reasons": true
+  }
+}

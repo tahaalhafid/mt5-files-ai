@@ -1,0 +1,18 @@
+{
+  "summary_version": "ATAS_PHASE3_UNSUPPORTED_FIELDS_SUMMARY_V1",
+  "generated_at_utc": "2026-04-10T23:04:56.200760Z",
+  "unsupported_field_markers": {
+    "OrderFlowState": [],
+    "LiquidityState": [],
+    "LevelInteractionState": [],
+    "MicrostructureEnvironmentEvidence": [],
+    "QualityValidityState": []
+  },
+  "unsupported_reason_codes": {
+    "OrderFlowState": [],
+    "LiquidityState": [],
+    "LevelInteractionState": [],
+    "MicrostructureEnvironmentEvidence": [],
+    "QualityValidityState": []
+  }
+}

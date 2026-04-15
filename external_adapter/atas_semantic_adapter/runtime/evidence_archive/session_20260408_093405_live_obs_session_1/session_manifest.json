@@ -1,0 +1,21 @@
+{
+  "session_timestamp": "2026-04-08T09:34:05+03:00",
+  "operating_mode": "ATAS_ONLY_SINGLE_SOURCE",
+  "source_symbol": "GC",
+  "execution_symbol": "XAUUSD",
+  "packet_id": "atas_ind_1775629965",
+  "cross_instrument_translation_applied": false,
+  "price_anchor_fields_suppressed": true,
+  "final_output_accepted": true,
+  "final_output_acceptance_state": "ACCEPTED_SHADOW_ONLY",
+  "final_output_consumption_mode": "SHADOW_ONLY",
+  "archived_files": [
+    "atas_observation_export.json",
+    "acquisition_input_payload.json",
+    "atas_export_payload.json",
+    "exporter_status.json",
+    "adapter_status.json",
+    "atas_runtime_context.json",
+    "atas_runtime_context_status.json"
+  ]
+}

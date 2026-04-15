@@ -1,0 +1,11 @@
+artifact_role=STRATEGY_TRANSFER_PACKAGE5_ARCHIVE_FINALIZATION
+artifact_authority_class=PACKAGE_LEVEL_TRANSFER_ARCHIVE_FINALIZATION
+package_id=PACKAGE5
+archive_finalization_performed=true
+runtime_freeze_preserved_from_package1=true
+runtime_reactivation_performed=false
+live_pilot_execution_started=false
+processed_first_wave_shell_count=27
+processed_first_wave_primitive_record_count=17
+remaining_prepared_only_backlog_count=45
+archive_reference_posture_counts={"LEGACY_ARCHIVE_CANON_CANDIDATE_REFERENCE": 21, "LEGACY_ARCHIVE_PRIMITIVE_SOURCE": 20, "LEGACY_ARCHIVE_RESEARCH_REFERENCE": 3, "LEGACY_ARCHIVE_UNPROCESSED_PREPARED_REFERENCE": 45}

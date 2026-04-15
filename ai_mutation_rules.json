@@ -1,0 +1,35 @@
+
+{
+  "version": "1.0",
+  "mutation_policy": {
+    "can_change_main_trigger": true,
+    "can_add_confirmation": true,
+    "can_remove_confirmation": true,
+    "can_promote_confirmation_to_main_trigger": true,
+    "can_demote_main_trigger_to_confirmation": true,
+    "can_merge_strategy_shells": true,
+    "can_switch_entry_patterns": true,
+    "can_switch_risk_models": true,
+    "can_adjust_parameters": true
+  },
+  "mutation_limits": {
+    "max_main_trigger_changes_per_evolution": 1,
+    "max_confirmation_changes_per_evolution": 3,
+    "max_entry_pattern_changes_per_evolution": 2,
+    "max_risk_model_changes_per_evolution": 2,
+    "max_parameter_changes_per_evolution": 8
+  },
+  "red_line_checks": {
+    "must_keep_main_trigger": true,
+    "must_keep_exit_logic": true,
+    "must_keep_position_limit_logic": true,
+    "must_not_use_nonlibrary_components": true
+  }
+}
+
+
+
+
+
+
+

@@ -1,0 +1,76 @@
+{
+  "summary_version": "ATAS_PHASE3_FIELD_POPULATION_SUMMARY_V1",
+  "generated_at_utc": "2026-04-10T23:04:56.200721Z",
+  "families": {
+    "OrderFlowState": {
+      "candidate_field_count": 10,
+      "direct_fields": 7,
+      "provisional_fields": 0,
+      "derived_later_fields": 0,
+      "completeness_ratio": 1.0,
+      "completeness_bucket": "COMPLETE",
+      "candidate_usability_state": "EXPIRED",
+      "source_state_summary": {
+        "runtime_context": "EXPIRED",
+        "observation": "EXPIRED",
+        "advisory_status": "EXPIRED"
+      }
+    },
+    "LiquidityState": {
+      "candidate_field_count": 6,
+      "direct_fields": 5,
+      "provisional_fields": 0,
+      "derived_later_fields": 0,
+      "completeness_ratio": 1.0,
+      "completeness_bucket": "COMPLETE",
+      "candidate_usability_state": "EXPIRED",
+      "source_state_summary": {
+        "runtime_context": "EXPIRED",
+        "observation": "EXPIRED",
+        "advisory_status": "EXPIRED"
+      }
+    },
+    "LevelInteractionState": {
+      "candidate_field_count": 7,
+      "direct_fields": 6,
+      "provisional_fields": 0,
+      "derived_later_fields": 0,
+      "completeness_ratio": 1.0,
+      "completeness_bucket": "COMPLETE",
+      "candidate_usability_state": "EXPIRED",
+      "source_state_summary": {
+        "advisory_status": "EXPIRED",
+        "runtime_context": "EXPIRED",
+        "observation": "EXPIRED"
+      }
+    },
+    "MicrostructureEnvironmentEvidence": {
+      "candidate_field_count": 6,
+      "direct_fields": 5,
+      "provisional_fields": 0,
+      "derived_later_fields": 0,
+      "completeness_ratio": 1.0,
+      "completeness_bucket": "COMPLETE",
+      "candidate_usability_state": "EXPIRED",
+      "source_state_summary": {
+        "runtime_context": "EXPIRED",
+        "runtime_context_status": "EXPIRED",
+        "advisory_status": "EXPIRED"
+      }
+    },
+    "QualityValidityState": {
+      "candidate_field_count": 7,
+      "direct_fields": 6,
+      "provisional_fields": 1,
+      "derived_later_fields": 0,
+      "completeness_ratio": 0.7,
+      "completeness_bucket": "PARTIAL_HIGH",
+      "candidate_usability_state": "EXPIRED",
+      "source_state_summary": {
+        "runtime_context": "EXPIRED",
+        "runtime_context_status": "EXPIRED",
+        "advisory_status": "EXPIRED"
+      }
+    }
+  }
+}

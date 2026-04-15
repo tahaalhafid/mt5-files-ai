@@ -1,0 +1,352 @@
+{
+  "captured_at_utc": "2026-04-10T08:37:14.254178Z",
+  "diagnostic_role": "ATAS_FRESHNESS_ISOLATION_NON_AUTHORITATIVE",
+  "root_cause_isolation": {
+    "classification": "MIXED_FAILURE",
+    "flags": [
+      "EXPORTER_CADENCE_OR_ORCHESTRATION_GAP",
+      "ATTACHMENT_REQUIRES_ANOTHER_GATE_BEYOND_FRESHNESS",
+      "INTAKE_READING_OLD_CONTEXT",
+      "INTAKE_FRESHNESS_REJECTION_ACTIVE",
+      "TIMESTAMP_FIELD_MISMATCH",
+      "TIMEZONE_OR_CLOCK_SKEW"
+    ],
+    "counts": {
+      "total_cycles": 6,
+      "exporter_lag_cycles": 3,
+      "adapter_lag_cycles": 0,
+      "adapter_rejected_cycles": 2,
+      "intake_packet_lag_cycles": 6,
+      "intake_expired_cycles": 6,
+      "tz_alignment_local_like": 6,
+      "tz_alignment_utc_like": 0,
+      "freshness_margin_positive_while_expired": 6
+    }
+  },
+  "cycle_freshness_breakdown": [
+    {
+      "cycle_index": 1,
+      "packet_ids": {
+        "observation_packet_before": "atas_ind_1775809993",
+        "observation_packet_after_exporter": "atas_ind_1775810022",
+        "observation_packet_after_cycle": "atas_ind_1775810039",
+        "exporter_packet_id": "atas_ind_1775810022",
+        "adapter_packet_id": "atas_ind_1775810022",
+        "context_packet_id": "atas_ind_1775810022",
+        "context_status_packet_id": "atas_ind_1775809184",
+        "changed_since_prev": {
+          "observation": true,
+          "exporter": true,
+          "adapter": true,
+          "context": true,
+          "status": true
+        }
+      },
+      "stage_outcome": {
+        "exporter_consumed_newest_observation": true,
+        "adapter_consumed_newest_exporter": true,
+        "adapter_acceptance_state": "ACCEPTED_SHADOW_ONLY",
+        "adapter_rejection_reason": "NONE",
+        "adapter_run_exit_code": 0,
+        "adapter_context_written": true,
+        "intake_saw_newest_adapter_output": false,
+        "mt5_freshness_state": "EXPIRED",
+        "mt5_acceptance_state": "SHADOW_NOT_ATTACHED",
+        "mt5_rejection_reason": "FRESHNESS_WINDOW_EXPIRED",
+        "mt5_expired": true,
+        "advisory_eligible": false,
+        "advisory_state": "ATAS_ADVISORY_UNSET",
+        "advisory_gate_reason_code": "not_evaluated"
+      },
+      "freshness_breakdown": {
+        "event_time": "2026-04-10T08:33:42.7010573+00:00",
+        "fresh_until": "2026-04-10T08:36:42.9510573+00:00",
+        "status_evaluated_at": "2026.04.10 11:30:18",
+        "event_time_utc": "2026-04-10T08:33:42.701057Z",
+        "fresh_until_utc": "2026-04-10T08:36:42.951057Z",
+        "status_eval_utc": "2026-04-10T08:30:18Z",
+        "age_seconds_at_eval_utc": -204,
+        "fresh_margin_seconds_at_eval_utc": 384,
+        "expired_by_seconds_at_eval_utc": 0,
+        "packet_age_alignment_deltas": {
+          "emitted_packet_age_ms": 11435000,
+          "expected_age_ms_utc": -204701,
+          "expected_age_ms_local_ignore_tz": 10596000,
+          "delta_to_utc_ms": 11639701,
+          "delta_to_local_ignore_tz_ms": 839000,
+          "alignment": "ALIGNED_WITH_LOCALIZED_EVENT_TIME_IGNORING_TZ"
+        }
+      }
+    },
+    {
+      "cycle_index": 2,
+      "packet_ids": {
+        "observation_packet_before": "atas_ind_1775810049",
+        "observation_packet_after_exporter": "atas_ind_1775810059",
+        "observation_packet_after_cycle": "atas_ind_1775810077",
+        "exporter_packet_id": "atas_ind_1775810059",
+        "adapter_packet_id": "atas_ind_1775810059",
+        "context_packet_id": "atas_ind_1775810059",
+        "context_status_packet_id": "atas_ind_1775809184",
+        "changed_since_prev": {
+          "observation": true,
+          "exporter": true,
+          "adapter": true,
+          "context": true,
+          "status": false
+        }
+      },
+      "stage_outcome": {
+        "exporter_consumed_newest_observation": true,
+        "adapter_consumed_newest_exporter": true,
+        "adapter_acceptance_state": "ACCEPTED_SHADOW_ONLY",
+        "adapter_rejection_reason": "NONE",
+        "adapter_run_exit_code": 0,
+        "adapter_context_written": true,
+        "intake_saw_newest_adapter_output": false,
+        "mt5_freshness_state": "EXPIRED",
+        "mt5_acceptance_state": "SHADOW_NOT_ATTACHED",
+        "mt5_rejection_reason": "FRESHNESS_WINDOW_EXPIRED",
+        "mt5_expired": true,
+        "advisory_eligible": false,
+        "advisory_state": "ATAS_ADVISORY_UNSET",
+        "advisory_gate_reason_code": "not_evaluated"
+      },
+      "freshness_breakdown": {
+        "event_time": "2026-04-10T08:34:19.4249497+00:00",
+        "fresh_until": "2026-04-10T08:37:19.6749497+00:00",
+        "status_evaluated_at": "2026.04.10 11:30:18",
+        "event_time_utc": "2026-04-10T08:34:19.424949Z",
+        "fresh_until_utc": "2026-04-10T08:37:19.674949Z",
+        "status_eval_utc": "2026-04-10T08:30:18Z",
+        "age_seconds_at_eval_utc": -241,
+        "fresh_margin_seconds_at_eval_utc": 421,
+        "expired_by_seconds_at_eval_utc": 0,
+        "packet_age_alignment_deltas": {
+          "emitted_packet_age_ms": 11435000,
+          "expected_age_ms_utc": -241424,
+          "expected_age_ms_local_ignore_tz": 10559000,
+          "delta_to_utc_ms": 11676424,
+          "delta_to_local_ignore_tz_ms": 876000,
+          "alignment": "ALIGNED_WITH_LOCALIZED_EVENT_TIME_IGNORING_TZ"
+        }
+      }
+    },
+    {
+      "cycle_index": 3,
+      "packet_ids": {
+        "observation_packet_before": "atas_ind_1775810083",
+        "observation_packet_after_exporter": "atas_ind_1775810102",
+        "observation_packet_after_cycle": "atas_ind_1775810116",
+        "exporter_packet_id": "atas_ind_1775810099",
+        "adapter_packet_id": "atas_ind_1775810099",
+        "context_packet_id": "atas_ind_1775810099",
+        "context_status_packet_id": "atas_ind_1775809184",
+        "changed_since_prev": {
+          "observation": true,
+          "exporter": true,
+          "adapter": true,
+          "context": true,
+          "status": false
+        }
+      },
+      "stage_outcome": {
+        "exporter_consumed_newest_observation": false,
+        "adapter_consumed_newest_exporter": true,
+        "adapter_acceptance_state": "ACCEPTED_SHADOW_ONLY",
+        "adapter_rejection_reason": "NONE",
+        "adapter_run_exit_code": 0,
+        "adapter_context_written": true,
+        "intake_saw_newest_adapter_output": false,
+        "mt5_freshness_state": "EXPIRED",
+        "mt5_acceptance_state": "SHADOW_NOT_ATTACHED",
+        "mt5_rejection_reason": "FRESHNESS_WINDOW_EXPIRED",
+        "mt5_expired": true,
+        "advisory_eligible": false,
+        "advisory_state": "ATAS_ADVISORY_UNSET",
+        "advisory_gate_reason_code": "not_evaluated"
+      },
+      "freshness_breakdown": {
+        "event_time": "2026-04-10T08:34:59.3019455+00:00",
+        "fresh_until": "2026-04-10T08:37:59.5519455+00:00",
+        "status_evaluated_at": "2026.04.10 11:30:18",
+        "event_time_utc": "2026-04-10T08:34:59.301945Z",
+        "fresh_until_utc": "2026-04-10T08:37:59.551945Z",
+        "status_eval_utc": "2026-04-10T08:30:18Z",
+        "age_seconds_at_eval_utc": -281,
+        "fresh_margin_seconds_at_eval_utc": 461,
+        "expired_by_seconds_at_eval_utc": 0,
+        "packet_age_alignment_deltas": {
+          "emitted_packet_age_ms": 11435000,
+          "expected_age_ms_utc": -281301,
+          "expected_age_ms_local_ignore_tz": 10519000,
+          "delta_to_utc_ms": 11716301,
+          "delta_to_local_ignore_tz_ms": 916000,
+          "alignment": "ALIGNED_WITH_LOCALIZED_EVENT_TIME_IGNORING_TZ"
+        }
+      }
+    },
+    {
+      "cycle_index": 4,
+      "packet_ids": {
+        "observation_packet_before": "atas_ind_1775810126",
+        "observation_packet_after_exporter": "atas_ind_1775810144",
+        "observation_packet_after_cycle": "atas_ind_1775810152",
+        "exporter_packet_id": "atas_ind_1775810141",
+        "adapter_packet_id": "atas_ind_1775810141",
+        "context_packet_id": "atas_ind_1775810099",
+        "context_status_packet_id": "atas_ind_1775809184",
+        "changed_since_prev": {
+          "observation": true,
+          "exporter": true,
+          "adapter": true,
+          "context": false,
+          "status": false
+        }
+      },
+      "stage_outcome": {
+        "exporter_consumed_newest_observation": false,
+        "adapter_consumed_newest_exporter": true,
+        "adapter_acceptance_state": "ERROR",
+        "adapter_rejection_reason": "NONE",
+        "adapter_run_exit_code": 1,
+        "adapter_context_written": false,
+        "intake_saw_newest_adapter_output": false,
+        "mt5_freshness_state": "EXPIRED",
+        "mt5_acceptance_state": "SHADOW_NOT_ATTACHED",
+        "mt5_rejection_reason": "FRESHNESS_WINDOW_EXPIRED",
+        "mt5_expired": true,
+        "advisory_eligible": false,
+        "advisory_state": "ATAS_ADVISORY_UNSET",
+        "advisory_gate_reason_code": "not_evaluated"
+      },
+      "freshness_breakdown": {
+        "event_time": "2026-04-10T08:34:59.3019455+00:00",
+        "fresh_until": "2026-04-10T08:37:59.5519455+00:00",
+        "status_evaluated_at": "2026.04.10 11:30:18",
+        "event_time_utc": "2026-04-10T08:34:59.301945Z",
+        "fresh_until_utc": "2026-04-10T08:37:59.551945Z",
+        "status_eval_utc": "2026-04-10T08:30:18Z",
+        "age_seconds_at_eval_utc": -281,
+        "fresh_margin_seconds_at_eval_utc": 461,
+        "expired_by_seconds_at_eval_utc": 0,
+        "packet_age_alignment_deltas": {
+          "emitted_packet_age_ms": 11435000,
+          "expected_age_ms_utc": -281301,
+          "expected_age_ms_local_ignore_tz": 10519000,
+          "delta_to_utc_ms": 11716301,
+          "delta_to_local_ignore_tz_ms": 916000,
+          "alignment": "ALIGNED_WITH_LOCALIZED_EVENT_TIME_IGNORING_TZ"
+        }
+      }
+    },
+    {
+      "cycle_index": 5,
+      "packet_ids": {
+        "observation_packet_before": "atas_ind_1775810165",
+        "observation_packet_after_exporter": "atas_ind_1775810181",
+        "observation_packet_after_cycle": "atas_ind_1775810198",
+        "exporter_packet_id": "atas_ind_1775810181",
+        "adapter_packet_id": "atas_ind_1775810181",
+        "context_packet_id": "atas_ind_1775810181",
+        "context_status_packet_id": "atas_ind_1775809184",
+        "changed_since_prev": {
+          "observation": true,
+          "exporter": true,
+          "adapter": true,
+          "context": true,
+          "status": false
+        }
+      },
+      "stage_outcome": {
+        "exporter_consumed_newest_observation": true,
+        "adapter_consumed_newest_exporter": true,
+        "adapter_acceptance_state": "ACCEPTED_SHADOW_ONLY",
+        "adapter_rejection_reason": "NONE",
+        "adapter_run_exit_code": 0,
+        "adapter_context_written": true,
+        "intake_saw_newest_adapter_output": false,
+        "mt5_freshness_state": "EXPIRED",
+        "mt5_acceptance_state": "SHADOW_NOT_ATTACHED",
+        "mt5_rejection_reason": "FRESHNESS_WINDOW_EXPIRED",
+        "mt5_expired": true,
+        "advisory_eligible": false,
+        "advisory_state": "ATAS_ADVISORY_UNSET",
+        "advisory_gate_reason_code": "not_evaluated"
+      },
+      "freshness_breakdown": {
+        "event_time": "2026-04-10T08:36:21.0700740+00:00",
+        "fresh_until": "2026-04-10T08:39:21.3200740+00:00",
+        "status_evaluated_at": "2026.04.10 11:30:18",
+        "event_time_utc": "2026-04-10T08:36:21.070074Z",
+        "fresh_until_utc": "2026-04-10T08:39:21.320074Z",
+        "status_eval_utc": "2026-04-10T08:30:18Z",
+        "age_seconds_at_eval_utc": -363,
+        "fresh_margin_seconds_at_eval_utc": 543,
+        "expired_by_seconds_at_eval_utc": 0,
+        "packet_age_alignment_deltas": {
+          "emitted_packet_age_ms": 11435000,
+          "expected_age_ms_utc": -363070,
+          "expected_age_ms_local_ignore_tz": 10437000,
+          "delta_to_utc_ms": 11798070,
+          "delta_to_local_ignore_tz_ms": 998000,
+          "alignment": "ALIGNED_WITH_LOCALIZED_EVENT_TIME_IGNORING_TZ"
+        }
+      }
+    },
+    {
+      "cycle_index": 6,
+      "packet_ids": {
+        "observation_packet_before": "atas_ind_1775810204",
+        "observation_packet_after_exporter": "atas_ind_1775810218",
+        "observation_packet_after_cycle": "atas_ind_1775810232",
+        "exporter_packet_id": "atas_ind_1775810216",
+        "adapter_packet_id": "atas_ind_1775810216",
+        "context_packet_id": "atas_ind_1775810181",
+        "context_status_packet_id": "atas_ind_1775809184",
+        "changed_since_prev": {
+          "observation": true,
+          "exporter": true,
+          "adapter": true,
+          "context": false,
+          "status": false
+        }
+      },
+      "stage_outcome": {
+        "exporter_consumed_newest_observation": false,
+        "adapter_consumed_newest_exporter": true,
+        "adapter_acceptance_state": "ERROR",
+        "adapter_rejection_reason": "NONE",
+        "adapter_run_exit_code": 1,
+        "adapter_context_written": false,
+        "intake_saw_newest_adapter_output": false,
+        "mt5_freshness_state": "EXPIRED",
+        "mt5_acceptance_state": "SHADOW_NOT_ATTACHED",
+        "mt5_rejection_reason": "FRESHNESS_WINDOW_EXPIRED",
+        "mt5_expired": true,
+        "advisory_eligible": false,
+        "advisory_state": "ATAS_ADVISORY_UNSET",
+        "advisory_gate_reason_code": "not_evaluated"
+      },
+      "freshness_breakdown": {
+        "event_time": "2026-04-10T08:36:21.0700740+00:00",
+        "fresh_until": "2026-04-10T08:39:21.3200740+00:00",
+        "status_evaluated_at": "2026.04.10 11:30:18",
+        "event_time_utc": "2026-04-10T08:36:21.070074Z",
+        "fresh_until_utc": "2026-04-10T08:39:21.320074Z",
+        "status_eval_utc": "2026-04-10T08:30:18Z",
+        "age_seconds_at_eval_utc": -363,
+        "fresh_margin_seconds_at_eval_utc": 543,
+        "expired_by_seconds_at_eval_utc": 0,
+        "packet_age_alignment_deltas": {
+          "emitted_packet_age_ms": 11435000,
+          "expected_age_ms_utc": -363070,
+          "expected_age_ms_local_ignore_tz": 10437000,
+          "delta_to_utc_ms": 11798070,
+          "delta_to_local_ignore_tz_ms": 998000,
+          "alignment": "ALIGNED_WITH_LOCALIZED_EVENT_TIME_IGNORING_TZ"
+        }
+      }
+    }
+  ]
+}

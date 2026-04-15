@@ -1,0 +1,80 @@
+{
+  "artifact_role": "EDGE_FACTORY_MARKET_NATIVE_MANIFEST",
+  "artifact_authority_class": "AUTHORITATIVE_EDGE_FACTORY_MARKET_NATIVE_INDEX",
+  "market_native_manifest_version": "E2_MARKET_NATIVE_MANIFEST_V1",
+  "phase_id": "E2",
+  "market_native_root": "MQL5/Files/AI/edge_factory/market_native/",
+  "market_native_files": {
+    "market_native_manifest": "MQL5/Files/AI/edge_factory/market_native/market_native_manifest.json",
+    "market_native_taxonomy": "MQL5/Files/AI/edge_factory/market_native/market_native_taxonomy.json",
+    "market_native_objects": "MQL5/Files/AI/edge_factory/market_native/market_native_objects.json"
+  },
+  "policy_documents": {
+    "market_native_intelligence_policy": "MQL5/Experts/AI/docs/market_native_intelligence_policy.txt",
+    "market_native_taxonomy_spec": "MQL5/Experts/AI/docs/market_native_taxonomy_spec.txt",
+    "market_native_object_schema": "MQL5/Experts/AI/docs/market_native_object_schema.txt"
+  },
+  "single_authoritative_market_native_rule": "This manifest is the authoritative index for the factory market-native branch only. It does not grant runtime strategy, trigger, or canon authority.",
+  "highest_priority_raw_source_layer": "MARKET_NATIVE_SOURCE",
+  "market_native_priority_note": "Market-native intelligence is the highest-priority raw source layer for future edge building, above external playbooks or community ideas.",
+  "object_roles_defined": [
+    "RAW_MARKET_EVENT",
+    "STRUCTURAL_CONTEXT_OBJECT",
+    "LIQUIDITY_CONTEXT_OBJECT",
+    "DISPLACEMENT_CONTEXT_OBJECT",
+    "VOLATILITY_CONTEXT_OBJECT",
+    "SESSION_CONTEXT_OBJECT",
+    "TOXICITY_SUPPRESSION_OBJECT"
+  ],
+  "provisional_affinity_fields_allowed": [
+    "provisional_zone_fit",
+    "provisional_regime_fit",
+    "directional_bias_hint"
+  ],
+  "forbidden_outputs": [
+    "CANON_ADMISSION",
+    "RUNTIME_LICENSING",
+    "FINAL_TRIGGER_AUTHORITY",
+    "DIRECT_EXECUTION_PERMISSION"
+  ],
+  "counts_by_taxonomy_category": {
+    "LIQUIDITY_EVENT_CLASSES": 9,
+    "STRUCTURE_QUALITY_CLASSES": 8,
+    "DISPLACEMENT_RECLAIM_CLASSES": 7,
+    "SESSION_VOLATILITY_CLASSES": 9,
+    "TOXIC_CONTEXT_CLASSES": 6,
+    "TOTAL_CLASSES": 39
+  },
+  "placeholder_object_seeded_total": 10,
+  "placeholder_seed_status": "FACTORY_LAYER_PLACEHOLDER_ONLY",
+  "edge_factory_market_native_ready": true,
+  "edge_factory_state": "MARKET_NATIVE_INTELLIGENCE_READY",
+  "market_native_intelligence_policy_version": "E2_MARKET_NATIVE_INTELLIGENCE_POLICY_V1",
+  "market_native_taxonomy_spec_version": "E2_MARKET_NATIVE_TAXONOMY_SPEC_V1",
+  "market_native_object_schema_version": "E2_MARKET_NATIVE_OBJECT_SCHEMA_V1",
+  "non_runtime_boundary_note": "Market-native objects are raw intelligence representations only and remain downstream-gated by later factory phases.",
+  "hybrid_intake_compatible": true,
+  "codification_reference_supported": true,
+  "codification_runtime_authority": false,
+  "codification_review_required_by_default": true,
+  "rich_intake_lineage_supported": true,
+  "rich_intake_source_awareness_supported": true,
+  "rich_material_detail_awareness_supported": true,
+  "semantic_priority_over_code_enforced": true,
+  "ambiguity_preservation_supported": true,
+  "contradiction_visibility_supported": true,
+  "downstream_richness_utilization_ready": true,
+  "source_intake_gateway_richness_utilization_model_version": "V1",
+  "factory_hybrid_intake_operational_consistency_rules_version": "V1",
+  "factory_truth_vocabulary_contract_version": "PHASE1_TRUTH_VOCAB_DISCIPLINE_V1",
+  "legacy_ready_field_interpretation": "ARCHITECTURE_DEFINED_AND_STRUCTURALLY_SUPPORTED_ONLY",
+  "market_native_architecture_defined": true,
+  "market_native_structural_support_enabled": true,
+  "market_native_records_emitted": true,
+  "market_native_records_linked": true,
+  "market_native_records_reviewed": false,
+  "market_native_records_validated": false,
+  "market_native_experiment_ready": false,
+  "market_native_canon_eligible": false,
+  "market_native_truth_note": "market_native architecture and branch records may be defined/supported/emitted here, but this does not imply reviewed, validated, experiment-ready, or canon-eligible outputs."
+}
